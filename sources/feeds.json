@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "max_age_days": 30,
+    "max_new_per_source": 3,
+    "readme_official_per_category": 4,
+    "readme_community_per_category": 2,
+    "readme_items_per_source": 1
+  },
+  "categories": [
+    {"name": "Flutter & Dart", "emoji": "🧩"},
+    {"name": "Mobile (Android & iOS)", "emoji": "📱"},
+    {"name": "AI & Agents", "emoji": "🤖"},
+    {"name": "Community & Tools", "emoji": "🛠️"}
+  ],
+  "feeds": [
+    { "name": "Flutter Blog", "url": "https://flutter.dev/blog/feed.xml", "category": "Flutter & Dart", "type": "official", "enabled": true },
+    { "name": "Dart Blog", "url": "https://dart.dev/blog/feed.xml", "category": "Flutter & Dart", "type": "official", "enabled": true },
+    { "name": "Flutter Releases", "url": "https://github.com/flutter/flutter/releases.atom", "category": "Flutter & Dart", "type": "official", "enabled": true, "exclude": [".pre", "-dev"] },
+    { "name": "Dart SDK Releases", "url": "https://github.com/dart-lang/sdk/releases.atom", "category": "Flutter & Dart", "type": "official", "enabled": true, "exclude": [".dev", ".beta"] },
+    { "name": "Flutter Community", "url": "https://medium.com/feed/flutter-community", "category": "Flutter & Dart", "type": "community", "enabled": true },
+    { "name": "Code With Andrea", "url": "https://codewithandrea.com/rss.xml", "category": "Flutter & Dart", "type": "community", "enabled": true },
+    { "name": "Very Good Ventures", "url": "https://verygood.ventures/blog/rss.xml", "category": "Flutter & Dart", "type": "community", "enabled": true },
+    { "name": "DEV #flutter", "url": "https://dev.to/feed/tag/flutter", "category": "Flutter & Dart", "type": "community", "enabled": true },
+    { "name": "DEV #dart", "url": "https://dev.to/feed/tag/dart", "category": "Flutter & Dart", "type": "community", "enabled": true },
+
+    { "name": "Android Developers Blog", "url": "https://android-developers.googleblog.com/atom.xml", "category": "Mobile (Android & iOS)", "type": "official", "enabled": true },
+    { "name": "Android Developers (Medium)", "url": "https://medium.com/feed/androiddevelopers", "category": "Mobile (Android & iOS)", "type": "official", "enabled": false },
+    { "name": "Kotlin Blog", "url": "https://blog.jetbrains.com/kotlin/feed/", "category": "Mobile (Android & iOS)", "type": "official", "enabled": true },
+    { "name": "Apple Developer News", "url": "https://developer.apple.com/news/rss/news.rss", "category": "Mobile (Android & iOS)", "type": "official", "enabled": true },
+    { "name": "Swift.org", "url": "https://www.swift.org/atom.xml", "category": "Mobile (Android & iOS)", "type": "official", "enabled": true },
+    { "name": "DEV #android", "url": "https://dev.to/feed/tag/android", "category": "Mobile (Android & iOS)", "type": "community", "enabled": true },
+    { "name": "DEV #ios", "url": "https://dev.to/feed/tag/ios", "category": "Mobile (Android & iOS)", "type": "community", "enabled": true },
+    { "name": "DEV #mobile", "url": "https://dev.to/feed/tag/mobile", "category": "Mobile (Android & iOS)", "type": "community", "enabled": true },
+
+    { "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "category": "AI & Agents", "type": "official", "enabled": true },
+    { "name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "category": "AI & Agents", "type": "official", "enabled": true },
+    { "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "category": "AI & Agents", "type": "official", "enabled": true },
+    { "name": "GitHub Blog — AI & ML", "url": "https://github.blog/ai-and-ml/feed/", "category": "AI & Agents", "type": "official", "enabled": true },
+    { "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "category": "AI & Agents", "type": "community", "enabled": true },
+    { "name": "Claude Code Releases", "url": "https://github.com/anthropics/claude-code/releases.atom", "category": "AI & Agents", "type": "official", "enabled": true },
+    { "name": "DEV #ai", "url": "https://dev.to/feed/tag/ai", "category": "AI & Agents", "type": "community", "enabled": true },
+    { "name": "DEV #agents", "url": "https://dev.to/feed/tag/agents", "category": "AI & Agents", "type": "community", "enabled": true },
+    { "name": "DEV #claude", "url": "https://dev.to/feed/tag/claude", "category": "AI & Agents", "type": "community", "enabled": true },
+
+    { "name": "GitHub Blog", "url": "https://github.blog/feed/", "category": "Community & Tools", "type": "official", "enabled": true },
+    { "name": "Stack Overflow Blog", "url": "https://stackoverflow.blog/feed/", "category": "Community & Tools", "type": "official", "enabled": true },
+    { "name": "Changelog", "url": "https://changelog.com/feed", "category": "Community & Tools", "type": "community", "enabled": true }
+  ]
+}
