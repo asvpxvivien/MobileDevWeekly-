@@ -13,3 +13,7 @@ Thumbs.db
 
 # Local tooling
 .claude/settings.local.json
+
+# Local AI assistant instructions (private)
+CLAUDE.md
+.claude/
