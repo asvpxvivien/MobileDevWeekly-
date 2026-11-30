@@ -62,35 +62,35 @@ _Last automatic update: 30 November 2026 · [Browse the full archive →](news/R
 
 ### 🧩 Flutter & Dart
 
-- [Build full-stack agentic UI with Dart, Flutter, and Genkit](https://flutter.dev/blog/full-stack-agentic-ui-genkit-dart-a2ui) — Flutter Blog · 24 Nov 2026
+- [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [What I learned shipping a Flutter app to Google Play as a student](https://dev.to/ashraf-alrashidi/what-i-learned-shipping-a-flutter-app-to-google-play-as-a-student-2ke0) — DEV #flutter · 30 Nov 2026
-- [Offline-first aquarium log in Flutter with Drift and Supabase](https://dev.to/treamz/offline-first-aquarium-log-in-flutter-with-drift-and-supabase-f8h) — DEV #dart · 29 Nov 2026
+- [Why I built a 1-file mobile ad SDK with zero GAID/IDFA and zero GDPR popups](https://dev.to/jessejee_4b8540a73/why-i-built-a-1-file-mobile-ad-sdk-with-zero-gaididfa-and-zero-gdpr-popups-fca) — DEV #flutter · 30 Nov 2026
+- [Remote Config without foot-guns: clamping every knob in a Flutter app](https://dev.to/pipexglobal/remote-config-without-foot-guns-clamping-every-knob-in-a-flutter-app-l0g) — DEV #dart · 30 Nov 2026
 - [Keeping Up With PR Review in the AI Era](https://verygood.ventures/blog/keeping-up-with-pr-review-in-the-ai-era/) — Very Good Ventures · 24 Nov 2026
 
 ### 📱 Mobile (Android & iOS)
 
-- [Introducing the Kotlin Security Newsletter](https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/) — Kotlin Blog · 27 Nov 2026
+- [Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn](https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/) — Kotlin Blog · 30 Nov 2026
 - [Expanding Android developer verification in 2027](https://developer.android.com/blog/posts/android-developer-verification-2027) — Android Developers Blog · 19 Nov 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Forest keeps me off my phone while I study, but I'm on Reels as soon as the timer ends. Is there a better alternative? (2026)](https://dev.to/ayumu_kitabayashi_8e0de96/forest-keeps-me-off-my-phone-while-i-study-but-im-on-reels-as-soon-as-the-timer-ends-is-there-a-3a7b) — DEV #ios · 30 Nov 2026
-- [안드로이드에서 인스타 릴스랑 유튜브 쇼츠만 차단하는 앱 있어요? (2026)](https://dev.to/ayumu_kitabayashi_8e0de96/andeuroideueseo-inseuta-rilseurang-yutyubeu-syoceuman-cadanhaneun-aeb-isseoyo-2026-2d62) — DEV #android · 30 Nov 2026
+- [ByeMoney è l’app Android per le spese di casa: AI 100% offline per scontrini e voce, dati solo sul tuo Google Sheet, zero abbonamenti. Presto su Google Play. Scrivimi se vuoi provarla come tester! https://byemoney.smzstudio.it/](https://dev.to/savez/byemoney-e-lapp-android-per-le-spese-di-casa-ai-100-offline-per-scontrini-e-voce-dati-solo-sul-20jo) — DEV #android · 30 Nov 2026
+- [Honor Win 2 Launches Tomorrow With a Fan and a 10,100mAh Battery. Confirmed vs Leaked](https://dev.to/mango7777/honor-win-2-launches-tomorrow-with-a-fan-and-a-10100mah-battery-confirmed-vs-leaked-11e2) — DEV #mobile · 30 Nov 2026
 
 ### 🤖 AI & Agents
 
-- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3) — Hugging Face Blog · 27 Nov 2026
-- [How to choose the next safe step in application modernization](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/) — GitHub Blog — AI & ML · 25 Nov 2026
-- [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) — Claude Code Releases · 25 Nov 2026
-- [How Gemini is changing the game for Golden State's organization and fans.](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/) — Google AI Blog · 24 Nov 2026
-- [AGI Isn't Here Yet. Here's the Part of It You Can Build Today](https://dev.to/murthyg/agi-isnt-here-yet-heres-the-part-of-it-you-can-build-today-40b) — DEV #agents · 30 Nov 2026
-- [Stop Claude Code from skipping git hooks with --no-verify](https://dev.to/vildandenai/stop-claude-code-from-skipping-git-hooks-with-no-verify-46dl) — DEV #ai · 30 Nov 2026
+- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — GitHub Blog — AI & ML · 30 Nov 2026
+- [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro) — Hugging Face Blog · 30 Nov 2026
+- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) — Google AI Blog · 30 Nov 2026
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — OpenAI News · 30 Nov 2026
+- [Stable GDN-2 tames the hidden state explosion in long-context linear attention training](https://dev.to/delimitter/stable-gdn-2-tames-the-hidden-state-explosion-in-long-context-linear-attention-training-3n84) — DEV #ai · 30 Nov 2026
+- [Your Coding Agent Now Has a Remote Control — T3 Code, Fleetlayer and Hub Let You Run Agents From Your Phone](https://dev.to/paullovelace/your-coding-agent-now-has-a-remote-control-t3-code-fleetlayer-and-hub-let-you-run-agents-from-3b81) — DEV #agents · 30 Nov 2026
 
 ### 🛠️ Community & Tools
 
+- [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/) — GitHub Blog · 30 Nov 2026
 - [Sandboxes, secure inference, and keeping agents from going rogue](https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/) — Stack Overflow Blog · 27 Nov 2026
-- [Art of play in the age of AI](https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/) — GitHub Blog · 25 Nov 2026
 - [Warp bets on the software factory](https://changelog.com/podcast/693) — Changelog · 24 Nov 2026
 <!-- NEWS-END -->
 
