@@ -58,15 +58,15 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 29 November 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 30 November 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🧩 Flutter & Dart
 
 - [Build full-stack agentic UI with Dart, Flutter, and Genkit](https://flutter.dev/blog/full-stack-agentic-ui-genkit-dart-a2ui) — Flutter Blog · 24 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [How I Reclaimed 44 GiB (~47 GB) on My 256GB Mac Without Breaking My Flutter, iOS, or Web Dev Workflow](https://dev.to/sujitneoconcepts/how-i-reclaimed-44-gib-47-gb-on-my-256gb-mac-without-breaking-my-flutter-ios-or-web-dev-30ok) — DEV #flutter · 29 Nov 2026
-- [ARCLE CLI: The Agentic Flutter Development Platform That Eliminates Boilerplate](https://dev.to/fahim_asm_9104d4d9a0de541/arcle-cli-the-agentic-flutter-development-platform-that-eliminates-boilerplate-16ae) — DEV #dart · 29 Nov 2026
+- [What I learned shipping a Flutter app to Google Play as a student](https://dev.to/ashraf-alrashidi/what-i-learned-shipping-a-flutter-app-to-google-play-as-a-student-2ke0) — DEV #flutter · 30 Nov 2026
+- [Offline-first aquarium log in Flutter with Drift and Supabase](https://dev.to/treamz/offline-first-aquarium-log-in-flutter-with-drift-and-supabase-f8h) — DEV #dart · 29 Nov 2026
 - [Keeping Up With PR Review in the AI Era](https://verygood.ventures/blog/keeping-up-with-pr-review-in-the-ai-era/) — Very Good Ventures · 24 Nov 2026
 
 ### 📱 Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 29 November 2026 · [Browse the full archive →](news/R
 - [Expanding Android developer verification in 2027](https://developer.android.com/blog/posts/android-developer-verification-2027) — Android Developers Blog · 19 Nov 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [3 Ways to Automatically Rotate Android Wallpapers from a Self-Hosted Immich Server](https://dev.to/_b11e1ad01378eddf05ae/3-ways-to-automatically-rotate-android-wallpapers-from-a-self-hosted-immich-server-4bb) — DEV #android · 29 Nov 2026
-- [How Cometflow Do Handles Messy Prompts: A Look at Local Resilience & Fallback UX](https://dev.to/pratyush_ranjan_roul/how-cometflow-do-handles-messy-prompts-a-look-at-localresilience-fallback-ux-5e4g) — DEV #mobile · 29 Nov 2026
+- [Forest keeps me off my phone while I study, but I'm on Reels as soon as the timer ends. Is there a better alternative? (2026)](https://dev.to/ayumu_kitabayashi_8e0de96/forest-keeps-me-off-my-phone-while-i-study-but-im-on-reels-as-soon-as-the-timer-ends-is-there-a-3a7b) — DEV #ios · 30 Nov 2026
+- [안드로이드에서 인스타 릴스랑 유튜브 쇼츠만 차단하는 앱 있어요? (2026)](https://dev.to/ayumu_kitabayashi_8e0de96/andeuroideueseo-inseuta-rilseurang-yutyubeu-syoceuman-cadanhaneun-aeb-isseoyo-2026-2d62) — DEV #android · 30 Nov 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 November 2026 · [Browse the full archive →](news/R
 - [How to choose the next safe step in application modernization](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/) — GitHub Blog — AI & ML · 25 Nov 2026
 - [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) — Claude Code Releases · 25 Nov 2026
 - [How Gemini is changing the game for Golden State's organization and fans.](https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/) — Google AI Blog · 24 Nov 2026
-- [Cloudflare launched Search for Agents on November 25. It's one switch that makes your website searchable by AI agents, and it's](https://dev.to/bilal_mahmood_75059bfc733/cloudflare-launched-search-for-agents-on-november-25-its-one-switch-that-makes-your-website-173d) — DEV #agents · 29 Nov 2026
-- [Global Talent Decentralization and Open Scientific Exchange](https://dev.to/shawdaimarie/global-talent-decentralization-and-open-scientific-exchange-che) — DEV #ai · 29 Nov 2026
+- [AGI Isn't Here Yet. Here's the Part of It You Can Build Today](https://dev.to/murthyg/agi-isnt-here-yet-heres-the-part-of-it-you-can-build-today-40b) — DEV #agents · 30 Nov 2026
+- [Stop Claude Code from skipping git hooks with --no-verify](https://dev.to/vildandenai/stop-claude-code-from-skipping-git-hooks-with-no-verify-46dl) — DEV #ai · 30 Nov 2026
 
 ### 🛠️ Community & Tools
 
