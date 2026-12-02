@@ -75,8 +75,8 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [I built a pill reminder with no INTERNET permission. Here's what was hard.](https://dev.to/oleksandr_s/i-built-a-pill-reminder-with-no-internet-permission-heres-what-was-hard-3fkn) — DEV #android · 2 Dec 2026
-- [Why my voice assistant read "M10, 8.8, 49" — and how I fixed table lookups for spoken questions](https://dev.to/kristophermr/why-my-voice-assistant-read-m10-88-49-and-how-i-fixed-table-lookups-for-spoken-questions-21a1) — DEV #ios · 2 Dec 2026
+- [TZRat espiona aparelhos Android e permite controle remoto](https://dev.to/guiadeti/tzrat-espiona-aparelhos-android-e-permite-controle-remoto-1cbd) — DEV #android · 2 Dec 2026
+- [Give navigation voice prompts a deadline](https://dev.to/spencer_nowell_3ebc8b8302/give-navigation-voice-prompts-a-deadline-1mid) — DEV #mobile · 2 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
 - [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face Blog · 2 Dec 2026
 - [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — Claude Code Releases · 1 Dec 2026
-- [Claude's 5-minute prompt cache: what a coffee break costs an agent](https://dev.to/madebybrain/claudes-5-minute-prompt-cache-what-a-coffee-break-costs-an-agent-mob) — DEV #agents · 2 Dec 2026
-- [Air-Gapped Local AI for HIPAA Healthcare & Legal Teams: Zero-Egress Apple Silicon + Ed25519 Audit Trails](https://dev.to/nick_railcall/air-gapped-local-ai-for-hipaa-healthcare-legal-teams-zero-egress-apple-silicon-ed25519-audit-542f) — DEV #ai · 2 Dec 2026
+- [I refactored 1,400 lines with an AI agent: here's how I checked my tests weren't lying to me](https://dev.to/ckomiya/i-refactored-1400-lines-with-an-ai-agent-heres-how-i-checked-my-tests-werent-lying-to-me-4ae4) — DEV #agents · 2 Dec 2026
+- [AgenC ($AGENC): Escrow Rails for AI-Agent Work on Solana](https://dev.to/rizeiki_f687ede5aac5d9d24/agenc-agenc-escrow-rails-for-ai-agent-work-on-solana-3l4m) — DEV #ai · 2 Dec 2026
 
 ### 🛠️ Community & Tools
 
