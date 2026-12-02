@@ -58,39 +58,38 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 30 November 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 2 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🧩 Flutter & Dart
 
+- [dart_data_home-v0.1.2](https://github.com/dart-lang/sdk/releases/tag/dart_data_home-v0.1.2) — Dart SDK Releases · 2 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Why I built a 1-file mobile ad SDK with zero GAID/IDFA and zero GDPR popups](https://dev.to/jessejee_4b8540a73/why-i-built-a-1-file-mobile-ad-sdk-with-zero-gaididfa-and-zero-gdpr-popups-fca) — DEV #flutter · 30 Nov 2026
-- [Remote Config without foot-guns: clamping every knob in a Flutter app](https://dev.to/pipexglobal/remote-config-without-foot-guns-clamping-every-knob-in-a-flutter-app-l0g) — DEV #dart · 30 Nov 2026
-- [Keeping Up With PR Review in the AI Era](https://verygood.ventures/blog/keeping-up-with-pr-review-in-the-ai-era/) — Very Good Ventures · 24 Nov 2026
+- [Building MyStall POS v2.0.1: Architecture of a 100% Offline Android Point-of-Sale & Inventory System in Flutter](https://dev.to/reederdevelopments/building-mystall-pos-v201-architecture-of-a-100-offline-android-point-of-sale-inventory-4k6m) — DEV #flutter · 2 Dec 2026
+- [Bengali in a Flutter PDF needs HarfBuzz, not just a Unicode font](https://dev.to/jehadurre/bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font-5b6k) — DEV #dart · 2 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
-- [Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn](https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/) — Kotlin Blog · 30 Nov 2026
+- [Kotlin 2.5.0 Released](https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/) — Kotlin Blog · 2 Dec 2026
 - [Expanding Android developer verification in 2027](https://developer.android.com/blog/posts/android-developer-verification-2027) — Android Developers Blog · 19 Nov 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [ByeMoney è l’app Android per le spese di casa: AI 100% offline per scontrini e voce, dati solo sul tuo Google Sheet, zero abbonamenti. Presto su Google Play. Scrivimi se vuoi provarla come tester! https://byemoney.smzstudio.it/](https://dev.to/savez/byemoney-e-lapp-android-per-le-spese-di-casa-ai-100-offline-per-scontrini-e-voce-dati-solo-sul-20jo) — DEV #android · 30 Nov 2026
-- [Honor Win 2 Launches Tomorrow With a Fan and a 10,100mAh Battery. Confirmed vs Leaked](https://dev.to/mango7777/honor-win-2-launches-tomorrow-with-a-fan-and-a-10100mah-battery-confirmed-vs-leaked-11e2) — DEV #mobile · 30 Nov 2026
+- [Laravel Rust: what the 18x benchmark measured, how to install it, and when to switch](https://dev.to/geekspark/laravel-rust-what-the-18x-benchmark-measured-how-to-install-it-and-when-to-switch-598p) — DEV #mobile · 2 Dec 2026
+- [Getting users out of Instagram, Telegram and Viber in-app browsers (what actually works in 2026)](https://dev.to/denis_zaiarnyi_f0b120d959/getting-users-out-of-instagram-telegram-and-viber-in-app-browsers-what-actually-works-in-2026-3140) — DEV #android · 2 Dec 2026
 
 ### 🤖 AI & Agents
 
-- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — GitHub Blog — AI & ML · 30 Nov 2026
-- [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro) — Hugging Face Blog · 30 Nov 2026
-- [We're rolling out a new model training control for Search Services History.](https://blog.google/products-and-platforms/products/search/search-services-history-controls/) — Google AI Blog · 30 Nov 2026
-- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — OpenAI News · 30 Nov 2026
-- [Stable GDN-2 tames the hidden state explosion in long-context linear attention training](https://dev.to/delimitter/stable-gdn-2-tames-the-hidden-state-explosion-in-long-context-linear-attention-training-3n84) — DEV #ai · 30 Nov 2026
-- [Your Coding Agent Now Has a Remote Control — T3 Code, Fleetlayer and Hub Let You Run Agents From Your Phone](https://dev.to/paullovelace/your-coding-agent-now-has-a-remote-control-t3-code-fleetlayer-and-hub-let-you-run-agents-from-3b81) — DEV #agents · 30 Nov 2026
+- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face Blog · 2 Dec 2026
+- [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) — OpenAI News · 2 Dec 2026
+- [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — Claude Code Releases · 1 Dec 2026
+- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — GitHub Blog — AI & ML · 30 Nov 2026
+- [Paid only after it was checked: the first verified AI agent job on ARL v9](https://dev.to/armanalabs_b86b3803a4445c/paid-only-after-it-was-checked-the-first-verified-ai-agent-job-on-arl-v9-2jcj) — DEV #agents · 2 Dec 2026
+- [AWS Ops Agent: Seven Updates, Code Risk Review GA and When Free Ends](https://dev.to/damogallagher/aws-ops-agent-seven-updates-code-risk-review-ga-and-when-free-ends-37po) — DEV #ai · 2 Dec 2026
 
 ### 🛠️ Community & Tools
 
-- [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/) — GitHub Blog · 30 Nov 2026
-- [Sandboxes, secure inference, and keeping agents from going rogue](https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/) — Stack Overflow Blog · 27 Nov 2026
+- [Closing the knowledge loop](https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/) — Stack Overflow Blog · 2 Dec 2026
 - [Warp bets on the software factory](https://changelog.com/podcast/693) — Changelog · 24 Nov 2026
 <!-- NEWS-END -->
 
