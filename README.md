@@ -66,26 +66,26 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Building MyStall POS v2.0.1: Architecture of a 100% Offline Android Point-of-Sale & Inventory System in Flutter](https://dev.to/reederdevelopments/building-mystall-pos-v201-architecture-of-a-100-offline-android-point-of-sale-inventory-4k6m) — DEV #flutter · 2 Dec 2026
+- [Library projects cannot set applicationIdSuffix: Flutter on AGP 9](https://dev.to/mohamedgado/library-projects-cannot-set-applicationidsuffix-flutter-on-agp-9-j5j) — DEV #flutter · 2 Dec 2026
 - [Bengali in a Flutter PDF needs HarfBuzz, not just a Unicode font](https://dev.to/jehadurre/bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font-5b6k) — DEV #dart · 2 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
 - [Kotlin 2.5.0 Released](https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/) — Kotlin Blog · 2 Dec 2026
-- [Expanding Android developer verification in 2027](https://developer.android.com/blog/posts/android-developer-verification-2027) — Android Developers Blog · 19 Nov 2026
+- [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Laravel Rust: what the 18x benchmark measured, how to install it, and when to switch](https://dev.to/geekspark/laravel-rust-what-the-18x-benchmark-measured-how-to-install-it-and-when-to-switch-598p) — DEV #mobile · 2 Dec 2026
-- [Getting users out of Instagram, Telegram and Viber in-app browsers (what actually works in 2026)](https://dev.to/denis_zaiarnyi_f0b120d959/getting-users-out-of-instagram-telegram-and-viber-in-app-browsers-what-actually-works-in-2026-3140) — DEV #android · 2 Dec 2026
+- [What Is the Difference Between lazy and lateinit in Kotlin, and What Does by Do?](https://dev.to/imayankkumar/what-is-the-difference-between-lazy-and-lateinit-in-kotlin-and-what-does-by-do-28cb) — DEV #android · 2 Dec 2026
+- [Why my voice assistant read "M10, 8.8, 49" — and how I fixed table lookups for spoken questions](https://dev.to/kristophermr/why-my-voice-assistant-read-m10-88-49-and-how-i-fixed-table-lookups-for-spoken-questions-21a1) — DEV #ios · 2 Dec 2026
 
 ### 🤖 AI & Agents
 
+- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI News · 2 Dec 2026
+- [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
 - [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face Blog · 2 Dec 2026
-- [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) — OpenAI News · 2 Dec 2026
 - [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — Claude Code Releases · 1 Dec 2026
-- [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/) — GitHub Blog — AI & ML · 30 Nov 2026
-- [Paid only after it was checked: the first verified AI agent job on ARL v9](https://dev.to/armanalabs_b86b3803a4445c/paid-only-after-it-was-checked-the-first-verified-ai-agent-job-on-arl-v9-2jcj) — DEV #agents · 2 Dec 2026
-- [AWS Ops Agent: Seven Updates, Code Risk Review GA and When Free Ends](https://dev.to/damogallagher/aws-ops-agent-seven-updates-code-risk-review-ga-and-when-free-ends-37po) — DEV #ai · 2 Dec 2026
+- [Air-Gapped Local AI for HIPAA Healthcare & Legal Teams: Zero-Egress Apple Silicon + Ed25519 Audit Trails](https://dev.to/nick_railcall/air-gapped-local-ai-for-hipaa-healthcare-legal-teams-zero-egress-apple-silicon-ed25519-audit-542f) — DEV #ai · 2 Dec 2026
+- [OpenAI libera agentes Dots do ChatGPT Plus para assinantes no Brasil](https://dev.to/guiadeti/openai-libera-agentes-dots-do-chatgpt-plus-para-assinantes-no-brasil-3913) — DEV #claude · 2 Dec 2026
 
 ### 🛠️ Community & Tools
 
