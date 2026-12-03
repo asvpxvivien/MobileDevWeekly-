@@ -66,26 +66,26 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Fazendo a IA parar de ler o repositório inteiro (Parte 2: INDEX.md e docs/arch)](https://dev.to/thiagoperea/fazendo-a-ia-parar-de-ler-o-repositorio-inteiro-parte-2-indexmd-e-docsarch-15jf) — DEV #flutter · 3 Dec 2026
+- [How to Stop AI Coding Assistants from Leaking Your API Keys (4-Layer Defense Guide)](https://dev.to/vinittailor/how-to-stop-ai-coding-assistants-from-leaking-your-api-keys-4-layer-defense-guide-j3l) — DEV #flutter · 3 Dec 2026
 - [Fixing CERTIFICATE_VERIFY_FAILED in Flutter Windows apps (without disabling SSL)](https://dev.to/ankur_kumar_75b0be936c97c/fixing-certificateverifyfailed-in-flutter-windows-apps-without-disabling-ssl-2a4p) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
-- [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
+- [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Rewarded Ads Design: Placements Players Choose](https://dev.to/aplusgamesstudio/rewarded-ads-design-placements-players-choose-2okj) — DEV #mobile · 3 Dec 2026
-- [Google Play closed testing: what if testers drop below 12?](https://dev.to/headria/google-play-closed-testing-what-if-testers-drop-below-12-3d6h) — DEV #android · 3 Dec 2026
+- [WhatsApp exigirá atualização do iOS em iPhones vulneráveis](https://dev.to/guiadeti/whatsapp-exigira-atualizacao-do-ios-em-iphones-vulneraveis-7gj) — DEV #ios · 3 Dec 2026
+- [The Tests Pass. Does the New Kotlin Code Behave Like the Old Java?](https://dev.to/prikshit/the-tests-pass-does-the-new-kotlin-code-behave-like-the-old-java-1m53) — DEV #android · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
+- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
+- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — Hugging Face Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — Hugging Face Blog · 3 Dec 2026
 - [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
-- [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
-- [markitdown: the Chinese translation that removes the README barrier](https://dev.to/sun_young_517829fc09d0c05/markitdown-the-chinese-translation-that-removes-the-readme-barrier-bf5) — DEV #agents · 3 Dec 2026
-- [Bookings through digital assistants at Zocdoc double about every 12 days, says CEO](https://dev.to/hacksgr/bookings-through-digital-assistants-at-zocdoc-double-about-every-12-days-says-ceo-2go5) — DEV #ai · 3 Dec 2026
+- [I'm opening a short course on making product videos with Claude from your iPhone](https://dev.to/enercoruna/im-opening-a-short-course-on-making-product-videos-with-claude-from-your-iphone-221b) — DEV #ai · 3 Dec 2026
+- [Spend policy for a freight buyer agent: budgets, caps and sign-off on the first 3PL on x402](https://dev.to/nettrux/spend-policy-for-a-freight-buyer-agent-budgets-caps-and-sign-off-on-the-first-3pl-on-x402-41ba) — DEV #agents · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
