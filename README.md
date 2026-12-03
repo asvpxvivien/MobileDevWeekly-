@@ -62,30 +62,30 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 
 ### 🧩 Flutter & Dart
 
-- [dart_data_home-v0.1.2](https://github.com/dart-lang/sdk/releases/tag/dart_data_home-v0.1.2) — Dart SDK Releases · 2 Dec 2026
+- [dart_internal-v0.2.20](https://github.com/dart-lang/sdk/releases/tag/dart_internal-v0.2.20) — Dart SDK Releases · 3 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [How Kiro turned my recipe idea into a Halloween game](https://dev.to/littlemiracles/how-kiro-turned-my-recipe-idea-into-a-halloween-game-39np) — DEV #flutter · 3 Dec 2026
-- [Flutter Interview Questions and Answers: 10 Worth Preparing](https://dev.to/avinash_chand_a476454f37b/flutter-interview-questions-and-answers-10-worth-preparing-52m5) — DEV #dart · 3 Dec 2026
+- [Fazendo a IA parar de ler o repositório inteiro (Parte 2: INDEX.md e docs/arch)](https://dev.to/thiagoperea/fazendo-a-ia-parar-de-ler-o-repositorio-inteiro-parte-2-indexmd-e-docsarch-15jf) — DEV #flutter · 3 Dec 2026
+- [Fixing CERTIFICATE_VERIFY_FAILED in Flutter Windows apps (without disabling SSL)](https://dev.to/ankur_kumar_75b0be936c97c/fixing-certificateverifyfailed-in-flutter-windows-apps-without-disabling-ssl-2a4p) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
+- [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
-- [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Your First Mobile AI Rollback: Prove Revocation Reaches the Device](https://dev.to/roronoa_/your-first-mobile-ai-rollback-prove-revocation-reaches-the-device-hce) — DEV #mobile · 3 Dec 2026
-- [Making SwiftData migrations safe to ship](https://dev.to/grimace11/making-swiftdata-migrations-safe-to-ship-59n4) — DEV #ios · 3 Dec 2026
+- [Rewarded Ads Design: Placements Players Choose](https://dev.to/aplusgamesstudio/rewarded-ads-design-placements-players-choose-2okj) — DEV #mobile · 3 Dec 2026
+- [Google Play closed testing: what if testers drop below 12?](https://dev.to/headria/google-play-closed-testing-what-if-testers-drop-below-12-3d6h) — DEV #android · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
 - [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — Hugging Face Blog · 3 Dec 2026
 - [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
-- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI News · 2 Dec 2026
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
-- [Agent-Readiness Report: api.openai.com — 10/100 (F)](https://dev.to/tony_cerundolotony87pis/agent-readiness-report-apiopenaicom-10100-f-4f6g) — DEV #agents · 3 Dec 2026
-- [LLM Provider Fallback: Survive a Suspended Model](https://dev.to/jamilxt/llm-provider-fallback-survive-a-suspended-model-4432) — DEV #ai · 3 Dec 2026
+- [markitdown: the Chinese translation that removes the README barrier](https://dev.to/sun_young_517829fc09d0c05/markitdown-the-chinese-translation-that-removes-the-readme-barrier-bf5) — DEV #agents · 3 Dec 2026
+- [Bookings through digital assistants at Zocdoc double about every 12 days, says CEO](https://dev.to/hacksgr/bookings-through-digital-assistants-at-zocdoc-double-about-every-12-days-says-ceo-2go5) — DEV #ai · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
