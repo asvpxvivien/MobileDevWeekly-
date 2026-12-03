@@ -75,17 +75,17 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [WhatsApp exigirá atualização do iOS em iPhones vulneráveis](https://dev.to/guiadeti/whatsapp-exigira-atualizacao-do-ios-em-iphones-vulneraveis-7gj) — DEV #ios · 3 Dec 2026
-- [The Tests Pass. Does the New Kotlin Code Behave Like the Old Java?](https://dev.to/prikshit/the-tests-pass-does-the-new-kotlin-code-behave-like-the-old-java-1m53) — DEV #android · 3 Dec 2026
+- [How we check every Gamblish app update before you get it](https://dev.to/bomdi/how-we-check-every-gamblish-app-update-before-you-get-it-hci) — DEV #mobile · 3 Dec 2026
+- [Winamp and Spotify's bastard child: I built a music player in Rust](https://dev.to/coder_b/winamp-and-spotifys-bastard-child-i-built-a-music-player-in-rust-h8l) — DEV #android · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
-- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
+- [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
+- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
 - [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — Hugging Face Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
-- [I'm opening a short course on making product videos with Claude from your iPhone](https://dev.to/enercoruna/im-opening-a-short-course-on-making-product-videos-with-claude-from-your-iphone-221b) — DEV #ai · 3 Dec 2026
-- [Spend policy for a freight buyer agent: budgets, caps and sign-off on the first 3PL on x402](https://dev.to/nettrux/spend-policy-for-a-freight-buyer-agent-budgets-caps-and-sign-off-on-the-first-3pl-on-x402-41ba) — DEV #agents · 3 Dec 2026
+- [The MCP Token Firewall: Cutting Coding Agent Context Bloat by Over 85%](https://dev.to/jcorners68/the-mcp-token-firewall-cutting-coding-agent-context-bloat-by-over-85-fjk) — DEV #ai · 3 Dec 2026
+- [What AI agents actually change about teamwork](https://dev.to/dsdevwaqas/what-ai-agents-actually-change-about-teamwork-5b3i) — DEV #agents · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
