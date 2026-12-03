@@ -66,7 +66,7 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter Clean Architecture: A Pragmatic Folder Structure](https://dev.to/uzairxdev/flutter-clean-architecture-a-pragmatic-folder-structure-2pb1) — DEV #flutter · 3 Dec 2026
+- [Native Mobile App Development: A Developer's Guide to Building iOS and Android Apps](https://dev.to/m_w2000/native-mobile-app-development-a-developers-guide-to-building-ios-and-android-apps-4ge4) — DEV #flutter · 3 Dec 2026
 - [What I got wrong adding a typewriter to a streaming AI chat UI](https://dev.to/stephencolor/what-i-got-wrong-adding-a-typewriter-to-a-streaming-ai-chat-ui-28bh) — DEV #dart · 2 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
@@ -75,17 +75,17 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [The phone shows full Wi-Fi bars and every request fails. Captive portals and "connected" networks with no internet.](https://dev.to/minpin_proxy/the-phone-shows-full-wi-fi-bars-and-every-request-fails-captive-portals-and-connected-networks-18hn) — DEV #android · 3 Dec 2026
-- [Add a Real iPhone to Cursor, VS Code or Claude Desktop as an MCP Server](https://dev.to/maninaai/add-a-real-iphone-to-cursor-vs-code-or-claude-desktop-as-an-mcp-server-5go0) — DEV #ios · 3 Dec 2026
+- [Configuring Godot 4 Android Export Presets: Signing, ABI Splits and Permissions for Teams in India](https://dev.to/juegostudiosofficial/configuring-godot-4-android-export-presets-signing-abi-splits-and-permissions-for-teams-in-india-217n) — DEV #android · 3 Dec 2026
+- [I built an AI meeting copilot for iPhone. Here's what's actually in it.](https://dev.to/neverblank/i-built-an-ai-meeting-copilot-for-iphone-heres-whats-actually-in-it-478b) — DEV #ios · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
+- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — Hugging Face Blog · 3 Dec 2026
 - [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
 - [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI News · 2 Dec 2026
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
-- [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face Blog · 2 Dec 2026
-- [wrong-nebula/forma (1,179★ in <7 days) — Free Open-Source AI Breakdown](https://dev.to/vlad61758eng/wrong-nebulaforma-1179-in-7-days-free-open-source-ai-breakdown-5ff3) — DEV #ai · 3 Dec 2026
-- [MCP Server for Customer Support: Audit and Train Your Website Chatbot from Claude, ChatGPT, or Cursor](https://dev.to/shaggy_ff1d51711ce237fb5f/mcp-server-for-customer-support-audit-and-train-your-website-chatbot-from-claude-chatgpt-or-46b7) — DEV #claude · 3 Dec 2026
+- [Braintrust pricing (2026): free Starter tier, Pro plan, overage and what it costs at real volume](https://dev.to/shubhampalriwala/braintrust-pricing-2026-free-starter-tier-pro-plan-overage-and-what-it-costs-at-real-volume-2kkl) — DEV #ai · 3 Dec 2026
+- [GLM-5.4's Loop Transformer and the Real Cost of "Marathon Thinking" in Coding Agents](https://dev.to/kling4ai-production/glm-54s-loop-transformer-and-the-real-cost-of-marathon-thinking-in-coding-agents-2la8) — DEV #agents · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
