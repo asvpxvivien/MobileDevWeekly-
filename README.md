@@ -66,8 +66,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Native Mobile App Development: A Developer's Guide to Building iOS and Android Apps](https://dev.to/m_w2000/native-mobile-app-development-a-developers-guide-to-building-ios-and-android-apps-4ge4) — DEV #flutter · 3 Dec 2026
-- [What I got wrong adding a typewriter to a streaming AI chat UI](https://dev.to/stephencolor/what-i-got-wrong-adding-a-typewriter-to-a-streaming-ai-chat-ui-28bh) — DEV #dart · 2 Dec 2026
+- [I built an in-app debug console for Flutter after struggling to debug network, performance and QA issues on real devices](https://dev.to/rijanprajapati1/i-built-an-in-app-debug-console-for-flutter-after-struggling-to-debug-network-performance-and-qa-1poa) — DEV #flutter · 3 Dec 2026
+- [How to Add an Offerwall to a Flutter App](https://dev.to/moonetix/how-to-add-an-offerwall-to-a-flutter-app-3b2p) — DEV #dart · 2 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Configuring Godot 4 Android Export Presets: Signing, ABI Splits and Permissions for Teams in India](https://dev.to/juegostudiosofficial/configuring-godot-4-android-export-presets-signing-abi-splits-and-permissions-for-teams-in-india-217n) — DEV #android · 3 Dec 2026
-- [I built an AI meeting copilot for iPhone. Here's what's actually in it.](https://dev.to/neverblank/i-built-an-ai-meeting-copilot-for-iphone-heres-whats-actually-in-it-478b) — DEV #ios · 3 Dec 2026
+- [Is the Infinix GT 50 Pro Worth ₹69,999 in India?](https://dev.to/mango7777/is-the-infinix-gt-50-pro-worth-69999-in-india-3j8m) — DEV #mobile · 3 Dec 2026
+- [How to get 12 testers for Google Play closed testing (for free)](https://dev.to/foxvr-sudo/how-to-get-12-testers-for-google-play-closed-testing-for-free-1mf) — DEV #android · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
 - [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI News · 2 Dec 2026
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
-- [Braintrust pricing (2026): free Starter tier, Pro plan, overage and what it costs at real volume](https://dev.to/shubhampalriwala/braintrust-pricing-2026-free-starter-tier-pro-plan-overage-and-what-it-costs-at-real-volume-2kkl) — DEV #ai · 3 Dec 2026
-- [GLM-5.4's Loop Transformer and the Real Cost of "Marathon Thinking" in Coding Agents](https://dev.to/kling4ai-production/glm-54s-loop-transformer-and-the-real-cost-of-marathon-thinking-in-coding-agents-2la8) — DEV #agents · 3 Dec 2026
+- [Signal #145: Ergo 1.0 Lands on AI Gateway, ty 1.0 Ships, and age Goes Post-Quantum](https://dev.to/devsignal/signal-145-ergo-10-lands-on-ai-gateway-ty-10-ships-and-age-goes-post-quantum-1gaf) — DEV #ai · 3 Dec 2026
+- [كيف تعمل وكلاء Microsoft Copilot: Copilot Studio والمشغلات والفوترة](https://dev.to/yusuf_khalidd/kyf-tml-wkl-microsoft-copilot-copilot-studio-wlmshglt-wlfwtr-2i07) — DEV #agents · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
