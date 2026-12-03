@@ -66,17 +66,17 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [I built an in-app debug console for Flutter after struggling to debug network, performance and QA issues on real devices](https://dev.to/rijanprajapati1/i-built-an-in-app-debug-console-for-flutter-after-struggling-to-debug-network-performance-and-qa-1poa) — DEV #flutter · 3 Dec 2026
-- [How to Add an Offerwall to a Flutter App](https://dev.to/moonetix/how-to-add-an-offerwall-to-a-flutter-app-3b2p) — DEV #dart · 2 Dec 2026
+- [How Kiro turned my recipe idea into a Halloween game](https://dev.to/littlemiracles/how-kiro-turned-my-recipe-idea-into-a-halloween-game-39np) — DEV #flutter · 3 Dec 2026
+- [Flutter Interview Questions and Answers: 10 Worth Preparing](https://dev.to/avinash_chand_a476454f37b/flutter-interview-questions-and-answers-10-worth-preparing-52m5) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
-- [Kotlin 2.5.0 Released](https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/) — Kotlin Blog · 2 Dec 2026
+- [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Is the Infinix GT 50 Pro Worth ₹69,999 in India?](https://dev.to/mango7777/is-the-infinix-gt-50-pro-worth-69999-in-india-3j8m) — DEV #mobile · 3 Dec 2026
-- [How to get 12 testers for Google Play closed testing (for free)](https://dev.to/foxvr-sudo/how-to-get-12-testers-for-google-play-closed-testing-for-free-1mf) — DEV #android · 3 Dec 2026
+- [Your First Mobile AI Rollback: Prove Revocation Reaches the Device](https://dev.to/roronoa_/your-first-mobile-ai-rollback-prove-revocation-reaches-the-device-hce) — DEV #mobile · 3 Dec 2026
+- [Making SwiftData migrations safe to ship](https://dev.to/grimace11/making-swiftdata-migrations-safe-to-ship-59n4) — DEV #ios · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
 - [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI News · 2 Dec 2026
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
-- [Signal #145: Ergo 1.0 Lands on AI Gateway, ty 1.0 Ships, and age Goes Post-Quantum](https://dev.to/devsignal/signal-145-ergo-10-lands-on-ai-gateway-ty-10-ships-and-age-goes-post-quantum-1gaf) — DEV #ai · 3 Dec 2026
-- [كيف تعمل وكلاء Microsoft Copilot: Copilot Studio والمشغلات والفوترة](https://dev.to/yusuf_khalidd/kyf-tml-wkl-microsoft-copilot-copilot-studio-wlmshglt-wlfwtr-2i07) — DEV #agents · 3 Dec 2026
+- [Agent-Readiness Report: api.openai.com — 10/100 (F)](https://dev.to/tony_cerundolotony87pis/agent-readiness-report-apiopenaicom-10100-f-4f6g) — DEV #agents · 3 Dec 2026
+- [LLM Provider Fallback: Survive a Suspended Model](https://dev.to/jamilxt/llm-provider-fallback-survive-a-suspended-model-4432) — DEV #ai · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
