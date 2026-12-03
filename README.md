@@ -66,8 +66,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [My store listing said 10. My game ships 12. So I wrote a check.](https://dev.to/hasanabbassorathiya/my-store-listing-said-10-my-game-ships-12-so-i-wrote-a-check-4mm5) — DEV #flutter · 2 Dec 2026
-- [Bengali in a Flutter PDF needs HarfBuzz, not just a Unicode font](https://dev.to/jehadurre/bengali-in-a-flutter-pdf-needs-harfbuzz-not-just-a-unicode-font-5b6k) — DEV #dart · 2 Dec 2026
+- [Flutter Clean Architecture: A Pragmatic Folder Structure](https://dev.to/uzairxdev/flutter-clean-architecture-a-pragmatic-folder-structure-2pb1) — DEV #flutter · 3 Dec 2026
+- [What I got wrong adding a typewriter to a streaming AI chat UI](https://dev.to/stephencolor/what-i-got-wrong-adding-a-typewriter-to-a-streaming-ai-chat-ui-28bh) — DEV #dart · 2 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How AIClaw 3.13.1 Runs an Agent Turn on a Phone](https://dev.to/chowyu12/how-aiclaw-3131-runs-an-agent-turn-on-a-phone-6ga) — DEV #mobile · 3 Dec 2026
-- [My iPad Drag Reached the Mac as a Pointer-Down](https://dev.to/hexisteme/my-ipad-drag-reached-the-mac-as-a-pointer-down-5ag4) — DEV #ios · 3 Dec 2026
+- [The phone shows full Wi-Fi bars and every request fails. Captive portals and "connected" networks with no internet.](https://dev.to/minpin_proxy/the-phone-shows-full-wi-fi-bars-and-every-request-fails-captive-portals-and-connected-networks-18hn) — DEV #android · 3 Dec 2026
+- [Add a Real iPhone to Cursor, VS Code or Claude Desktop as an MCP Server](https://dev.to/maninaai/add-a-real-iphone-to-cursor-vs-code-or-claude-desktop-as-an-mcp-server-5go0) — DEV #ios · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
+- [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — Claude Code Releases · 3 Dec 2026
 - [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) — OpenAI News · 2 Dec 2026
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
 - [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face Blog · 2 Dec 2026
-- [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — Claude Code Releases · 1 Dec 2026
-- [Agent Payback Period for Usage-Billed Deployments](https://dev.to/rausal_bahtiarfadhli_d94/agent-payback-period-for-usage-billed-deployments-15oo) — DEV #ai · 3 Dec 2026
-- [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) — Simon Willison · 2 Dec 2026
+- [wrong-nebula/forma (1,179★ in <7 days) — Free Open-Source AI Breakdown](https://dev.to/vlad61758eng/wrong-nebulaforma-1179-in-7-days-free-open-source-ai-breakdown-5ff3) — DEV #ai · 3 Dec 2026
+- [MCP Server for Customer Support: Audit and Train Your Website Chatbot from Claude, ChatGPT, or Cursor](https://dev.to/shaggy_ff1d51711ce237fb5f/mcp-server-for-customer-support-audit-and-train-your-website-chatbot-from-claude-chatgpt-or-46b7) — DEV #claude · 3 Dec 2026
 
 ### 🛠️ Community & Tools
 
