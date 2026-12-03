@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 2 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 3 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🧩 Flutter & Dart
 
@@ -75,8 +75,8 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 - [Vulkan: The Essential Standard for High-Performance Android Gaming](https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming) — Android Developers Blog · 2 Dec 2026
 - [App Store Award finalists announced](https://developer.apple.com/news/?id=vb753j92) — Apple Developer News · 18 Nov 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Super App em React Native com Re.Pack - O Guia Que Eu Queria Ter Lido](https://dev.to/foodiehoodie/super-app-em-react-native-com-repack-o-guia-que-eu-queria-ter-lido-58dl) — DEV #mobile · 2 Dec 2026
-- [TZRat espiona aparelhos Android e permite controle remoto](https://dev.to/guiadeti/tzrat-espiona-aparelhos-android-e-permite-controle-remoto-1cbd) — DEV #android · 2 Dec 2026
+- [How AIClaw 3.13.1 Runs an Agent Turn on a Phone](https://dev.to/chowyu12/how-aiclaw-3131-runs-an-agent-turn-on-a-phone-6ga) — DEV #mobile · 3 Dec 2026
+- [My iPad Drag Reached the Mac as a Pointer-Down](https://dev.to/hexisteme/my-ipad-drag-reached-the-mac-as-a-pointer-down-5ag4) — DEV #ios · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 December 2026 · [Browse the full archive →](news/RE
 - [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/) — GitHub Blog — AI & ML · 2 Dec 2026
 - [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2) — Hugging Face Blog · 2 Dec 2026
 - [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — Claude Code Releases · 1 Dec 2026
-- [SQLite: 5,000 Inserts in 6 ms Instead of 1.2 s](https://dev.to/shipstackai/sqlite-5000-inserts-in-6-ms-instead-of-12-s-5aa2) — DEV #ai · 2 Dec 2026
-- [Claude Prompt Caching in Parallel: 12 Calls, 12 Cache Writes, 0 Reads](https://dev.to/ji_ai/claude-prompt-caching-in-parallel-12-calls-12-cache-writes-0-reads-3h6a) — DEV #claude · 2 Dec 2026
+- [Agent Payback Period for Usage-Billed Deployments](https://dev.to/rausal_bahtiarfadhli_d94/agent-payback-period-for-usage-billed-deployments-15oo) — DEV #ai · 3 Dec 2026
+- [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) — Simon Willison · 2 Dec 2026
 
 ### 🛠️ Community & Tools
 
