@@ -66,8 +66,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Dart for Kotlin developers: the differences that bite](https://dev.to/duong_vu_849ad2e23c665cff/dart-for-kotlin-developers-the-differences-that-bite-3jh3) — DEV #flutter · 4 Dec 2026
-- [Before You Build a Flutter App, Write Down These 5 Things](https://dev.to/rushikesh_552257522f78ffe/before-you-build-a-flutter-app-write-down-these-5-things-mak) — DEV #dart · 3 Dec 2026
+- [Flutter Exact Alarm Scheduling on Android](https://dev.to/uzairxdev/flutter-exact-alarm-scheduling-on-android-3c4f) — DEV #flutter · 4 Dec 2026
+- [My room generator passed every test and still locked players in](https://dev.to/felix-helleckes/my-room-generator-passed-every-test-and-still-locked-players-in-5hho) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Is minulo free? What can I use without paying, and what does Pro add? (iPhone and Android, 2026)](https://dev.to/ayumu_kitabayashi_8e0de96/is-minulo-free-what-can-i-use-without-paying-and-what-does-pro-add-iphone-and-android-2026-56b8) — DEV #ios · 4 Dec 2026
-- [How to Get Ready for Android's Automatic Photo Backup to Your Windows PC](https://dev.to/mango7777/how-to-get-ready-for-androids-automatic-photo-backup-to-your-windows-pc-21a5) — DEV #android · 4 Dec 2026
+- [How to Check If Your Phone's IMEI Is Registered in Indonesia (Kemenperin)](https://dev.to/jordi_alba_d647bfab06b462/how-to-check-if-your-phones-imei-is-registered-in-indonesia-kemenperin-2dmi) — DEV #android · 4 Dec 2026
+- [How I built AI food recognition that actually understands Indian meals (katoris, thalis and all)](https://dev.to/akhil_babu_040/how-i-built-ai-food-recognition-that-actually-understands-indian-meals-katoris-thalis-and-all-jj2) — DEV #mobile · 4 Dec 2026
 
 ### 🤖 AI & Agents
 
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — Hugging Face Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [Building a Shop Management System Page with greenServeFE](https://dev.to/greenservefe/building-a-shop-management-system-page-with-greenservefe-22mj) — DEV #ai · 4 Dec 2026
-- [My agent's memory was ranking by age, and the counter said otherwise](https://dev.to/butterngo/my-agents-memory-was-ranking-by-age-and-the-counter-said-otherwise-34hm) — DEV #agents · 4 Dec 2026
+- [James Stryker lança DrawSolve, calculadora de engenharia com IA](https://dev.to/guiadeti/james-stryker-lanca-drawsolve-calculadora-de-engenharia-com-ia-k17) — DEV #ai · 4 Dec 2026
+- [Claude Fable 5.2 API Pricing, Adaptive Thinking & Integration Guide: 20% Below Fable 5.1](https://dev.to/hopbase/claude-fable-52-api-pricing-adaptive-thinking-integration-guide-20-below-fable-51-4l62) — DEV #claude · 4 Dec 2026
 
 ### 🛠️ Community & Tools
 
