@@ -66,17 +66,17 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [React Native vs Flutter in 2026: An Updated Comparison](https://dev.to/tjvex/react-native-vs-flutter-in-2026-an-updated-comparison-5253) — DEV #flutter · 4 Dec 2026
-- [My room generator passed every test and still locked players in](https://dev.to/felix-helleckes/my-room-generator-passed-every-test-and-still-locked-players-in-5hho) — DEV #dart · 3 Dec 2026
+- [Why does iOS SMS AutoFill add extra digits to a verification code in Flutter?](https://dev.to/leazer/why-does-ios-sms-autofill-add-extra-digits-to-a-verification-code-in-flutter-4k4b) — DEV #flutter · 4 Dec 2026
+- [Dart for Kotlin developers: the differences that bite](https://dev.to/duong_vu_849ad2e23c665cff/dart-for-kotlin-developers-the-differences-that-bite-3jh3) — DEV #dart · 4 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
+- [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
-- [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How to run Linux on an Android phone without root](https://dev.to/salvus_paul_714811ed6545d/how-to-run-linux-on-an-android-phone-without-root-mci) — DEV #android · 4 Dec 2026
-- [How to Try iOS 27.3 Beta 1 and What to Test First](https://dev.to/mango7777/how-to-try-ios-273-beta-1-and-what-to-test-first-339c) — DEV #ios · 4 Dec 2026
+- [Telegram warned iPhone users they are being hacked. The attack starts with a link.](https://dev.to/relayshield/telegram-warned-iphone-users-they-are-being-hacked-the-attack-starts-with-a-link-1pla) — DEV #ios · 4 Dec 2026
+- [App store review isn't a gate — it's a feedback loop I treated as a wall](https://dev.to/imapphelp/app-store-review-isnt-a-gate-its-a-feedback-loop-i-treated-as-a-wall-2ddj) — DEV #android · 4 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [Bulk Demand for AI API Resources – Looking for Providers](https://dev.to/vicky-22/bulk-demand-for-ai-api-resources-looking-for-providers-3420) — DEV #ai · 4 Dec 2026
-- [权限提示停不下来，或一打开就像全放开了？先核对 Claude Code 的权限模式](https://dev.to/quickrouter/quan-xian-ti-shi-ting-bu-xia-lai-huo-da-kai-jiu-xiang-quan-fang-kai-liao-xian-he-dui-claude-code-de-quan-xian-mo-shi-302a) — DEV #claude · 4 Dec 2026
+- [EwokOS Is Setting CUDA Free](https://dev.to/yorkie/ewokos-is-setting-cuda-free-k2l) — DEV #ai · 4 Dec 2026
+- [Daydreams ($DREAMS): The $5 Task That Explains the Whole Agent Economy](https://dev.to/xcuz1999beep/daydreams-dreams-the-5-task-that-explains-the-whole-agent-economy-3db7) — DEV #agents · 4 Dec 2026
 
 ### 🛠️ Community & Tools
 
