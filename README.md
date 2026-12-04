@@ -62,12 +62,12 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter & Dart
 
-- [dart_internal-v0.2.20](https://github.com/dart-lang/sdk/releases/tag/dart_internal-v0.2.20) — Dart SDK Releases · 3 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Why I built an E2E-encrypted bug reporter after working on a 60-team mobile app](https://dev.to/miguelhangelh/why-i-built-an-e2e-encrypted-bug-reporter-after-working-on-a-60-team-mobile-app-1lge) — DEV #flutter · 4 Dec 2026
-- [Dart for Kotlin developers: the differences that bite](https://dev.to/duong_vu_849ad2e23c665cff/dart-for-kotlin-developers-the-differences-that-bite-3jh3) — DEV #dart · 4 Dec 2026
+- [Arabic RTL in Flutter: seven problems and how a real project handles them](https://dev.to/mohamedsalman_dev/arabic-rtl-in-flutter-seven-problems-and-how-a-real-project-handles-them-4kg2) — DEV #flutter · 4 Dec 2026
+- [How to Hire Dedicated Flutter Developers](https://dev.to/roman_oliinychenko/how-to-hire-dedicated-flutter-developers-1elf) — DEV #dart · 4 Dec 2026
+- [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Google Retired Its Mobile-Friendly Test: The 6 Technical Checks That Actually Matter in 2026](https://dev.to/siteredraft/google-retired-its-mobile-friendly-test-the-6-technical-checks-that-actually-matter-in-2026-4o08) — DEV #mobile · 4 Dec 2026
-- [Meta lança agente de IA Muse no Brasil com acesso pelo WhatsApp; limite grátis não divulgado](https://dev.to/guiadeti/meta-lanca-agente-de-ia-muse-no-brasil-com-acesso-pelo-whatsapp-limite-gratis-nao-divulgado-30c5) — DEV #android · 4 Dec 2026
+- [A short note on two side projects: Payblast and Locales](https://dev.to/oivoodoo/a-short-note-on-two-side-projects-payblast-and-locales-1ga0) — DEV #mobile · 4 Dec 2026
+- [How we run CreaNext from our phones: building our own Admin and Support apps](https://dev.to/amandubey_cn/how-we-run-creanext-from-our-phones-building-our-own-admin-and-support-apps-df0) — DEV #android · 4 Dec 2026
 
 ### AI & Agents
 
-- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
+- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
+- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [Zero trust sandboxes for AI agents: non-human identity, secrets and access](https://dev.to/drew_60e8126e2de2f177050e/zero-trust-sandboxes-for-ai-agents-non-human-identity-secrets-and-access-2dgd) — DEV #agents · 4 Dec 2026
-- [I Joined Luluway. Here’s Why Agentic Booking Is Harder Than a Better Chatbot](https://dev.to/iamthedev/i-joined-luluway-heres-why-agentic-booking-is-harder-than-a-better-chatbot-211h) — DEV #ai · 4 Dec 2026
+- [How to Build Better RAG Systems for Complex Documents Using ColPali](https://dev.to/knipun/how-to-build-better-rag-systems-for-complex-documents-using-colpali-2mdi) — DEV #ai · 4 Dec 2026
+- [Before a vendor's AI agent books your freight: 10 questions for shippers, from the first 3PL on x402](https://dev.to/nettrux/before-a-vendors-ai-agent-books-your-freight-10-questions-for-shippers-from-the-first-3pl-on-x402-2meo) — DEV #agents · 4 Dec 2026
 
 ### Community & Tools
 
