@@ -7,10 +7,10 @@
     "readme_items_per_source": 1
   },
   "categories": [
-    {"name": "Flutter & Dart", "emoji": "🧩"},
-    {"name": "Mobile (Android & iOS)", "emoji": "📱"},
-    {"name": "AI & Agents", "emoji": "🤖"},
-    {"name": "Community & Tools", "emoji": "🛠️"}
+    {"name": "Flutter & Dart"},
+    {"name": "Mobile (Android & iOS)"},
+    {"name": "AI & Agents"},
+    {"name": "Community & Tools"}
   ],
   "feeds": [
     { "name": "Flutter Blog", "url": "https://flutter.dev/blog/feed.xml", "category": "Flutter & Dart", "type": "official", "enabled": true },

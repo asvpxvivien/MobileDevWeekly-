@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="MobileDevWeekly — The mobile developer's news hub: Flutter, Dart, Android, iOS, AI & Agents" width="100%">
 
-# 📱 MobileDevWeekly
+# MobileDevWeekly
 
 **A curated hub for mobile developers: Flutter, Dart, Android, iOS, APIs, tools, AI and open-source resources.**
 
@@ -12,7 +12,7 @@ Updated automatically from trusted RSS feeds.
 [![Last commit](https://img.shields.io/github/last-commit/asvpxvivien/MobileDevWeekly-?label=last%20update)](https://github.com/asvpxvivien/MobileDevWeekly-/commits)
 [![Stars](https://img.shields.io/github/stars/asvpxvivien/MobileDevWeekly-?style=flat&logo=github)](https://github.com/asvpxvivien/MobileDevWeekly-/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#-contributing)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](#contributing)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -24,7 +24,7 @@ Updated automatically from trusted RSS feeds.
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 - [Latest Updates](#-latest-updates)
@@ -38,7 +38,7 @@ Updated automatically from trusted RSS feeds.
 - [Contributing](#-contributing)
 - [License](#-license)
 
-## 💡 About
+## About
 
 **MobileDevWeekly** is a public, continuously updated collection of useful resources for mobile developers.
 
@@ -53,14 +53,14 @@ It focuses on practical and high-quality content around:
 
 The goal is simple: **help mobile developers discover useful resources without spending hours searching.**
 
-## 🚀 Latest Updates
+## Latest Updates
 
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
 _Last automatic update: 4 December 2026 · [Browse the full archive →](news/README.md)_
 
-### 🧩 Flutter & Dart
+### Flutter & Dart
 
 - [dart_internal-v0.2.20](https://github.com/dart-lang/sdk/releases/tag/dart_internal-v0.2.20) — Dart SDK Releases · 3 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
@@ -69,7 +69,7 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Letting users edit what the AI remembers: building memory for a story app with Flutter, Supabase and DeepSeek](https://dev.to/fatihbuilds/letting-users-edit-what-the-ai-remembers-building-memory-for-a-story-app-with-flutter-supabase-2ejl) — DEV #flutter · 4 Dec 2026
 - [Dart for Kotlin developers: the differences that bite](https://dev.to/duong_vu_849ad2e23c665cff/dart-for-kotlin-developers-the-differences-that-bite-3jh3) — DEV #dart · 4 Dec 2026
 
-### 📱 Mobile (Android & iOS)
+### Mobile (Android & iOS)
 
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
@@ -78,7 +78,7 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Is Your Nothing Phone Getting Nothing OS 5.0 Yet?](https://dev.to/mango7777/is-your-nothing-phone-getting-nothing-os-50-yet-5e4c) — DEV #android · 4 Dec 2026
 - [Building a calm iPhone app: a pressure widget that admits when its forecast is old](https://dev.to/johnny_nguyen/building-a-calm-iphone-app-a-pressure-widget-that-admits-when-its-forecast-is-old-4k2i) — DEV #ios · 4 Dec 2026
 
-### 🤖 AI & Agents
+### AI & Agents
 
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — Hugging Face Blog · 4 Dec 2026
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
@@ -87,17 +87,17 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [A folder named allow_dir_evil passed the check. How the Filesystem MCP server got out of its allowed directory](https://dev.to/bloqarl/a-folder-named-allowdirevil-passed-the-check-how-the-filesystem-mcp-server-got-out-of-its-3a5e) — DEV #ai · 4 Dec 2026
 - [When the Agent Goes Silent, Nothing Is Happening — AI Agent Silent Failure and the 8-Hour Wall](https://dev.to/sriharsha_cr/when-the-agent-goes-silent-nothing-is-happening-ai-agent-silent-failure-and-the-8-hour-wall-5gkl) — DEV #agents · 4 Dec 2026
 
-### 🛠️ Community & Tools
+### Community & Tools
 
 - [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/) — Stack Overflow Blog · 4 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
-## 📚 News Archive
+## News Archive
 
 Every collected article is kept in the [**news archive**](news/README.md), organized by month and category. Nothing gets lost when the list above is refreshed.
 
-## 🧩 Flutter & Dart
+## Flutter & Dart
 
 - [Flutter Documentation](https://docs.flutter.dev/) — official guides and API reference
 - [Dart Documentation](https://dart.dev/) — language tour, tutorials and tools
@@ -107,7 +107,7 @@ Every collected article is kept in the [**news archive**](news/README.md), organ
 - [Flutter Samples](https://github.com/flutter/samples) — official sample apps
 - [Awesome Flutter](https://github.com/Solido/awesome-flutter) — a large curated list of Flutter resources
 
-## 📱 Mobile Platforms
+## Mobile Platforms
 
 - [Android Developers](https://developer.android.com/) — official Android documentation
 - [Kotlin Documentation](https://kotlinlang.org/docs/home.html) — the language behind modern Android
@@ -115,7 +115,7 @@ Every collected article is kept in the [**news archive**](news/README.md), organ
 - [Swift Documentation](https://www.swift.org/documentation/) — the Swift language
 - [Firebase](https://firebase.google.com/) — backend services for mobile apps
 
-## 🔌 Useful APIs
+## Useful APIs
 
 - [REST Countries](https://restcountries.com/) — country data, free and without API key
 - [OpenWeather](https://openweathermap.org/api) — weather data with a free tier
@@ -123,7 +123,7 @@ Every collected article is kept in the [**news archive**](news/README.md), organ
 - [NewsAPI](https://newsapi.org/) — news headlines (free for development)
 - [Supabase](https://supabase.com/) — open-source backend: database, auth and storage
 
-## 🤖 AI Tools for Developers
+## AI Tools for Developers
 
 - [GitHub Copilot](https://github.com/features/copilot) — AI pair programmer
 - [Cursor](https://cursor.com/) — AI-powered code editor
@@ -132,7 +132,7 @@ Every collected article is kept in the [**news archive**](news/README.md), organ
 - [Perplexity](https://www.perplexity.ai/) — AI-powered search engine
 - [Hugging Face](https://huggingface.co/) — open-source models, datasets and demos
 
-## 🎨 UI & Design Inspiration
+## UI & Design Inspiration
 
 - [Dribbble](https://dribbble.com/) — design inspiration from the community
 - [Mobbin](https://mobbin.com/) — library of real mobile app screens
@@ -140,7 +140,7 @@ Every collected article is kept in the [**news archive**](news/README.md), organ
 - [Figma Community](https://www.figma.com/community) — free files, kits and plugins
 - [Material Design](https://m3.material.io/) — Google's design system
 
-## 📦 Useful Packages
+## Useful Packages
 
 - [Riverpod](https://pub.dev/packages/flutter_riverpod) — reactive state management
 - [Bloc](https://pub.dev/packages/flutter_bloc) — predictable state management
@@ -149,7 +149,7 @@ Every collected article is kept in the [**news archive**](news/README.md), organ
 - [Freezed](https://pub.dev/packages/freezed) — code generation for immutable classes
 - [Supabase Flutter](https://pub.dev/packages/supabase_flutter) — Supabase client for Flutter
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! If you know a useful article, tool, API, package or open-source project, feel free to open an issue or submit a pull request.
 
@@ -171,12 +171,12 @@ Please make sure the resource is:
 
 > Please do not edit the content between the `NEWS-START` and `NEWS-END` markers: it is generated automatically.
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-⭐ If this hub helps you, consider giving it a star!
+If this hub helps you, consider giving it a star!
 
 </div>

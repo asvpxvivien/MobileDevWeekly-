@@ -1,4 +1,4 @@
-# 📚 MobileDevWeekly — News Archive
+# MobileDevWeekly — News Archive
 
 [← Back to the main page](../README.md)
 
@@ -7,14 +7,14 @@ This archive is updated automatically from the sources listed in [`sources/feeds
 
 Each monthly page lists the newest updates first, grouped by category:
 
-- 🧩 **Flutter & Dart** — official blogs, releases and community tutorials
-- 📱 **Mobile (Android & iOS)** — Android, Kotlin, Apple and Swift news
-- 🤖 **AI & Agents** — AI models, coding agents and developer AI tools
-- 🛠️ **Community & Tools** — developer tools, open source and community stories
+- **Flutter & Dart** — official blogs, releases and community tutorials
+- **Mobile (Android & iOS)** — Android, Kotlin, Apple and Swift news
+- **AI & Agents** — AI models, coding agents and developer AI tools
+- **Community & Tools** — developer tools, open source and community stories
 
 An article is never listed twice: once it appears in the archive, it is skipped in future updates.
 
-## 🗓️ Months
+## Months
 
 <!-- INDEX-START -->
 ### 2026
