@@ -66,7 +66,7 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter vs React Native in 2027: How to Choose](https://dev.to/mobilions/flutter-vs-react-native-in-2026-how-to-choose-1akc) — DEV #flutter · 4 Dec 2026
+- [React Native vs Flutter in 2026: An Updated Comparison](https://dev.to/tjvex/react-native-vs-flutter-in-2026-an-updated-comparison-5253) — DEV #flutter · 4 Dec 2026
 - [My room generator passed every test and still locked players in](https://dev.to/felix-helleckes/my-room-generator-passed-every-test-and-still-locked-players-in-5hho) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [What do you do when it works on your phone but not on theirs?](https://dev.to/userxnom/what-do-you-do-when-it-works-on-your-phone-but-not-on-theirs-12ga) — DEV #android · 4 Dec 2026
-- [Forty-nine combat effects and every hero portrait, drawn by one person](https://dev.to/studioashbell/forty-nine-combat-effects-and-every-hero-portrait-drawn-by-one-person-5g7c) — DEV #mobile · 4 Dec 2026
+- [How to run Linux on an Android phone without root](https://dev.to/salvus_paul_714811ed6545d/how-to-run-linux-on-an-android-phone-without-root-mci) — DEV #android · 4 Dec 2026
+- [How to Try iOS 27.3 Beta 1 and What to Test First](https://dev.to/mango7777/how-to-try-ios-273-beta-1-and-what-to-test-first-339c) — DEV #ios · 4 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,13 +84,13 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [Working with long-context coding tasks in Ergo AI](https://dev.to/sfxv3_audio/working-with-long-context-coding-tasks-in-ergo-ai-2i0k) — DEV #ai · 4 Dec 2026
-- [AI agents installed unregistered packages listed in vendors' own llms.txt files](https://dev.to/ramdai_bista/ai-agents-installed-unregistered-packages-listed-in-vendors-own-llmstxt-files-3eok) — DEV #agents · 4 Dec 2026
+- [Bulk Demand for AI API Resources – Looking for Providers](https://dev.to/vicky-22/bulk-demand-for-ai-api-resources-looking-for-providers-3420) — DEV #ai · 4 Dec 2026
+- [权限提示停不下来，或一打开就像全放开了？先核对 Claude Code 的权限模式](https://dev.to/quickrouter/quan-xian-ti-shi-ting-bu-xia-lai-huo-da-kai-jiu-xiang-quan-fang-kai-liao-xian-he-dui-claude-code-de-quan-xian-mo-shi-302a) — DEV #claude · 4 Dec 2026
 
 ### 🛠️ Community & Tools
 
 - [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/) — Stack Overflow Blog · 4 Dec 2026
-- [Warp bets on the software factory](https://changelog.com/podcast/693) — Changelog · 24 Nov 2026
+- [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
 ## 📚 News Archive
