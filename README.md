@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 3 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 4 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### 🧩 Flutter & Dart
 
@@ -66,8 +66,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [How to Stop AI Coding Assistants from Leaking Your API Keys (4-Layer Defense Guide)](https://dev.to/vinittailor/how-to-stop-ai-coding-assistants-from-leaking-your-api-keys-4-layer-defense-guide-j3l) — DEV #flutter · 3 Dec 2026
-- [Fixing CERTIFICATE_VERIFY_FAILED in Flutter Windows apps (without disabling SSL)](https://dev.to/ankur_kumar_75b0be936c97c/fixing-certificateverifyfailed-in-flutter-windows-apps-without-disabling-ssl-2a4p) — DEV #dart · 3 Dec 2026
+- [Add Desktop Support to an Existing Flutter Project](https://dev.to/andrewll/add-desktop-support-to-an-existing-flutter-project-1965) — DEV #flutter · 3 Dec 2026
+- [Before You Build a Flutter App, Write Down These 5 Things](https://dev.to/rushikesh_552257522f78ffe/before-you-build-a-flutter-app-write-down-these-5-things-mak) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How we check every Gamblish app update before you get it](https://dev.to/bomdi/how-we-check-every-gamblish-app-update-before-you-get-it-hci) — DEV #mobile · 3 Dec 2026
-- [Winamp and Spotify's bastard child: I built a music player in Rust](https://dev.to/coder_b/winamp-and-spotifys-bastard-child-i-built-a-music-player-in-rust-h8l) — DEV #android · 3 Dec 2026
+- [When Apple Vision Drops the Minus Sign in a Document Diff](https://dev.to/hexisteme/when-apple-vision-drops-the-minus-sign-in-a-document-diff-26ai) — DEV #ios · 4 Dec 2026
+- [What Happens When You Dial a USSD Code? From Selling SIM Cards to Understanding Backend Systems](https://dev.to/user49324809/what-happens-when-you-dial-a-ussd-code-from-selling-sim-cards-to-understanding-backend-systems-415j) — DEV #mobile · 3 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 3 December 2026 · [Browse the full archive →](news/RE
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
 - [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — Hugging Face Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [The MCP Token Firewall: Cutting Coding Agent Context Bloat by Over 85%](https://dev.to/jcorners68/the-mcp-token-firewall-cutting-coding-agent-context-bloat-by-over-85-fjk) — DEV #ai · 3 Dec 2026
-- [What AI agents actually change about teamwork](https://dev.to/dsdevwaqas/what-ai-agents-actually-change-about-teamwork-5b3i) — DEV #agents · 3 Dec 2026
+- [EDINET code list: every ticker ends in 0](https://dev.to/ikkun1222/edinet-code-list-every-ticker-ends-in-0-3an9) — DEV #agents · 4 Dec 2026
+- [Muse invite code 7X9HP9 — 1 billion free tokens for new users](https://dev.to/museforlucs/muse-invite-code-7x9hp9-1-billion-free-tokens-for-new-users-1b3h) — DEV #ai · 4 Dec 2026
 
 ### 🛠️ Community & Tools
 
