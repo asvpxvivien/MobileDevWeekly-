@@ -66,7 +66,7 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter Exact Alarm Scheduling on Android](https://dev.to/uzairxdev/flutter-exact-alarm-scheduling-on-android-3c4f) — DEV #flutter · 4 Dec 2026
+- [Flutter vs React Native in 2027: How to Choose](https://dev.to/mobilions/flutter-vs-react-native-in-2026-how-to-choose-1akc) — DEV #flutter · 4 Dec 2026
 - [My room generator passed every test and still locked players in](https://dev.to/felix-helleckes/my-room-generator-passed-every-test-and-still-locked-players-in-5hho) — DEV #dart · 3 Dec 2026
 
 ### 📱 Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [What Spring AI Agent Means for Koog Users](https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/) — Kotlin Blog · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How to Check If Your Phone's IMEI Is Registered in Indonesia (Kemenperin)](https://dev.to/jordi_alba_d647bfab06b462/how-to-check-if-your-phones-imei-is-registered-in-indonesia-kemenperin-2dmi) — DEV #android · 4 Dec 2026
-- [How I built AI food recognition that actually understands Indian meals (katoris, thalis and all)](https://dev.to/akhil_babu_040/how-i-built-ai-food-recognition-that-actually-understands-indian-meals-katoris-thalis-and-all-jj2) — DEV #mobile · 4 Dec 2026
+- [What do you do when it works on your phone but not on theirs?](https://dev.to/userxnom/what-do-you-do-when-it-works-on-your-phone-but-not-on-theirs-12ga) — DEV #android · 4 Dec 2026
+- [Forty-nine combat effects and every hero portrait, drawn by one person](https://dev.to/studioashbell/forty-nine-combat-effects-and-every-hero-portrait-drawn-by-one-person-5g7c) — DEV #mobile · 4 Dec 2026
 
 ### 🤖 AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — OpenAI News · 3 Dec 2026
-- [James Stryker lança DrawSolve, calculadora de engenharia com IA](https://dev.to/guiadeti/james-stryker-lanca-drawsolve-calculadora-de-engenharia-com-ia-k17) — DEV #ai · 4 Dec 2026
-- [Claude Fable 5.2 API Pricing, Adaptive Thinking & Integration Guide: 20% Below Fable 5.1](https://dev.to/hopbase/claude-fable-52-api-pricing-adaptive-thinking-integration-guide-20-below-fable-51-4l62) — DEV #claude · 4 Dec 2026
+- [Working with long-context coding tasks in Ergo AI](https://dev.to/sfxv3_audio/working-with-long-context-coding-tasks-in-ergo-ai-2i0k) — DEV #ai · 4 Dec 2026
+- [AI agents installed unregistered packages listed in vendors' own llms.txt files](https://dev.to/ramdai_bista/ai-agents-installed-unregistered-packages-listed-in-vendors-own-llmstxt-files-3eok) — DEV #agents · 4 Dec 2026
 
 ### 🛠️ Community & Tools
 
-- [Closing the knowledge loop](https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/) — Stack Overflow Blog · 2 Dec 2026
+- [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/) — Stack Overflow Blog · 4 Dec 2026
 - [Warp bets on the software factory](https://changelog.com/podcast/693) — Changelog · 24 Nov 2026
 <!-- NEWS-END -->
 
