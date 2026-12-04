@@ -72,11 +72,11 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 ### Mobile (Android & iOS)
 
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
+- [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
-- [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
+- [5 Things to Weigh Before the Ai+ Nova 2 Power 5G Price Goes Up](https://dev.to/mango7777/5-things-to-weigh-before-the-ai-nova-2-power-5g-price-goes-up-1e2n) — DEV #mobile · 4 Dec 2026
 - [Smart Play APK: A Free Way to Watch Movies, Series and Live TV on Android](https://dev.to/smartplayapk/smart-play-apk-a-free-way-to-watch-movies-series-and-live-tv-on-android-1881) — DEV #android · 4 Dec 2026
-- [Three bugs I shipped in a Capacitor iOS app, and how small the fixes were](https://dev.to/umdia/three-bugs-i-shipped-in-a-capacitor-ios-app-and-how-small-the-fixes-were-5g4j) — DEV #ios · 4 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [ZONING CANNOT FIX A GRID CODE PROBLEM](https://dev.to/voltedgedigital/zoning-cannot-fix-a-grid-code-problem-p6g) — DEV #ai · 4 Dec 2026
-- [The knowledge graph was worth two points. Taking the arithmetic away from the model was worth thirty.](https://dev.to/anant_kumar_bf65d0d3994d3/the-knowledge-graph-was-worth-two-points-taking-the-arithmetic-away-from-the-model-was-worth-24n3) — DEV #agents · 4 Dec 2026
+- [China Likely Used AI Tool To Break Into CIA And FBI Networks](https://dev.to/fathomnews/china-likely-used-ai-tool-to-break-into-cia-and-fbi-networks-4e50) — DEV #ai · 4 Dec 2026
+- [Why Your Claude Prompt Cache Never Hits: 6 Causes and the Fix for Each](https://dev.to/mvplab/why-your-claude-prompt-cache-never-hits-6-causes-and-the-fix-for-each-2f6p) — DEV #claude · 4 Dec 2026
 
 ### Community & Tools
 
