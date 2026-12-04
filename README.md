@@ -65,7 +65,7 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Arabic RTL in Flutter: seven problems and how a real project handles them](https://dev.to/mohamedsalman_dev/arabic-rtl-in-flutter-seven-problems-and-how-a-real-project-handles-them-4kg2) — DEV #flutter · 4 Dec 2026
+- [Building a worldwide marine chartplotter in Flutter: depth contours, a three.js 3D view and offline tiles](https://dev.to/myblogtime/building-a-worldwide-marine-chartplotter-in-flutter-depth-contours-a-threejs-3d-view-and-offline-5c0k) — DEV #flutter · 4 Dec 2026
 - [How to Hire Dedicated Flutter Developers](https://dev.to/roman_oliinychenko/how-to-hire-dedicated-flutter-developers-1elf) — DEV #dart · 4 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
@@ -75,17 +75,17 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [Android 17 QPR2 is live in AOSP](https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp) — Android Developers Blog · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [A short note on two side projects: Payblast and Locales](https://dev.to/oivoodoo/a-short-note-on-two-side-projects-payblast-and-locales-1ga0) — DEV #mobile · 4 Dec 2026
-- [How we run CreaNext from our phones: building our own Admin and Support apps](https://dev.to/amandubey_cn/how-we-run-creanext-from-our-phones-building-our-own-admin-and-support-apps-df0) — DEV #android · 4 Dec 2026
+- [Smart Play APK: A Free Way to Watch Movies, Series and Live TV on Android](https://dev.to/smartplayapk/smart-play-apk-a-free-way-to-watch-movies-series-and-live-tv-on-android-1881) — DEV #android · 4 Dec 2026
+- [Three bugs I shipped in a Capacitor iOS app, and how small the fixes were](https://dev.to/umdia/three-bugs-i-shipped-in-a-capacitor-ios-app-and-how-small-the-fixes-were-5g4j) — DEV #ios · 4 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
-- [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — Claude Code Releases · 3 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [How to Build Better RAG Systems for Complex Documents Using ColPali](https://dev.to/knipun/how-to-build-better-rag-systems-for-complex-documents-using-colpali-2mdi) — DEV #ai · 4 Dec 2026
-- [Before a vendor's AI agent books your freight: 10 questions for shippers, from the first 3PL on x402](https://dev.to/nettrux/before-a-vendors-ai-agent-books-your-freight-10-questions-for-shippers-from-the-first-3pl-on-x402-2meo) — DEV #agents · 4 Dec 2026
+- [ZONING CANNOT FIX A GRID CODE PROBLEM](https://dev.to/voltedgedigital/zoning-cannot-fix-a-grid-code-problem-p6g) — DEV #ai · 4 Dec 2026
+- [The knowledge graph was worth two points. Taking the arithmetic away from the model was worth thirty.](https://dev.to/anant_kumar_bf65d0d3994d3/the-knowledge-graph-was-worth-two-points-taking-the-arithmetic-away-from-the-model-was-worth-24n3) — DEV #agents · 4 Dec 2026
 
 ### Community & Tools
 
