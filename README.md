@@ -65,7 +65,7 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Building Readdio: An AI News Ecosystem with a Logic-Judged Debate Arena & Voice Q&A](https://dev.to/readdio_5291a91d13d7a08db/building-readdio-an-ai-news-ecosystem-with-a-logic-judged-debate-arena-voice-qa-1c5d) — DEV #flutter · 5 Dec 2026
+- [Three bugs a Flutter Kanban board only shows once you drag](https://dev.to/stephencolor/three-bugs-a-flutter-kanban-board-only-shows-once-you-drag-3a05) — DEV #flutter · 5 Dec 2026
 - [arabic_text_utils: التفقيط والأرقام والـ slugs للنص العربي بـ Dart خالص](https://dev.to/abdeldjalilchougui/arabictextutils-ltfqyt-wlrqm-wl-slugs-llns-lrby-b-dart-khls-3o0) — DEV #dart · 5 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
@@ -75,17 +75,17 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Moving iOS count strings to Xcode's generated string symbols](https://dev.to/puritanic/moving-ios-count-strings-to-xcodes-generated-string-symbols-49pk) — DEV #ios · 5 Dec 2026
-- [Shipping a TWA to Google Play: asset links, then 12 testers](https://dev.to/ontestapp/shipping-a-twa-to-google-play-asset-links-then-12-testers-14j) — DEV #android · 5 Dec 2026
+- [The best ASO tools in 2026, compared](https://dev.to/tarek369/the-best-aso-tools-in-2026-compared-77m) — DEV #android · 5 Dec 2026
+- [Best TikTok marketing tools for mobile apps (2026)](https://dev.to/vidur_saini/best-tiktok-marketing-tools-for-mobile-apps-2026-1c5k) — DEV #mobile · 5 Dec 2026
 
 ### AI & Agents
 
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI News · 5 Dec 2026
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Two AI agents grab the same task. I tested Vercel Board's leases locally](https://dev.to/dukeonai/two-ai-agents-grab-the-same-task-i-tested-vercel-boards-leases-locally-1bha) — DEV #agents · 5 Dec 2026
-- [Maintaining Claude Code and Codex instruction files](https://dev.to/puritanic/maintaining-claude-code-and-codex-instruction-files-nhd) — DEV #ai · 5 Dec 2026
+- [How to Run Molmo3-8B Locally on a 24 GB GPU (It Beats GPT-6 Astra at 3D)](https://dev.to/alanwest/how-to-run-molmo3-8b-locally-on-a-24-gb-gpu-it-beats-gpt-6-astra-at-3d-24l6) — DEV #ai · 5 Dec 2026
+- [AI Agent Và Multi-Agent: Khác Nhau Như Thế Nào?](https://dev.to/tieushare/ai-agent-va-multi-agent-khac-nhau-nhu-the-nao-3kk0) — DEV #agents · 5 Dec 2026
 
 ### Community & Tools
 
