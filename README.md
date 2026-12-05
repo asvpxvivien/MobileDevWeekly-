@@ -84,8 +84,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [How to Run Molmo3-8B Locally on a 24 GB GPU (It Beats GPT-6 Astra at 3D)](https://dev.to/alanwest/how-to-run-molmo3-8b-locally-on-a-24-gb-gpu-it-beats-gpt-6-astra-at-3d-24l6) — DEV #ai · 5 Dec 2026
-- [AI Agent Và Multi-Agent: Khác Nhau Như Thế Nào?](https://dev.to/tieushare/ai-agent-va-multi-agent-khac-nhau-nhu-the-nao-3kk0) — DEV #agents · 5 Dec 2026
+- [Early-Stage Scaling Operations Priorities for AI Founders: A Practical Startup Checklist](https://dev.to/tvheloixblogs/early-stage-scaling-operations-priorities-for-ai-founders-a-practical-startup-checklist-49k4) — DEV #ai · 5 Dec 2026
+- [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — Simon Willison · 5 Dec 2026
 
 ### Community & Tools
 
