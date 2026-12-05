@@ -75,8 +75,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [When Does the init Block Run in Kotlin?](https://dev.to/imayankkumar/when-does-the-init-block-run-in-kotlin-4440) — DEV #android · 5 Dec 2026
-- [Letting users correct an on-device audio classifier: relabel, recompute, forget](https://dev.to/airynight/letting-users-correct-an-on-device-audio-classifier-relabel-recompute-forget-4a7l) — DEV #mobile · 5 Dec 2026
+- [App Store app ID: 4 Ways to Find It for Any iOS App](https://dev.to/extensionbooster/app-store-app-id-4-ways-to-find-it-for-any-ios-app-eoc) — DEV #ios · 5 Dec 2026
+- [I checked my own app's metadata with packet captures. Here's what the server, Google and Apple actually see.](https://dev.to/umberaapp/i-wrote-that-my-server-cant-tell-who-you-talk-to-then-i-tried-to-prove-myself-wrong-56f) — DEV #android · 5 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [How to Cut Your LLM API Bill by 70%+ in 2026 (With Real Token Math)](https://dev.to/q_tgrg_17a6e6e36ed92ce8c9/how-to-cut-your-llm-api-bill-by-70-in-2026-with-real-token-math-35hp) — DEV #ai · 5 Dec 2026
-- [How I Tried to Save My Own People While I Still Needed Saving Myself](https://dev.to/special_month_fe97b24bc74/how-i-tried-to-save-my-own-people-while-i-still-needed-saving-myself-4584) — DEV #agents · 5 Dec 2026
+- [Google Antigravity Doesn't Have a Mobile App Yet — So I Built PocketAGY (Self-Hosted iOS/Android PWA)](https://dev.to/thnh_tphan_3fb70b2963/google-antigravity-doesnt-have-a-mobile-app-yet-so-i-built-pocketagy-self-hosted-iosandroid-4kig) — DEV #ai · 5 Dec 2026
+- [Two ways to let an AI agent post for you in Refract](https://dev.to/refractsocial/two-ways-to-let-an-ai-agent-post-for-you-in-refract-2pp0) — DEV #claude · 5 Dec 2026
 
 ### Community & Tools
 
