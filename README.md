@@ -58,14 +58,14 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 4 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 5 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
+- [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
-- [\[3.50\] Changelog for 3.50.1 (#196936)](https://github.com/flutter/flutter/releases/tag/3.50.1) — Flutter Releases · 19 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Building a worldwide marine chartplotter in Flutter: depth contours, a three.js 3D view and offline tiles](https://dev.to/myblogtime/building-a-worldwide-marine-chartplotter-in-flutter-depth-contours-a-threejs-3d-view-and-offline-5c0k) — DEV #flutter · 4 Dec 2026
+- [apk_inspector: اقرأ توقيعات تطبيقات Android وصلاحياتها ومكوّناتها من Flutter](https://dev.to/abdeldjalilchougui/apkinspector-qr-twqyt-ttbyqt-android-wslhyth-wmkwwnth-mn-flutter-2l1m) — DEV #flutter · 4 Dec 2026
 - [How to Hire Dedicated Flutter Developers](https://dev.to/roman_oliinychenko/how-to-hire-dedicated-flutter-developers-1elf) — DEV #dart · 4 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [5 Things to Weigh Before the Ai+ Nova 2 Power 5G Price Goes Up](https://dev.to/mango7777/5-things-to-weigh-before-the-ai-nova-2-power-5g-price-goes-up-1e2n) — DEV #mobile · 4 Dec 2026
-- [Smart Play APK: A Free Way to Watch Movies, Series and Live TV on Android](https://dev.to/smartplayapk/smart-play-apk-a-free-way-to-watch-movies-series-and-live-tv-on-android-1881) — DEV #android · 4 Dec 2026
+- [Battery Optimization Challenges in Android Geofencing: My Lessons from Muffle](https://dev.to/haseebthedev0/battery-optimization-challenges-in-android-geofencing-my-lessons-from-muffle-3dkj) — DEV #android · 5 Dec 2026
+- [How I Kept Reading History Intact While Rewriting Card Bodies](https://dev.to/hexisteme/how-i-kept-reading-history-intact-while-rewriting-card-bodies-3nfl) — DEV #ios · 5 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 4 December 2026 · [Browse the full archive →](news/RE
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [China Likely Used AI Tool To Break Into CIA And FBI Networks](https://dev.to/fathomnews/china-likely-used-ai-tool-to-break-into-cia-and-fbi-networks-4e50) — DEV #ai · 4 Dec 2026
-- [Why Your Claude Prompt Cache Never Hits: 6 Causes and the Fix for Each](https://dev.to/mvplab/why-your-claude-prompt-cache-never-hits-6-causes-and-the-fix-for-each-2f6p) — DEV #claude · 4 Dec 2026
+- [Novo Hamburgo é selecionada para programa nacional de IA para servidores públicos](https://dev.to/guiadeti/novo-hamburgo-e-selecionada-para-programa-nacional-de-ia-para-servidores-publicos-3pe1) — DEV #ai · 5 Dec 2026
+- [Metaharness Routing with Retort - 84% cheaper than Opus](https://dev.to/adrianco_54/metaharness-routing-with-retort-84-cheaper-than-opus-52o3) — DEV #claude · 5 Dec 2026
 
 ### Community & Tools
 
