@@ -65,8 +65,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter Workmanager: Background Tasks](https://dev.to/uzairxdev/flutter-workmanager-background-tasks-2e2o) — DEV #flutter · 5 Dec 2026
-- [Parsing M3U playlists in Dart: what the format really looks like (and what breaks)](https://dev.to/walistv/parsing-m3u-playlists-in-dart-what-the-format-really-looks-like-and-what-breaks-20of) — DEV #dart · 4 Dec 2026
+- [16 KB page size 1 February 2027: fix your update](https://dev.to/israr-kundi/16-kb-page-size-1-february-2027-fix-your-update-311i) — DEV #flutter · 5 Dec 2026
+- [Arabic RTL in Flutter: seven problems and how a real project handles them](https://dev.to/mohamedsalman_dev/arabic-rtl-in-flutter-seven-problems-and-how-a-real-project-handles-them-4kg2) — DEV #dart · 4 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [I Built a Prayer App With Zero Ads and Zero Tracking SDKs — Here's What That Decision Actually Costs and Pays](https://dev.to/deenhub/i-built-a-prayer-app-with-zero-ads-and-zero-tracking-sdks-heres-what-that-decision-actually-5aal) — DEV #android · 5 Dec 2026
-- [One codebase, three platforms: the parts that actually break](https://dev.to/jacksoul_c3a27b9c8184/one-codebase-three-platforms-the-parts-that-actually-break-17ae) — DEV #mobile · 5 Dec 2026
+- [I Built an Android Notification History App. The Hardest Part Was Knowing What Not to Claim.](https://dev.to/witspanstudios/i-built-an-android-notification-history-app-the-hardest-part-was-knowing-what-not-to-claim-1mh9) — DEV #android · 5 Dec 2026
+- [App Store Expedited Review: How to Request One](https://dev.to/extensionbooster/app-store-expedited-review-how-to-request-one-2d3d) — DEV #ios · 5 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — OpenAI News · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Agents Need Hands, Not Just Chatboxes — What Today's GitHub Trending Proves](https://dev.to/fenju_fu/agents-need-hands-not-just-chatboxes-what-todays-github-trending-proves-b03) — DEV #agents · 5 Dec 2026
-- [GEO Marketing: How to Earn Citations in AI-Generated Answers](https://dev.to/aidy029/geo-marketing-how-to-earn-citations-in-ai-generated-answers-22p8) — DEV #ai · 5 Dec 2026
+- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — Simon Willison · 5 Dec 2026
+- [AI Tools for Students: A Free-First Stack, With the Limits Included](https://dev.to/byteforgehq/ai-tools-for-students-a-free-first-stack-with-the-limits-included-3eeo) — DEV #ai · 5 Dec 2026
 
 ### Community & Tools
 
