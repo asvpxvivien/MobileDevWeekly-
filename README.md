@@ -65,8 +65,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Shorebird Flutter Alternative (2026): Free Plan and Lower Pricing for Flutter Code Push](https://dev.to/overpush_dev/shorebird-flutter-alternative-2026-free-plan-and-lower-pricing-for-flutter-code-push-7i7) — DEV #flutter · 6 Dec 2026
-- [Feature-first or layer-first? How to organize a Flutter project that will grow](https://dev.to/stacklyn_labs/feature-first-or-layer-first-how-to-organize-a-flutter-project-that-will-grow-bo0) — DEV #dart · 5 Dec 2026
+- [Programming Paradigms in Dart, Part 7: Choosing the Right Paradigm](https://dev.to/projekt/programming-paradigms-in-dart-part-7-choosing-the-right-paradigm-2m2g) — DEV #flutter · 6 Dec 2026
+- [One Flutter codebase, six platforms: building an offline-first, self-hosted kanban board](https://dev.to/tx7do/one-flutter-codebase-six-platforms-building-an-offline-first-self-hosted-kanban-board-434g) — DEV #dart · 6 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Do You Really Know What's Connected to Your Home Network?](https://dev.to/frankzhang/do-you-really-know-whats-connected-to-your-home-network-75b) — DEV #ios · 6 Dec 2026
-- [My fuel app lost my log, so I built one in Flutter](https://dev.to/ashiqu_ali/my-fuel-app-lost-my-log-so-i-built-one-in-flutter-26ke) — DEV #mobile · 6 Dec 2026
+- [Let phone testers join your Wear OS closed test with a companion app](https://dev.to/vmzavas/let-phone-testers-join-your-wear-os-closed-test-with-a-companion-app-4oim) — DEV #android · 6 Dec 2026
+- [A practical mobile performance checklist for ecommerce pages](https://dev.to/mohammed_717_c2e5ca2de2c4/a-practical-mobile-performance-checklist-for-ecommerce-pages-4221) — DEV #mobile · 6 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [How to Track Changes to Your Documentation](https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf) — DEV #ai · 6 Dec 2026
-- [How to connect Meta's Muse to Codex or Claude Code](https://dev.to/agentyak/how-to-connect-metas-muse-to-codex-or-claude-code-3oa8) — DEV #agents · 6 Dec 2026
+- [I built a pay-per-call Polymarket data API — no API keys, USDC on Base](https://dev.to/oracle_zwf/i-built-a-pay-per-call-polymarket-data-api-no-api-keys-usdc-on-base-5cbe) — DEV #ai · 6 Dec 2026
+- [AI agents on a production bug: two wrong leads, then 8 crashes out of 8](https://dev.to/ohugonnot/ai-agents-on-a-production-bug-two-wrong-leads-then-8-crashes-out-of-8-2210) — DEV #agents · 6 Dec 2026
 
 ### Community & Tools
 
