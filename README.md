@@ -65,8 +65,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Programming Paradigms in Dart, Part 7: Choosing the Right Paradigm](https://dev.to/projekt/programming-paradigms-in-dart-part-7-choosing-the-right-paradigm-2m2g) — DEV #flutter · 6 Dec 2026
-- [One Flutter codebase, six platforms: building an offline-first, self-hosted kanban board](https://dev.to/tx7do/one-flutter-codebase-six-platforms-building-an-offline-first-self-hosted-kanban-board-434g) — DEV #dart · 6 Dec 2026
+- [What a phone can (and can't) detect: building a hidden camera & AirTag scanner with Flutter](https://dev.to/halilkaratekin/what-a-phone-can-and-cant-detect-building-a-hidden-camera-airtag-scanner-with-flutter-59jf) — DEV #flutter · 6 Dec 2026
+- [7 Flutter Performance Fixes That Cut Our Jank in Half (Real Numbers from a Production App)](https://dev.to/mohsinabid/7-flutter-performance-fixes-that-cut-our-jank-in-half-real-numbers-from-a-production-app-4974) — DEV #dart · 6 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Let phone testers join your Wear OS closed test with a companion app](https://dev.to/vmzavas/let-phone-testers-join-your-wear-os-closed-test-with-a-companion-app-4oim) — DEV #android · 6 Dec 2026
-- [A practical mobile performance checklist for ecommerce pages](https://dev.to/mohammed_717_c2e5ca2de2c4/a-practical-mobile-performance-checklist-for-ecommerce-pages-4221) — DEV #mobile · 6 Dec 2026
+- [How to find a hidden AirTag, SmartTag or Tile tracker with your phone](https://dev.to/halilkaratekin/how-to-find-a-hidden-airtag-smarttag-or-tile-tracker-with-your-phone-1aff) — DEV #mobile · 6 Dec 2026
+- [Seekable encrypted video on Telegram: 4 MB AES-GCM segments in Rust](https://dev.to/rishabh_patel_99d02012ced/seekable-encrypted-video-on-telegram-4-mb-aes-gcm-segments-in-rust-kom) — DEV #android · 6 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [I built a pay-per-call Polymarket data API — no API keys, USDC on Base](https://dev.to/oracle_zwf/i-built-a-pay-per-call-polymarket-data-api-no-api-keys-usdc-on-base-5cbe) — DEV #ai · 6 Dec 2026
-- [AI agents on a production bug: two wrong leads, then 8 crashes out of 8](https://dev.to/ohugonnot/ai-agents-on-a-production-bug-two-wrong-leads-then-8-crashes-out-of-8-2210) — DEV #agents · 6 Dec 2026
+- [Draw Things vs LTX Desktop vs ComfyUI vs Phosphene on Apple Silicon (2026): Which Local Mac Video & Image App Fits Your Workflow?](https://dev.to/mrbizarro/draw-things-vs-ltx-desktop-vs-comfyui-vs-phosphene-on-apple-silicon-2026-which-local-mac-video--3an5) — DEV #ai · 6 Dec 2026
+- [Enterprise RAG and AI Agent Architecture: How to Build Production-Ready Systems](https://dev.to/ahmad_alkhalid_83139ca896/enterprise-rag-and-ai-agent-architecture-how-to-build-production-ready-systems-5e61) — DEV #agents · 6 Dec 2026
 
 ### Community & Tools
 
