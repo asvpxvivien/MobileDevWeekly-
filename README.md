@@ -65,8 +65,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter WebView: Embed Web Content](https://dev.to/uzairxdev/flutter-webview-embed-web-content-4416) — DEV #flutter · 6 Dec 2026
-- [The hour that doesn't exist: a DST-safe booking grid in Dart](https://dev.to/stephencolor/the-hour-that-doesnt-exist-a-dst-safe-booking-grid-in-dart-404m) — DEV #dart · 5 Dec 2026
+- [Firebase ML shutdown 15 June 2027: move your model](https://dev.to/israr-kundi/firebase-ml-shutdown-15-june-2027-move-your-model-2j6p) — DEV #flutter · 6 Dec 2026
+- [Feature-first or layer-first? How to organize a Flutter project that will grow](https://dev.to/stacklyn_labs/feature-first-or-layer-first-how-to-organize-a-flutter-project-that-will-grow-bo0) — DEV #dart · 5 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [He called our app "literally chrome wrapped." We rebuilt it native in one evening — then found the backend was missing two functions.](https://dev.to/matthew_douglas_2fa684680/he-called-our-app-literally-chrome-wrapped-we-rebuilt-it-native-in-one-evening-then-found-the-4fgh) — DEV #android · 6 Dec 2026
-- [Your iPhone Photo Is Only Half the Location Leak](https://dev.to/numbpill3d/your-iphone-photo-is-only-half-the-location-leak-4abk) — DEV #ios · 6 Dec 2026
+- [How to Avoid Surprise Firebase Bills: Budgets and Usage Checks](https://dev.to/selvi_8c5a58ec9c0f1eacac3/how-to-avoid-surprise-firebase-bills-budgets-and-usage-checks-d6a) — DEV #android · 6 Dec 2026
+- [A Koi-Koi AI that never peeks: Monte Carlo sampling plus a fairness guard](https://dev.to/yishenbuilds/a-koi-koi-ai-that-never-peeks-monte-carlo-sampling-plus-a-fairness-guard-4e67) — DEV #ios · 6 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [OpenAI mcpfs Tutorial: Mount MCP Servers as Files on Linux](https://dev.to/jamilxt/openai-mcpfs-tutorial-mount-mcp-servers-as-files-on-linux-59od) — DEV #agents · 6 Dec 2026
-- [Claude Code MCP: build your own tiny MCP server in Python in 15 minutes](https://dev.to/attilaalbert/claude-code-mcp-build-your-own-tiny-mcp-server-in-python-in-15-minutes-f2a) — DEV #ai · 6 Dec 2026
+- [【Claude 撰寫】開發時遇到的 Codex 環境變數問題：多個視窗共用 daemon，指令讀到別的終端機的值](https://dev.to/codemee/claude-zhuan-xie-kai-fa-shi-yu-dao-de-codex-huan-jing-bian-shu-wen-ti-duo-ge-shi-chuang-gong-yong-daemonzhi-ling-du-dao-bie-de-zhong-duan-ji-de-zhi-3ni1) — DEV #agents · 6 Dec 2026
+- [12 leftovers of unreviewed AI code (and a linter that finds them)](https://dev.to/tisankan/12-leftovers-of-unreviewed-ai-code-and-a-linter-that-finds-them-1il8) — DEV #ai · 6 Dec 2026
 
 ### Community & Tools
 
