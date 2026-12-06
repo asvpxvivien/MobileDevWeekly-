@@ -65,9 +65,9 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [A car navigator that doesn't trust GPS: dead reckoning with OBD-II wheel speed and a phone gyro](https://dev.to/mifayjer/a-car-navigator-that-doesnt-trust-gps-dead-reckoning-with-obd-ii-wheel-speed-and-a-phone-gyro-f82) — DEV #flutter · 6 Dec 2026
+- [Ten zero-dependency Flutter kits, and the six bugs that hid in them](https://dev.to/stephencolor/ten-zero-dependency-flutter-kits-and-the-six-bugs-that-hid-in-them-i2f) — DEV #flutter · 6 Dec 2026
 - [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
-- [Programming Paradigms in Dart, Part 4: Functional Programming](https://dev.to/projekt/programming-paradigms-in-dart-part-4-functional-programming-3fbi) — DEV #dart · 6 Dec 2026
+- [Programming Paradigms in Dart, Part 5: Declarative Programming](https://dev.to/projekt/programming-paradigms-in-dart-part-5-declarative-programming-gnf) — DEV #dart · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Running Android APKs Natively on Linux Without the 8GB Emulator Penalty (Part 15)](https://dev.to/mr_flow/running-android-apks-natively-on-linux-without-the-8gb-emulator-penalty-part-15-2221) — DEV #android · 6 Dec 2026
-- [I built a baby feeding log app at the postpartum care center](https://dev.to/inwoox/i-built-a-baby-feeding-log-app-at-the-postpartum-care-center-1dab) — DEV #mobile · 6 Dec 2026
+- [Shipping a 3 MB Fullscreen Android APK from React + Vite Using PWABuilder & Trusted Web Activity](https://dev.to/kinetic_codelabs_e6672c4/shipping-a-3-mb-fullscreen-android-apk-from-react-vite-using-pwabuilder-trusted-web-activity-56ha) — DEV #android · 6 Dec 2026
+- [Safari and iOS: Shipping AI Web Apps to Mobile Users](https://dev.to/ganeshjoshi/safari-and-ios-shipping-ai-web-apps-to-mobile-users-188m) — DEV #ios · 6 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Build Your First MCP Server: The Smallest Useful One, Step by Step](https://dev.to/yangkai/build-your-first-mcp-server-the-smallest-useful-one-step-by-step-28hc) — DEV #ai · 6 Dec 2026
-- [How to Orchestrate 100+ Agents With Claude Code](https://dev.to/eivindkjosbakken/how-to-orchestrate-100-agents-with-claude-code-3jeb) — DEV #agents · 6 Dec 2026
+- [What Makes an AI Coding Agent Worth Trusting](https://dev.to/theoklitosbam7/what-makes-an-ai-coding-agent-worth-trusting-ki3) — DEV #ai · 6 Dec 2026
+- [OpenAI Dots Just Landed in the UK: Your ChatGPT Assistant Can Now Do the Shopping](https://dev.to/paullovelace/openai-dots-just-landed-in-the-uk-your-chatgpt-assistant-can-now-do-the-shopping-198h) — DEV #agents · 6 Dec 2026
 
 ### Community & Tools
 
