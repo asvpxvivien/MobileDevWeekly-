@@ -65,9 +65,9 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Ten zero-dependency Flutter kits, and the six bugs that hid in them](https://dev.to/stephencolor/ten-zero-dependency-flutter-kits-and-the-six-bugs-that-hid-in-them-i2f) — DEV #flutter · 6 Dec 2026
+- [Native Shell (nsh) vs Flutter: my piano app's player rewritten in Rust and timed on 5 devices](https://dev.to/guillaume_fortin/native-shell-nsh-vs-flutter-my-piano-apps-player-rewritten-in-rust-and-timed-on-5-devices-a34) — DEV #flutter · 6 Dec 2026
 - [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
-- [Programming Paradigms in Dart, Part 5: Declarative Programming](https://dev.to/projekt/programming-paradigms-in-dart-part-5-declarative-programming-gnf) — DEV #dart · 6 Dec 2026
+- [Programming Paradigms in Dart, Part 7: Choosing the Right Paradigm](https://dev.to/projekt/programming-paradigms-in-dart-part-7-choosing-the-right-paradigm-2m2g) — DEV #dart · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Bitcoin Mining Monitor: BitRig](https://dev.to/dream_true_e8e22dd15335f9/bitcoin-mining-monitor-bitrig-mab) — DEV #android · 6 Dec 2026
-- [Safari and iOS: Shipping AI Web Apps to Mobile Users](https://dev.to/ganeshjoshi/safari-and-ios-shipping-ai-web-apps-to-mobile-users-188m) — DEV #ios · 6 Dec 2026
+- [Google Play's 12 testers wall: how I verify that testers really open the app every day](https://dev.to/scriptvoyagemaster/google-plays-12-testers-wall-how-i-verify-that-testers-really-open-the-app-every-day-jhp) — DEV #android · 6 Dec 2026
+- [A TCA TestStore assertion through an optional that the action cleared](https://dev.to/puritanic/a-tca-teststore-assertion-through-an-optional-that-the-action-cleared-40d2) — DEV #ios · 6 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [The Cheapest Gigawatt Is the One You Don't Need: Inside Power-Flexible AI Factories](https://dev.to/iiruchating/the-cheapest-gigawatt-is-the-one-you-dont-need-inside-power-flexible-ai-factories-1aja) — DEV #ai · 6 Dec 2026
-- [Your chain of control has a webhook problem: what the EY near-miss numbers mean if you ship agents](https://dev.to/vectle/your-chain-of-control-has-a-webhook-problem-what-the-ey-near-miss-numbers-mean-if-you-ship-agents-57e9) — DEV #agents · 6 Dec 2026
+- [Introducing NEXUS AI — Connecting Intelligence](https://dev.to/mohammedalazzam765alt/introducing-nexus-ai-connecting-intelligence-16j5) — DEV #ai · 6 Dec 2026
+- [Amit Got Stuck in a Refund Agent: The Customer Got Paid Twice](https://dev.to/aiwisdomdev/amit-got-stuck-in-a-refund-agent-the-customer-got-paid-twice-53an) — DEV #agents · 6 Dec 2026
 
 ### Community & Tools
 
