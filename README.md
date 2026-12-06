@@ -75,7 +75,7 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Shipping a 3 MB Fullscreen Android APK from React + Vite Using PWABuilder & Trusted Web Activity](https://dev.to/kinetic_codelabs_e6672c4/shipping-a-3-mb-fullscreen-android-apk-from-react-vite-using-pwabuilder-trusted-web-activity-56ha) — DEV #android · 6 Dec 2026
+- [Bitcoin Mining Monitor: BitRig](https://dev.to/dream_true_e8e22dd15335f9/bitcoin-mining-monitor-bitrig-mab) — DEV #android · 6 Dec 2026
 - [Safari and iOS: Shipping AI Web Apps to Mobile Users](https://dev.to/ganeshjoshi/safari-and-ios-shipping-ai-web-apps-to-mobile-users-188m) — DEV #ios · 6 Dec 2026
 
 ### AI & Agents
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [What Makes an AI Coding Agent Worth Trusting](https://dev.to/theoklitosbam7/what-makes-an-ai-coding-agent-worth-trusting-ki3) — DEV #ai · 6 Dec 2026
-- [OpenAI Dots Just Landed in the UK: Your ChatGPT Assistant Can Now Do the Shopping](https://dev.to/paullovelace/openai-dots-just-landed-in-the-uk-your-chatgpt-assistant-can-now-do-the-shopping-198h) — DEV #agents · 6 Dec 2026
+- [The Cheapest Gigawatt Is the One You Don't Need: Inside Power-Flexible AI Factories](https://dev.to/iiruchating/the-cheapest-gigawatt-is-the-one-you-dont-need-inside-power-flexible-ai-factories-1aja) — DEV #ai · 6 Dec 2026
+- [Your chain of control has a webhook problem: what the EY near-miss numbers mean if you ship agents](https://dev.to/vectle/your-chain-of-control-has-a-webhook-problem-what-the-ey-near-miss-numbers-mean-if-you-ship-agents-57e9) — DEV #agents · 6 Dec 2026
 
 ### Community & Tools
 
