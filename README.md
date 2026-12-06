@@ -58,15 +58,15 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 5 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 6 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Auditing Android 16KB ELF64 Alignment and Arabic RTL Layouts in Production Flutter Apps (Zero-Dependency Python CLI)](https://dev.to/nbrain/auditing-android-16kb-elf64-alignment-and-arabic-rtl-layouts-in-production-flutter-apps-3fnj) — DEV #flutter · 5 Dec 2026
-- [arabic_text_utils: التفقيط والأرقام والـ slugs للنص العربي بـ Dart خالص](https://dev.to/abdeldjalilchougui/arabictextutils-ltfqyt-wlrqm-wl-slugs-llns-lrby-b-dart-khls-3o0) — DEV #dart · 5 Dec 2026
+- [Chant de Victoire Historique : quand la technologie contribue à préserver un patrimoine chrétien](https://dev.to/kellyglennit/chant-de-victoire-historique-quand-la-technologie-contribue-a-preserver-un-patrimoine-chretien-5241) — DEV #flutter · 5 Dec 2026
+- [Automate Flutter (.arb) & Angular Localization with AI](https://dev.to/workern/automate-flutter-arb-angular-localization-with-ai-3gld) — DEV #dart · 5 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Strategic Product Launch Planning for Foodtech Founders: Building for Long-Term Success](https://dev.to/teyong_menla_86576dd1b1c2/strategic-product-launch-planning-for-foodtech-founders-building-for-long-term-success-kc5) — DEV #mobile · 5 Dec 2026
-- [ERBs falsas: como o 2G é usado em golpes por SMS e como se proteger](https://dev.to/guiadeti/erbs-falsas-como-o-2g-e-usado-em-golpes-por-sms-e-como-se-proteger-j8e) — DEV #android · 5 Dec 2026
+- [How AIClaw 3.15.14 Connects to Authenticated MCP Servers on Mobile](https://dev.to/chowyu12/how-aiclaw-31514-connects-to-authenticated-mcp-servers-on-mobile-2b77) — DEV #mobile · 6 Dec 2026
+- [Branching narrative without branches: how our AI story engine works](https://dev.to/inkandchoice/branching-narrative-without-branches-how-our-ai-story-engine-works-37ch) — DEV #android · 5 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 5 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [YouTube excluirá músicas totalmente geradas por IA dos repasses de assinaturas](https://dev.to/guiadeti/youtube-excluira-musicas-totalmente-geradas-por-ia-dos-repasses-de-assinaturas-2hhb) — DEV #ai · 5 Dec 2026
-- [Choosing an AI Agent Framework: What Production Requires](https://dev.to/conorbronsdon/choosing-an-ai-agent-framework-what-production-requires-4p61) — DEV #agents · 5 Dec 2026
+- [Agenvoy@v1.6.4—fixing tool_call parsing](https://dev.to/pardnchiu/agenvoyv164-fixing-toolcall-parsing-a3h) — DEV #agents · 6 Dec 2026
+- [Automated Output Evaluation as a Quality Gate for Agent Fleets](https://dev.to/rausal_bahtiarfadhli_d94/automated-output-evaluation-as-a-quality-gate-for-agent-fleets-5fpl) — DEV #ai · 6 Dec 2026
 
 ### Community & Tools
 
