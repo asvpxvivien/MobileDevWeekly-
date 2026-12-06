@@ -65,8 +65,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Chant de Victoire Historique : quand la technologie contribue à préserver un patrimoine chrétien](https://dev.to/kellyglennit/chant-de-victoire-historique-quand-la-technologie-contribue-a-preserver-un-patrimoine-chretien-5241) — DEV #flutter · 5 Dec 2026
-- [Automate Flutter (.arb) & Angular Localization with AI](https://dev.to/workern/automate-flutter-arb-angular-localization-with-ai-3gld) — DEV #dart · 5 Dec 2026
+- [Flutter WebView: Embed Web Content](https://dev.to/uzairxdev/flutter-webview-embed-web-content-4416) — DEV #flutter · 6 Dec 2026
+- [The hour that doesn't exist: a DST-safe booking grid in Dart](https://dev.to/stephencolor/the-hour-that-doesnt-exist-a-dst-safe-booking-grid-in-dart-404m) — DEV #dart · 5 Dec 2026
 - [From 2D Toolkit to 3D Engine: The Story Behind Flutter Scene](https://verygood.ventures/blog/brandon-derosier-flutter-scene-from-2d-toolkit-to-3d-engine/) — Very Good Ventures · 2 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How AIClaw 3.15.14 Connects to Authenticated MCP Servers on Mobile](https://dev.to/chowyu12/how-aiclaw-31514-connects-to-authenticated-mcp-servers-on-mobile-2b77) — DEV #mobile · 6 Dec 2026
-- [Branching narrative without branches: how our AI story engine works](https://dev.to/inkandchoice/branching-narrative-without-branches-how-our-ai-story-engine-works-37ch) — DEV #android · 5 Dec 2026
+- [He called our app "literally chrome wrapped." We rebuilt it native in one evening — then found the backend was missing two functions.](https://dev.to/matthew_douglas_2fa684680/he-called-our-app-literally-chrome-wrapped-we-rebuilt-it-native-in-one-evening-then-found-the-4fgh) — DEV #android · 6 Dec 2026
+- [Your iPhone Photo Is Only Half the Location Leak](https://dev.to/numbpill3d/your-iphone-photo-is-only-half-the-location-leak-4abk) — DEV #ios · 6 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Agenvoy@v1.6.4—fixing tool_call parsing](https://dev.to/pardnchiu/agenvoyv164-fixing-toolcall-parsing-a3h) — DEV #agents · 6 Dec 2026
-- [Automated Output Evaluation as a Quality Gate for Agent Fleets](https://dev.to/rausal_bahtiarfadhli_d94/automated-output-evaluation-as-a-quality-gate-for-agent-fleets-5fpl) — DEV #ai · 6 Dec 2026
+- [OpenAI mcpfs Tutorial: Mount MCP Servers as Files on Linux](https://dev.to/jamilxt/openai-mcpfs-tutorial-mount-mcp-servers-as-files-on-linux-59od) — DEV #agents · 6 Dec 2026
+- [Claude Code MCP: build your own tiny MCP server in Python in 15 minutes](https://dev.to/attilaalbert/claude-code-mcp-build-your-own-tiny-mcp-server-in-python-in-15-minutes-f2a) — DEV #ai · 6 Dec 2026
 
 ### Community & Tools
 
