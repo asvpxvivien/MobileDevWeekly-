@@ -84,8 +84,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Weekly AI News Roundup: $3 Billion a Year, Measured on One Day](https://dev.to/trillioniar_s_14a3c313e14/weekly-ai-news-roundup-3-billion-a-year-measured-on-one-day-527o) — DEV #ai · 7 Dec 2026
-- [Mitigating Governance and Liability Risks of Unsafe Autonomous Agent API Actions](https://dev.to/pavkode/mitigating-governance-and-liability-risks-of-unsafe-autonomous-agent-api-actions-ni2) — DEV #agents · 7 Dec 2026
+- [Stellar Spectacle: Venus, Jupiter, and Mercury Dominate the June Sky](https://dev.to/yagyaraj_sharma_6cd410179/stellar-spectacle-venus-jupiter-and-mercury-dominate-the-june-sky-27mm) — DEV #ai · 7 Dec 2026
+- [Why Your AGENTS.md Rots: The Hidden Traps That Break AI Agents (and How to Fix Them)](https://dev.to/tamizuddin/why-your-agentsmd-rots-the-hidden-traps-that-break-ai-agents-and-how-to-fix-them-3oa6) — DEV #agents · 7 Dec 2026
 
 ### Community & Tools
 
