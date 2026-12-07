@@ -65,9 +65,9 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Native Shell (nsh) vs Flutter: my piano app's player rewritten in Rust and timed on 5 devices](https://dev.to/guillaume_fortin/native-shell-nsh-vs-flutter-my-piano-apps-player-rewritten-in-rust-and-timed-on-5-devices-a34) — DEV #flutter · 6 Dec 2026
+- [Flutter Audio Player: Music and Podcasts](https://dev.to/uzairxdev/flutter-audio-player-music-and-podcasts-19o0) — DEV #flutter · 7 Dec 2026
 - [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
-- [Programming Paradigms in Dart, Part 7: Choosing the Right Paradigm](https://dev.to/projekt/programming-paradigms-in-dart-part-7-choosing-the-right-paradigm-2m2g) — DEV #dart · 6 Dec 2026
+- [CHANT DE VICTOIRE HISTORIQUE – TÉLÉCHARGEZ L'APPLICATION ANDROID DE CANTIQUES CHRÉTIENS](https://dev.to/kellyglennit/chant-de-victoire-historique-telechargez-lapplication-android-de-cantiques-chretiens-11ef) — DEV #dart · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [MedGemma 2 runs on a phone, but nobody published the benchmark that proves it](https://dev.to/imapphelp/medgemma-2-runs-on-a-phone-but-nobody-published-the-benchmark-that-proves-it-35b5) — DEV #mobile · 7 Dec 2026
-- [How to track 50 job applications without losing your mind](https://dev.to/dinukranaweera/how-to-track-50-job-applications-without-losing-your-mind-4ke5) — DEV #android · 7 Dec 2026
+- [Flutter, React Native or Swift on a Linux box: let your agent see the iPhone screen](https://dev.to/xenoci_com/flutter-react-native-or-swift-on-a-linux-box-let-your-agent-see-the-iphone-screen-3hkj) — DEV #ios · 7 Dec 2026
+- [Crop Developer Quickstart Screenshots for Mobile](https://dev.to/liorabennett/crop-developer-quickstart-screenshots-for-mobile-4i74) — DEV #mobile · 7 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Stellar Spectacle: Venus, Jupiter, and Mercury Dominate the June Sky](https://dev.to/yagyaraj_sharma_6cd410179/stellar-spectacle-venus-jupiter-and-mercury-dominate-the-june-sky-27mm) — DEV #ai · 7 Dec 2026
-- [Why Your AGENTS.md Rots: The Hidden Traps That Break AI Agents (and How to Fix Them)](https://dev.to/tamizuddin/why-your-agentsmd-rots-the-hidden-traps-that-break-ai-agents-and-how-to-fix-them-3oa6) — DEV #agents · 7 Dec 2026
+- [Grok Bot和普通聊天有什么不同，Bot、任务、Skill、Routine 分别是什么](https://dev.to/yingjin_wang_a6680dfa024d/grok-bothe-pu-tong-liao-tian-you-shi-yao-bu-tong-bot-ren-wu-skill-routine-fen-bie-shi-shi-yao-1g9) — DEV #ai · 7 Dec 2026
+- [The Model Did Not Make It Safe. The Harness Did.](https://dev.to/seshikanthguduri/the-model-did-not-make-it-safe-the-harness-did-3104) — DEV #agents · 7 Dec 2026
 
 ### Community & Tools
 
