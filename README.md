@@ -65,9 +65,9 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Turning a drawing into a melody: quantising strokes into notes in a Flutter app](https://dev.to/fireflyteamapps/turning-a-drawing-into-a-melody-quantising-strokes-into-notes-in-a-flutter-app-2hib) — DEV #flutter · 7 Dec 2026
+- [Why Canadian Businesses Are Choosing Flutter for Cross-Platform App Development](https://dev.to/devang_chavda_641057d210b/why-canadian-businesses-are-choosing-flutter-for-cross-platform-app-development-1c77) — DEV #flutter · 7 Dec 2026
+- [Ten zero-dependency Flutter kits, and the six bugs that hid in them](https://dev.to/stephencolor/ten-zero-dependency-flutter-kits-and-the-six-bugs-that-hid-in-them-i2f) — DEV #dart · 6 Dec 2026
 - [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
-- [CHANT DE VICTOIRE HISTORIQUE – TÉLÉCHARGEZ L'APPLICATION ANDROID DE CANTIQUES CHRÉTIENS](https://dev.to/kellyglennit/chant-de-victoire-historique-telechargez-lapplication-android-de-cantiques-chretiens-11ef) — DEV #dart · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Why Web Wrappers Fail Apple Review (And How to Turn a Lovable or Base44 App into a Real iOS & Android App Without a Mac)](https://dev.to/aiappsimplified/why-web-wrappers-fail-apple-review-and-how-to-turn-a-lovable-or-base44-app-into-a-real-ios--1a1e) — DEV #ios · 7 Dec 2026
-- [How to Check on an Elderly Parent in Another Room With an Old Android Phone (Same Wi-Fi, Works Without Internet, No Cloud)](https://dev.to/superfunicular/how-to-check-on-an-elderly-parent-in-another-room-with-an-old-android-phone-same-wi-fi-works-1312) — DEV #android · 7 Dec 2026
+- [Show DEV: Warrly — a receipt and warranty vault that never sends your purchases to a server](https://dev.to/irfan_sadidhrubo_17015b7/show-dev-warrly-a-receipt-and-warranty-vault-that-never-sends-your-purchases-to-a-server-254e) — DEV #ios · 7 Dec 2026
+- [2026 Wearable Data Exports: How Do You Compare Apple Health and Health Connect Without Mixing HRV Metrics?](https://dev.to/benny_w/2026-wearable-data-exports-how-do-you-compare-apple-health-and-health-connect-without-mixing-hrv-n8n) — DEV #android · 7 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Agent Adds Four Mechanisms, Harness Adds Six Defences: Where Each Layer Stops Holding](https://dev.to/buluo/agent-adds-four-mechanisms-harness-adds-six-defences-where-each-layer-stops-holding-hic) — DEV #agents · 7 Dec 2026
-- [How do I turn a product photo into a video ad?](https://dev.to/2pizza/how-do-i-turn-a-product-photo-into-a-video-ad-4p7p) — DEV #ai · 7 Dec 2026
+- [Cheaper Tokens, Bigger Bills: Compare AI API Costs](https://dev.to/abdullah_almania_be4b69d4/cheaper-tokens-bigger-bills-compare-ai-api-costs-39on) — DEV #ai · 7 Dec 2026
+- [Claude Code for Beginners: Build Your First Project in 30 Minutes](https://dev.to/jennyouyang/claude-code-for-beginners-build-your-first-project-in-30-minutes-3fp) — DEV #claude · 7 Dec 2026
 
 ### Community & Tools
 
