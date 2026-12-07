@@ -65,31 +65,31 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter vs React Native: An Honest Comparison From a Team That Uses Both](https://dev.to/orientaltechsolutions/flutter-vs-react-native-an-honest-comparison-from-a-team-that-uses-both-566n) — DEV #flutter · 7 Dec 2026
-- [e2ee_vault: أدوات صغيرة لبناء خزنات مشفّرة بمبدأ zero-knowledge بلغة Dart](https://dev.to/abdeldjalilchougui/e2eevault-dwt-sgyr-lbn-khznt-mshfwr-bmbd-zero-knowledge-blg-dart-1f73) — DEV #dart · 7 Dec 2026
+- [A family bookkeeping app in Go + Flutter: four transaction types, four account types, and why that's the right model](https://dev.to/tx7do/a-family-bookkeeping-app-in-go-flutter-four-transaction-types-four-account-types-and-why-1174) — DEV #flutter · 7 Dec 2026
+- [Turning a drawing into a melody: quantising strokes into notes in a Flutter app](https://dev.to/fireflyteamapps/turning-a-drawing-into-a-melody-quantising-strokes-into-notes-in-a-flutter-app-2hib) — DEV #dart · 7 Dec 2026
 - [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager](https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager) — Android Developers Blog · 7 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
-- [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Unity 6 Crash Triage: A Checklist for Android Release Builds](https://dev.to/eshannaithani/unity-6-crash-triage-a-checklist-for-android-release-builds-2ko3) — DEV #android · 7 Dec 2026
-- [Unity LevelPlay: Debugging Interstitials Before You Ship](https://dev.to/eshannaithani/unity-levelplay-debugging-interstitials-before-you-ship-j32) — DEV #mobile · 7 Dec 2026
+- [Simulator vs Real iPhone Testing: What Each One Misses](https://dev.to/testers_hub_c12fc7ee590d1/simulator-vs-real-iphone-testing-what-each-one-misses-5cgc) — DEV #ios · 7 Dec 2026
+- [What If AI Agents Could Control Your Smartphone? Exploring Taku OS](https://dev.to/subair09/what-if-ai-agents-could-control-your-smartphone-exploring-taku-os-3gb) — DEV #android · 7 Dec 2026
 
 ### AI & Agents
 
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face Blog · 7 Dec 2026
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI News · 5 Dec 2026
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
-- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
-- [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [I told an AI agent no, then checked if it listened: a small OpenWorker test](https://dev.to/dukeonai/i-told-an-ai-agent-no-then-checked-if-it-listened-a-small-openworker-test-1jh8) — DEV #ai · 7 Dec 2026
-- [Who gets to see the note?](https://dev.to/northmeadow/who-gets-to-see-the-note-1o4) — DEV #agents · 7 Dec 2026
+- [AI agents now look like your users. How do you tell them apart?](https://dev.to/switchfrog_app/ai-agents-now-look-like-your-users-how-do-you-tell-them-apart-1gbl) — DEV #ai · 7 Dec 2026
+- [Making a freight business buyable by AI agents: a playbook for 3PLs and carriers from the first 3PL on x402](https://dev.to/nettrux/making-a-freight-business-buyable-by-ai-agents-a-playbook-for-3pls-and-carriers-from-the-first-3pl-155d) — DEV #agents · 7 Dec 2026
 
 ### Community & Tools
 
-- [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/) — Stack Overflow Blog · 4 Dec 2026
+- [AI won't replace project managers, but it is reshaping how work gets done](https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/) — Stack Overflow Blog · 7 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
