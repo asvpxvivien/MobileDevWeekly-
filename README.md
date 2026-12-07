@@ -65,7 +65,7 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Google Play Japan payment authorisation payouts held](https://dev.to/israr-kundi/google-play-japan-payment-authorisation-payouts-held-2c3d) — DEV #flutter · 7 Dec 2026
+- [Turning a drawing into a melody: quantising strokes into notes in a Flutter app](https://dev.to/fireflyteamapps/turning-a-drawing-into-a-melody-quantising-strokes-into-notes-in-a-flutter-app-2hib) — DEV #flutter · 7 Dec 2026
 - [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
 - [CHANT DE VICTOIRE HISTORIQUE – TÉLÉCHARGEZ L'APPLICATION ANDROID DE CANTIQUES CHRÉTIENS](https://dev.to/kellyglennit/chant-de-victoire-historique-telechargez-lapplication-android-de-cantiques-chretiens-11ef) — DEV #dart · 6 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [MERN Stack Development: Skills, Technologies, Projects and Career Opportunities in 2026](https://dev.to/adams01/mern-stack-development-skills-technologies-projects-and-career-opportunities-in-2026-2o3c) — DEV #ios · 7 Dec 2026
-- [Why does your Galaxy's mobile hotspot stop working after a firmware update, and how do you fix it?](https://dev.to/samfware/why-does-your-galaxys-mobile-hotspot-stop-working-after-a-firmware-update-and-how-do-you-fix-it-1a0g) — DEV #android · 7 Dec 2026
+- [Why Web Wrappers Fail Apple Review (And How to Turn a Lovable or Base44 App into a Real iOS & Android App Without a Mac)](https://dev.to/aiappsimplified/why-web-wrappers-fail-apple-review-and-how-to-turn-a-lovable-or-base44-app-into-a-real-ios--1a1e) — DEV #ios · 7 Dec 2026
+- [How to Check on an Elderly Parent in Another Room With an Old Android Phone (Same Wi-Fi, Works Without Internet, No Cloud)](https://dev.to/superfunicular/how-to-check-on-an-elderly-parent-in-another-room-with-an-old-android-phone-same-wi-fi-works-1312) — DEV #android · 7 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [GitHub Universe, un aperçu du futur du développement logiciel](https://dev.to/onepoint/github-universe-un-apercu-du-futur-du-developpement-logiciel-c33) — DEV #ai · 7 Dec 2026
-- [How Do You Build a Safe, Resumable AI Agent Loop in Python? Context Compaction, SQLite Checkpoints and an Approval Gate](https://dev.to/mafzalkalwardev/how-do-you-build-a-safe-resumable-ai-agent-loop-in-python-context-compaction-sqlite-checkpoints-6dj) — DEV #agents · 7 Dec 2026
+- [Agent Adds Four Mechanisms, Harness Adds Six Defences: Where Each Layer Stops Holding](https://dev.to/buluo/agent-adds-four-mechanisms-harness-adds-six-defences-where-each-layer-stops-holding-hic) — DEV #agents · 7 Dec 2026
+- [How do I turn a product photo into a video ad?](https://dev.to/2pizza/how-do-i-turn-a-product-photo-into-a-video-ad-4p7p) — DEV #ai · 7 Dec 2026
 
 ### Community & Tools
 
