@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 6 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 7 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -75,8 +75,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [The first beta of Android 18](https://developer.android.com/blog/posts/the-first-beta-of-android-18) — Android Developers Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Google Play's 12 testers wall: how I verify that testers really open the app every day](https://dev.to/scriptvoyagemaster/google-plays-12-testers-wall-how-i-verify-that-testers-really-open-the-app-every-day-jhp) — DEV #android · 6 Dec 2026
-- [A TCA TestStore assertion through an optional that the action cleared](https://dev.to/puritanic/a-tca-teststore-assertion-through-an-optional-that-the-action-cleared-40d2) — DEV #ios · 6 Dec 2026
+- [MedGemma 2 runs on a phone, but nobody published the benchmark that proves it](https://dev.to/imapphelp/medgemma-2-runs-on-a-phone-but-nobody-published-the-benchmark-that-proves-it-35b5) — DEV #mobile · 7 Dec 2026
+- [How to track 50 job applications without losing your mind](https://dev.to/dinukranaweera/how-to-track-50-job-applications-without-losing-your-mind-4ke5) — DEV #android · 7 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 6 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — Claude Code Releases · 4 Dec 2026
 - [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — Hugging Face Blog · 4 Dec 2026
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) — Google AI Blog · 3 Dec 2026
-- [Introducing NEXUS AI — Connecting Intelligence](https://dev.to/mohammedalazzam765alt/introducing-nexus-ai-connecting-intelligence-16j5) — DEV #ai · 6 Dec 2026
-- [Amit Got Stuck in a Refund Agent: The Customer Got Paid Twice](https://dev.to/aiwisdomdev/amit-got-stuck-in-a-refund-agent-the-customer-got-paid-twice-53an) — DEV #agents · 6 Dec 2026
+- [Weekly AI News Roundup: $3 Billion a Year, Measured on One Day](https://dev.to/trillioniar_s_14a3c313e14/weekly-ai-news-roundup-3-billion-a-year-measured-on-one-day-527o) — DEV #ai · 7 Dec 2026
+- [Mitigating Governance and Liability Risks of Unsafe Autonomous Agent API Actions](https://dev.to/pavkode/mitigating-governance-and-liability-risks-of-unsafe-autonomous-agent-api-actions-ni2) — DEV #agents · 7 Dec 2026
 
 ### Community & Tools
 
