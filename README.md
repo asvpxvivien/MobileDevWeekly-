@@ -58,16 +58,16 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 7 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 8 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
+- [dds-v6.0.0](https://github.com/dart-lang/sdk/releases/tag/dds-v6.0.0) — Dart SDK Releases · 7 Dec 2026
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
 - [How I encrypted a personal vault in Flutter (AES-256-GCM + PIN key wrapping)](https://dev.to/shahcloudeng/how-i-encrypted-a-personal-vault-in-flutter-aes-256-gcm-pin-key-wrapping-4p8j) — DEV #flutter · 7 Dec 2026
 - [One category screen, Retrofit, and a design size: how I built my Flutter news app](https://dev.to/ahmedelbialy/one-category-screen-retrofit-and-a-design-size-how-i-built-my-flutter-news-app-5d2e) — DEV #dart · 7 Dec 2026
-- [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,21 +75,21 @@ _Last automatic update: 7 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Taku OS Puts the AI Agent Inside Android, Not on Top of It](https://dev.to/gursimar_singh_ab968ebd52/taku-os-puts-the-ai-agent-inside-android-not-on-top-of-it-74g) — DEV #android · 7 Dec 2026
-- [GPS vs Geofencing: What's the Difference and How Do They Work Together?](https://dev.to/geotraq-official/gps-vs-geofencing-whats-the-difference-and-how-do-they-work-together-3ma9) — DEV #mobile · 7 Dec 2026
+- [Building a Battery Efficient Geofencing Engine for Android](https://dev.to/haseebthedev0/building-a-battery-efficient-geofencing-engine-for-android-50gm) — DEV #android · 7 Dec 2026
+- [How to handle RTL in Expo apps (2026): Arabic layout without the surprises](https://dev.to/yossif_gomaa_dcd6cd8bf27c/how-to-handle-rtl-in-expo-apps-2026-arabic-layout-without-the-surprises-5c4i) — DEV #mobile · 7 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face Blog · 7 Dec 2026
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — OpenAI News · 5 Dec 2026
-- [Raw logs beat memory systems: the $4.73 agent memory result](https://dev.to/mrsaynothing/raw-logs-beat-memory-systems-the-473-agent-memory-result-1app) — DEV #ai · 7 Dec 2026
-- [How to give Claude IP, DNS and WHOIS lookup tools](https://dev.to/simple_dev_aeb2f8/how-to-give-claude-ip-dns-and-whois-lookup-tools-206g) — DEV #claude · 7 Dec 2026
+- [The 10x Engineer Is Dead. Long Live the 10x Orchestrator? Why Managing an Army of AI Coding Agents Demands Deeper Fundamentals, Not Weaker Ones](https://dev.to/tamizuddin/the-10x-engineer-is-dead-long-live-the-10x-orchestrator-why-managing-an-army-of-ai-coding-agents-162l) — DEV #ai · 8 Dec 2026
+- [The test passed with ffmpeg gone. It never ran the code that would call it.](https://dev.to/ilya_mozerov_867dbdd91feb/the-test-passed-with-ffmpeg-gone-it-never-ran-the-code-that-would-call-it-2ac) — DEV #agents · 7 Dec 2026
 
 ### Community & Tools
 
-- [AI won't replace project managers, but it is reshaping how work gets done](https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/) — Stack Overflow Blog · 7 Dec 2026
+- [Why git blame is not enough to trace a production bug](https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/) — Stack Overflow Blog · 7 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
