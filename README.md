@@ -75,17 +75,17 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager](https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager) — Android Developers Blog · 7 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
+- [Meta’s Muse AI Agent Is Appearing in More European App Stores](https://dev.to/franklinai/metas-muse-ai-agent-is-appearing-in-more-european-app-stores-3a2g) — DEV #mobile · 8 Dec 2026
 - [Why Play review says the item you were attempting to purchase could not be found](https://dev.to/appcontinuity/why-play-review-says-the-item-you-were-attempting-to-purchase-could-not-be-found-16gh) — DEV #android · 8 Dec 2026
-- [Replacing Whisper with Cohere Transcribe in a local meeting-notes app](https://dev.to/puritanic/replacing-whisper-with-cohere-transcribe-in-a-local-meeting-notes-app-5bp0) — DEV #ios · 8 Dec 2026
 
 ### AI & Agents
 
 - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) — Google AI Blog · 8 Dec 2026
-- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — OpenAI News · 8 Dec 2026
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — OpenAI News · 8 Dec 2026
 - [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face Blog · 8 Dec 2026
 - [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
-- [What is AI agent tracing, and why should you care?](https://dev.to/eswarasainath/what-is-ai-agent-tracing-and-why-should-you-care-38i7) — DEV #agents · 8 Dec 2026
-- [Your Local Edit Needs a Declared Span: Counting Escaped Changes by Hand](https://dev.to/aiio_8140/your-local-edit-needs-a-declared-span-counting-escaped-changes-by-hand-2kfg) — DEV #ai · 8 Dec 2026
+- [How to Connect Claude, ChatGPT or Cursor to WordPress with MCP (2026 Guide)](https://dev.to/imran_khan_a9333529f806fa/how-to-connect-claude-chatgpt-or-cursor-to-wordpress-with-mcp-2026-guide-jdb) — DEV #ai · 8 Dec 2026
+- [Anthropic restricts Claude from helping develop attacks against encryption](https://dev.to/hacksgr/anthropic-restricts-claude-from-helping-develop-attacks-against-encryption-21b9) — DEV #claude · 8 Dec 2026
 
 ### Community & Tools
 
