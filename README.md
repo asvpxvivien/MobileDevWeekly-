@@ -66,8 +66,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [How I encrypted a personal vault in Flutter (AES-256-GCM + PIN key wrapping)](https://dev.to/shahcloudeng/how-i-encrypted-a-personal-vault-in-flutter-aes-256-gcm-pin-key-wrapping-4p8j) — DEV #flutter · 7 Dec 2026
-- [One category screen, Retrofit, and a design size: how I built my Flutter news app](https://dev.to/ahmedelbialy/one-category-screen-retrofit-and-a-design-size-how-i-built-my-flutter-news-app-5d2e) — DEV #dart · 7 Dec 2026
+- [Flutter Video Player With Caching](https://dev.to/uzairxdev/flutter-video-player-with-caching-99f) — DEV #flutter · 8 Dec 2026
+- [A watchlist that feels instant: optimistic UI over Firestore in Flutter](https://dev.to/ahmedelbialy/a-watchlist-that-feels-instant-optimistic-ui-over-firestore-in-flutter-3pd7) — DEV #dart · 7 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Building a Battery Efficient Geofencing Engine for Android](https://dev.to/haseebthedev0/building-a-battery-efficient-geofencing-engine-for-android-50gm) — DEV #android · 7 Dec 2026
-- [How to handle RTL in Expo apps (2026): Arabic layout without the surprises](https://dev.to/yossif_gomaa_dcd6cd8bf27c/how-to-handle-rtl-in-expo-apps-2026-arabic-layout-without-the-surprises-5c4i) — DEV #mobile · 7 Dec 2026
+- [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users' Money](https://dev.to/codenameone/stop-debuggers-hooking-tools-and-keyloggers-before-they-reach-your-users-money-3hc5) — DEV #android · 8 Dec 2026
+- [I Automated Daily App Store Breakout & 1-Star Review Mining with GitHub Actions + MCP (Here's What Today's Data Found)](https://dev.to/_d0656ec35c596e3eb5bceb/i-automated-daily-app-store-breakout-1-star-review-mining-with-github-actions-mcp-heres-what-38lg) — DEV #ios · 8 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face Blog · 7 Dec 2026
-- [The 10x Engineer Is Dead. Long Live the 10x Orchestrator? Why Managing an Army of AI Coding Agents Demands Deeper Fundamentals, Not Weaker Ones](https://dev.to/tamizuddin/the-10x-engineer-is-dead-long-live-the-10x-orchestrator-why-managing-an-army-of-ai-coding-agents-162l) — DEV #ai · 8 Dec 2026
-- [The test passed with ffmpeg gone. It never ran the code that would call it.](https://dev.to/ilya_mozerov_867dbdd91feb/the-test-passed-with-ffmpeg-gone-it-never-ran-the-code-that-would-call-it-2ac) — DEV #agents · 7 Dec 2026
+- [When should an AI agent ask a human?](https://dev.to/aiadvisorycommittee/when-should-an-ai-agent-ask-a-human-45il) — DEV #ai · 8 Dec 2026
+- [Leanroute maps its AI gateway to MAS's AI Risk Management Guidelines](https://dev.to/leanroute/leanroute-maps-its-ai-gateway-to-mass-ai-risk-management-guidelines-3chl) — DEV #agents · 8 Dec 2026
 
 ### Community & Tools
 
