@@ -66,7 +66,7 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter Video Player With Caching](https://dev.to/uzairxdev/flutter-video-player-with-caching-99f) — DEV #flutter · 8 Dec 2026
+- [I built a server-driven UI platform so my apps update without re-releasing](https://dev.to/_516a9e58e8219d1e1ddde4/i-built-a-server-driven-ui-platform-so-my-apps-update-without-re-releasing-4n4b) — DEV #flutter · 8 Dec 2026
 - [A watchlist that feels instant: optimistic UI over Firestore in Flutter](https://dev.to/ahmedelbialy/a-watchlist-that-feels-instant-optimistic-ui-over-firestore-in-flutter-3pd7) — DEV #dart · 7 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Kotlin 2.5.0 Stable Is Out. Don't Move Your SKIE App Off the Objective-C Framework Yet](https://dev.to/prikshit/kotlin-250-stable-is-out-dont-move-your-skie-app-off-the-objective-c-framework-yet-4god) — DEV #ios · 8 Dec 2026
-- [Taku OS: Exploring an Android Operating System with AI Built In](https://dev.to/abdultalha08/taku-os-exploring-an-android-operating-system-with-ai-built-in-14fi) — DEV #android · 8 Dec 2026
+- [Show your private App Store apps on your GitHub README (zero-server GitHub Action)](https://dev.to/seungjin051/show-your-private-app-store-apps-on-your-github-readme-zero-server-github-action-1j06) — DEV #ios · 8 Dec 2026
+- [Pesquisador relata possível falha no codec de vídeo do Zoom](https://dev.to/guiadeti/pesquisador-relata-possivel-falha-no-codec-de-video-do-zoom-e36) — DEV #android · 8 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face Blog · 7 Dec 2026
-- [sculta: The Open-Source AI Repo Exploding to 13K Stars in Under a Week](https://dev.to/vlad61758eng/sculta-the-open-source-ai-repo-exploding-to-13k-stars-in-under-a-week-3i7c) — DEV #agents · 8 Dec 2026
-- [My change passed review. The deeper review sent it back.](https://dev.to/thedaybreak0117/my-change-passed-review-the-deeper-review-sent-it-back-3c3d) — DEV #ai · 8 Dec 2026
+- [OpenAI Revenue Reportedly Stalls Near $50 Billion](https://dev.to/jimclydegm/openai-revenue-reportedly-stalls-near-50-billion-c60) — DEV #ai · 8 Dec 2026
+- [Plus de lutins, moins de temps ? J’ai testé le multi-agent](https://dev.to/onepoint/plus-de-lutins-moins-de-temps-jai-teste-le-multi-agent-2k21) — DEV #agents · 8 Dec 2026
 
 ### Community & Tools
 
