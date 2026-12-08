@@ -62,12 +62,12 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter & Dart
 
-- [dds-v6.0.0](https://github.com/dart-lang/sdk/releases/tag/dds-v6.0.0) — Dart SDK Releases · 7 Dec 2026
+- [3.14.3](https://github.com/dart-lang/sdk/releases/tag/3.14.3) — Dart SDK Releases · 8 Dec 2026
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [I built a server-driven UI platform so my apps update without re-releasing](https://dev.to/_516a9e58e8219d1e1ddde4/i-built-a-server-driven-ui-platform-so-my-apps-update-without-re-releasing-4n4b) — DEV #flutter · 8 Dec 2026
-- [A watchlist that feels instant: optimistic UI over Firestore in Flutter](https://dev.to/ahmedelbialy/a-watchlist-that-feels-instant-optimistic-ui-over-firestore-in-flutter-3pd7) — DEV #dart · 7 Dec 2026
+- [Impeller Is Now Default on Windows and Linux: What to Test Before You Ship](https://dev.to/tl77/impeller-is-now-default-on-windows-and-linux-what-to-test-before-you-ship-4o9a) — DEV #dart · 8 Dec 2026
+- [How I built Offline RAG, AI Agent Memory, Vector Search, and a Local Knowledge Base in Flutter with ToStore](https://dev.to/neurallink/how-i-built-offline-rag-ai-agent-memory-vector-search-and-a-local-knowledge-base-in-flutter-with-5d3) — DEV #flutter · 8 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,21 +75,21 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Show your private App Store apps on your GitHub README (zero-server GitHub Action)](https://dev.to/seungjin051/show-your-private-app-store-apps-on-your-github-readme-zero-server-github-action-1j06) — DEV #ios · 8 Dec 2026
-- [Pesquisador relata possível falha no codec de vídeo do Zoom](https://dev.to/guiadeti/pesquisador-relata-possivel-falha-no-codec-de-video-do-zoom-e36) — DEV #android · 8 Dec 2026
+- [Google Pixel 11a Leaks: Flagship Tensor G6 Chip and MediaTek Modem Coming to Google's Budget Phone](https://dev.to/peteramosdev5/google-pixel-11a-leaks-flagship-tensor-g6-chip-and-mediatek-modem-coming-to-googles-budget-phone-2m7c) — DEV #android · 8 Dec 2026
+- [In-app purchase or Stripe? How to charge for your app without getting rejected](https://dev.to/rapidnative-ai/in-app-purchase-or-stripe-how-to-charge-for-your-app-without-getting-rejected-2jfh) — DEV #mobile · 8 Dec 2026
 
 ### AI & Agents
 
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face Blog · 8 Dec 2026
 - [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
-- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face Blog · 7 Dec 2026
-- [OpenAI Revenue Reportedly Stalls Near $50 Billion](https://dev.to/jimclydegm/openai-revenue-reportedly-stalls-near-50-billion-c60) — DEV #ai · 8 Dec 2026
-- [Plus de lutins, moins de temps ? J’ai testé le multi-agent](https://dev.to/onepoint/plus-de-lutins-moins-de-temps-jai-teste-le-multi-agent-2k21) — DEV #agents · 8 Dec 2026
+- [Snowflake vs Databricks: Which Data Platform Should Your Business Choose?](https://dev.to/augmentedsystems/snowflake-vs-databricks-which-data-platform-should-your-business-choose-26de) — DEV #ai · 8 Dec 2026
+- [The Missing Layer in Every AI Agent Framework Comparison](https://dev.to/jovansapfioneer/the-missing-layer-in-every-ai-agent-framework-comparison-4gmh) — DEV #agents · 8 Dec 2026
 
 ### Community & Tools
 
-- [Why git blame is not enough to trace a production bug](https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/) — Stack Overflow Blog · 7 Dec 2026
+- [The real economics of AI inference](https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/) — Stack Overflow Blog · 8 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
