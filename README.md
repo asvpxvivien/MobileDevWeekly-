@@ -66,8 +66,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
+- [Tell your Flutter users when webhook data has gone quiet, a last-update banner backed by Supabase.](https://dev.to/hasnan_khan_dev_0/tell-your-flutter-users-when-webhook-data-has-gone-quiet-a-last-update-banner-backed-by-supabase-pk3) — DEV #flutter · 8 Dec 2026
 - [Impeller Is Now Default on Windows and Linux: What to Test Before You Ship](https://dev.to/tl77/impeller-is-now-default-on-windows-and-linux-what-to-test-before-you-ship-4o9a) — DEV #dart · 8 Dec 2026
-- [How I built Offline RAG, AI Agent Memory, Vector Search, and a Local Knowledge Base in Flutter with ToStore](https://dev.to/neurallink/how-i-built-offline-rag-ai-agent-memory-vector-search-and-a-local-knowledge-base-in-flutter-with-5d3) — DEV #flutter · 8 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Google Pixel 11a Leaks: Flagship Tensor G6 Chip and MediaTek Modem Coming to Google's Budget Phone](https://dev.to/peteramosdev5/google-pixel-11a-leaks-flagship-tensor-g6-chip-and-mediatek-modem-coming-to-googles-budget-phone-2m7c) — DEV #android · 8 Dec 2026
-- [In-app purchase or Stripe? How to charge for your app without getting rejected](https://dev.to/rapidnative-ai/in-app-purchase-or-stripe-how-to-charge-for-your-app-without-getting-rejected-2jfh) — DEV #mobile · 8 Dec 2026
+- [I built chess.com for arguments — beta is out, need people who love to argue](https://dev.to/debatora/i-built-chesscom-for-arguments-beta-is-out-need-people-who-love-to-argue-1kl1) — DEV #android · 8 Dec 2026
+- [# Wellness Mobile — Ionic + Angular + Capacitor Development Playbook](https://dev.to/bpk45_0670a02e0f3a6839b3a/-wellness-mobile-ionic-angular-capacitor-development-playbook-1ol2) — DEV #mobile · 8 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
-- [Snowflake vs Databricks: Which Data Platform Should Your Business Choose?](https://dev.to/augmentedsystems/snowflake-vs-databricks-which-data-platform-should-your-business-choose-26de) — DEV #ai · 8 Dec 2026
-- [The Missing Layer in Every AI Agent Framework Comparison](https://dev.to/jovansapfioneer/the-missing-layer-in-every-ai-agent-framework-comparison-4gmh) — DEV #agents · 8 Dec 2026
+- [Why Standard Token Calculators Miscalculate API Costs](https://dev.to/the3ammarketer/why-standard-token-calculators-miscalculate-api-costs-21oi) — DEV #ai · 8 Dec 2026
+- [I Don’t Want an AI Coding Assistant. I Want a Software Factory.](https://dev.to/vaishnavxblog/i-dont-want-an-ai-coding-assistant-i-want-a-software-factory-nj9) — DEV #agents · 8 Dec 2026
 
 ### Community & Tools
 
