@@ -66,26 +66,26 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Two commits, 16 minutes apart: improve the first screen, delete the first screen](https://dev.to/_21fd064819ff1707b8060/two-commits-16-minutes-apart-improve-the-first-screen-delete-the-first-screen-4e4c) — DEV #flutter · 8 Dec 2026
-- [Impeller Is Now Default on Windows and Linux: What to Test Before You Ship](https://dev.to/tl77/impeller-is-now-default-on-windows-and-linux-what-to-test-before-you-ship-4o9a) — DEV #dart · 8 Dec 2026
+- [Show dev.to: Nilogram, a pen-pal app where your message travels a real world map](https://dev.to/mohamedostafataherspec/show-devto-nilogram-a-pen-pal-app-where-your-message-travels-a-real-world-map-4o63) — DEV #flutter · 8 Dec 2026
+- [Stop Running flutter clean](https://dev.to/tl77/stop-running-flutter-clean-5e5k) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager](https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager) — Android Developers Blog · 7 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
-- [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Apple Releases iOS 27.3 RC (24C65) to Developers](https://dev.to/saeediphone/apple-releases-ios-273-rc-24c65-to-developers-1ea3) — DEV #ios · 8 Dec 2026
-- [The five Safari checks I run before a mobile release](https://dev.to/driftstack/the-five-safari-checks-i-run-before-a-mobile-release-1d85) — DEV #mobile · 8 Dec 2026
+- [Why Play review says the item you were attempting to purchase could not be found](https://dev.to/appcontinuity/why-play-review-says-the-item-you-were-attempting-to-purchase-could-not-be-found-16gh) — DEV #android · 8 Dec 2026
+- [Replacing Whisper with Cohere Transcribe in a local meeting-notes app](https://dev.to/puritanic/replacing-whisper-with-cohere-transcribe-in-a-local-meeting-notes-app-5bp0) — DEV #ios · 8 Dec 2026
 
 ### AI & Agents
 
+- [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) — Google AI Blog · 8 Dec 2026
 - [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — OpenAI News · 8 Dec 2026
 - [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face Blog · 8 Dec 2026
 - [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
-- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
-- [Boss-Testing Servers & Simulating NPC Minds: What Anthropic’s "Chaos Loop" Teaches Next-Gen Game Devs](https://dev.to/jsb-securedme/boss-testing-servers-simulating-npc-minds-what-anthropics-chaos-loop-teaches-next-gen-game-4k8p) — DEV #ai · 8 Dec 2026
-- [I gave my agent three free evenings — did it plan the week or invent new ones?](https://dev.to/jefferson999/i-gave-my-agent-three-free-evenings-did-it-plan-the-week-or-invent-new-ones-1k9m) — DEV #agents · 8 Dec 2026
+- [What is AI agent tracing, and why should you care?](https://dev.to/eswarasainath/what-is-ai-agent-tracing-and-why-should-you-care-38i7) — DEV #agents · 8 Dec 2026
+- [Your Local Edit Needs a Declared Span: Counting Escaped Changes by Hand](https://dev.to/aiio_8140/your-local-edit-needs-a-declared-span-counting-escaped-changes-by-hand-2kfg) — DEV #ai · 8 Dec 2026
 
 ### Community & Tools
 
