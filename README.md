@@ -66,7 +66,7 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Tell your Flutter users when webhook data has gone quiet, a last-update banner backed by Supabase.](https://dev.to/hasnan_khan_dev_0/tell-your-flutter-users-when-webhook-data-has-gone-quiet-a-last-update-banner-backed-by-supabase-pk3) — DEV #flutter · 8 Dec 2026
+- [Two commits, 16 minutes apart: improve the first screen, delete the first screen](https://dev.to/_21fd064819ff1707b8060/two-commits-16-minutes-apart-improve-the-first-screen-delete-the-first-screen-4e4c) — DEV #flutter · 8 Dec 2026
 - [Impeller Is Now Default on Windows and Linux: What to Test Before You Ship](https://dev.to/tl77/impeller-is-now-default-on-windows-and-linux-what-to-test-before-you-ship-4o9a) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,17 +75,17 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [I built chess.com for arguments — beta is out, need people who love to argue](https://dev.to/debatora/i-built-chesscom-for-arguments-beta-is-out-need-people-who-love-to-argue-1kl1) — DEV #android · 8 Dec 2026
-- [# Wellness Mobile — Ionic + Angular + Capacitor Development Playbook](https://dev.to/bpk45_0670a02e0f3a6839b3a/-wellness-mobile-ionic-angular-capacitor-development-playbook-1ol2) — DEV #mobile · 8 Dec 2026
+- [Apple Releases iOS 27.3 RC (24C65) to Developers](https://dev.to/saeediphone/apple-releases-ios-273-rc-24c65-to-developers-1ea3) — DEV #ios · 8 Dec 2026
+- [The five Safari checks I run before a mobile release](https://dev.to/driftstack/the-five-safari-checks-i-run-before-a-mobile-release-1d85) — DEV #mobile · 8 Dec 2026
 
 ### AI & Agents
 
+- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — OpenAI News · 8 Dec 2026
 - [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face Blog · 8 Dec 2026
 - [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
-- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
-- [Why Standard Token Calculators Miscalculate API Costs](https://dev.to/the3ammarketer/why-standard-token-calculators-miscalculate-api-costs-21oi) — DEV #ai · 8 Dec 2026
-- [I Don’t Want an AI Coding Assistant. I Want a Software Factory.](https://dev.to/vaishnavxblog/i-dont-want-an-ai-coding-assistant-i-want-a-software-factory-nj9) — DEV #agents · 8 Dec 2026
+- [Boss-Testing Servers & Simulating NPC Minds: What Anthropic’s "Chaos Loop" Teaches Next-Gen Game Devs](https://dev.to/jsb-securedme/boss-testing-servers-simulating-npc-minds-what-anthropics-chaos-loop-teaches-next-gen-game-4k8p) — DEV #ai · 8 Dec 2026
+- [I gave my agent three free evenings — did it plan the week or invent new ones?](https://dev.to/jefferson999/i-gave-my-agent-three-free-evenings-did-it-plan-the-week-or-invent-new-ones-1k9m) — DEV #agents · 8 Dec 2026
 
 ### Community & Tools
 
