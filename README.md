@@ -66,26 +66,26 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Show dev.to: Nilogram, a pen-pal app where your message travels a real world map](https://dev.to/mohamedostafataherspec/show-devto-nilogram-a-pen-pal-app-where-your-message-travels-a-real-world-map-4o63) — DEV #flutter · 8 Dec 2026
-- [Stop Running flutter clean](https://dev.to/tl77/stop-running-flutter-clean-5e5k) — DEV #dart · 8 Dec 2026
+- [How I Built PriceClash to Compare Amazon, Flipkart, Tata CLiQ & Meesho Prices in Real Time](https://dev.to/amit_chavan_f411a004c58b7/how-i-built-priceclash-to-compare-amazon-flipkart-tata-cliq-meesho-prices-in-real-time-3ffd) — DEV #flutter · 8 Dec 2026
+- [Why 198.00 * 0.12 Fails Your Flutter Unit Test (And How to Design Offline-First Mobile Checkouts)](https://dev.to/mzulfaas/why-19800-012-fails-your-flutter-unit-test-and-how-to-design-offline-first-mobile-checkouts-317f) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager](https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager) — Android Developers Blog · 7 Dec 2026
+- [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Meta’s Muse AI Agent Is Appearing in More European App Stores](https://dev.to/franklinai/metas-muse-ai-agent-is-appearing-in-more-european-app-stores-3a2g) — DEV #mobile · 8 Dec 2026
-- [Why Play review says the item you were attempting to purchase could not be found](https://dev.to/appcontinuity/why-play-review-says-the-item-you-were-attempting-to-purchase-could-not-be-found-16gh) — DEV #android · 8 Dec 2026
+- [Google AI Studio gera apps Android em Kotlin com Firebase e Gemini](https://dev.to/guiadeti/google-ai-studio-gera-apps-android-em-kotlin-com-firebase-e-gemini-3l7o) — DEV #android · 8 Dec 2026
+- [I built a dog care journal for iPhone that needs no account](https://dev.to/himmetaga/i-built-a-dog-care-journal-for-iphone-that-needs-no-account-43i7) — DEV #ios · 8 Dec 2026
 
 ### AI & Agents
 
+- [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
+- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
+- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
 - [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) — Google AI Blog · 8 Dec 2026
-- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — OpenAI News · 8 Dec 2026
-- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — Hugging Face Blog · 8 Dec 2026
-- [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — Claude Code Releases · 7 Dec 2026
-- [How to Connect Claude, ChatGPT or Cursor to WordPress with MCP (2026 Guide)](https://dev.to/imran_khan_a9333529f806fa/how-to-connect-claude-chatgpt-or-cursor-to-wordpress-with-mcp-2026-guide-jdb) — DEV #ai · 8 Dec 2026
-- [Anthropic restricts Claude from helping develop attacks against encryption](https://dev.to/hacksgr/anthropic-restricts-claude-from-helping-develop-attacks-against-encryption-21b9) — DEV #claude · 8 Dec 2026
+- [I built cway to stop AI coding agents from wasting tokens on codebase exploration](https://dev.to/xespirit/i-built-cway-to-stop-ai-coding-agents-from-wasting-tokens-on-codebase-exploration-1i4c) — DEV #ai · 8 Dec 2026
+- [Google and Kaggle open registration for a free AI-agent evaluation course](https://dev.to/franklinai/google-and-kaggle-open-registration-for-a-free-ai-agent-evaluation-course-fbn) — DEV #agents · 8 Dec 2026
 
 ### Community & Tools
 
