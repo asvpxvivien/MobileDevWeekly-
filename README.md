@@ -75,8 +75,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [App Store Award winners announced](https://developer.apple.com/news/?id=asa-winners-2026) — Apple Developer News · 3 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Stop Debuggers, Hooking Tools and Keyloggers Before They Reach Your Users' Money](https://dev.to/codenameone/stop-debuggers-hooking-tools-and-keyloggers-before-they-reach-your-users-money-3hc5) — DEV #android · 8 Dec 2026
-- [I Automated Daily App Store Breakout & 1-Star Review Mining with GitHub Actions + MCP (Here's What Today's Data Found)](https://dev.to/_d0656ec35c596e3eb5bceb/i-automated-daily-app-store-breakout-1-star-review-mining-with-github-actions-mcp-heres-what-38lg) — DEV #ios · 8 Dec 2026
+- [Kotlin 2.5.0 Stable Is Out. Don't Move Your SKIE App Off the Objective-C Framework Yet](https://dev.to/prikshit/kotlin-250-stable-is-out-dont-move-your-skie-app-off-the-objective-c-framework-yet-4god) — DEV #ios · 8 Dec 2026
+- [Taku OS: Exploring an Android Operating System with AI Built In](https://dev.to/abdultalha08/taku-os-exploring-an-android-operating-system-with-ai-built-in-14fi) — DEV #android · 8 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) — Google AI Blog · 7 Dec 2026
 - [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — GitHub Blog — AI & ML · 7 Dec 2026
 - [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — Hugging Face Blog · 7 Dec 2026
-- [When should an AI agent ask a human?](https://dev.to/aiadvisorycommittee/when-should-an-ai-agent-ask-a-human-45il) — DEV #ai · 8 Dec 2026
-- [Leanroute maps its AI gateway to MAS's AI Risk Management Guidelines](https://dev.to/leanroute/leanroute-maps-its-ai-gateway-to-mass-ai-risk-management-guidelines-3chl) — DEV #agents · 8 Dec 2026
+- [sculta: The Open-Source AI Repo Exploding to 13K Stars in Under a Week](https://dev.to/vlad61758eng/sculta-the-open-source-ai-repo-exploding-to-13k-stars-in-under-a-week-3i7c) — DEV #agents · 8 Dec 2026
+- [My change passed review. The deeper review sent it back.](https://dev.to/thedaybreak0117/my-change-passed-review-the-deeper-review-sent-it-back-3c3d) — DEV #ai · 8 Dec 2026
 
 ### Community & Tools
 
