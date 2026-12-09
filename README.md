@@ -65,27 +65,27 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [7 Flutter packages we published in 3 weeks (and the problems they solve)](https://dev.to/tellihatem/7-flutter-packages-we-published-in-3-weeks-and-the-problems-they-solve-4kd) — DEV #flutter · 9 Dec 2026
-- [One string from the weather API decides the whole theme in my Flutter app](https://dev.to/ahmedelbialy/one-string-from-the-weather-api-decides-the-whole-theme-in-my-flutter-app-32jh) — DEV #dart · 9 Dec 2026
+- [I built an open-source email app for 6 platforms with Flutter – here's what I learned](https://dev.to/daniel_painter_628c20dc89/i-built-an-open-source-email-app-for-6-platforms-with-flutter-heres-what-i-learned-148l) — DEV #flutter · 9 Dec 2026
+- [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #dart · 9 Dec 2026
 - [How to Audit Your Agent Docs (and Turn Prose Rules into Lints)](https://codewithandrea.com/articles/audit-agent-docs/) — Code With Andrea · 9 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/) — Kotlin Blog · 9 Dec 2026
-- [Opinionated Build Guidance for Large Projects](https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects) — Android Developers Blog · 9 Dec 2026
+- [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How to compare travel eSIM prices: a practical checklist](https://dev.to/esimtu/how-to-compare-travel-esim-prices-a-practical-checklist-5f5k) — DEV #mobile · 9 Dec 2026
-- [Using an Android SIM's calls and texts on an iPhone: the options and their limits](https://dev.to/itellapp/using-an-android-sims-calls-and-texts-on-an-iphone-the-options-and-their-limits-5h3j) — DEV #android · 9 Dec 2026
+- [Что на самом деле знает о вас SIM-карта: IMSI, ICCID и сотовые вышки](https://dev.to/ghostsims/chto-na-samom-dielie-znaiet-o-vas-sim-karta-imsi-iccid-i-sotovyie-vyshki-4h5i) — DEV #mobile · 9 Dec 2026
+- [I just wanted to know when ships passed my window 🚢](https://dev.to/n_o_z_edb609c1792bd2a/i-just-wanted-to-know-when-ships-passed-my-window-1fjk) — DEV #android · 9 Dec 2026
 
 ### AI & Agents
 
-- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) — Hugging Face Blog · 9 Dec 2026
-- [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/) — GitHub Blog — AI & ML · 9 Dec 2026
-- [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) — Google AI Blog · 9 Dec 2026
-- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI News · 9 Dec 2026
-- [Publishing a remote MCP server to the official MCP Registry with HTTP domain verification](https://dev.to/entrenas/publishing-a-remote-mcp-server-to-the-official-mcp-registry-with-http-domain-verification-574) — DEV #ai · 9 Dec 2026
-- [Your buyer agent will meet email-only 3PLs: running a hybrid freight desk alongside the first 3PL on x402](https://dev.to/nettrux/your-buyer-agent-will-meet-email-only-3pls-running-a-hybrid-freight-desk-alongside-the-first-3pl-103c) — DEV #agents · 9 Dec 2026
+- [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face Blog · 9 Dec 2026
+- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) — GitHub Blog — AI & ML · 9 Dec 2026
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — OpenAI News · 9 Dec 2026
+- [Prometer un resultado (CED art. 2º)](https://dev.to/beanstechbr/prometer-un-resultado-ced-art-2o-1gl2) — DEV #ai · 9 Dec 2026
+- [Agent Checkout Needs a Receipt](https://dev.to/bec_ky_x/agent-checkout-needs-a-receipt-2877) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
