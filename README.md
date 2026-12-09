@@ -65,9 +65,9 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [How to Hire a Mobile App Developer in Erbil, Iraq (Flutter, iOS and Android)](https://dev.to/samad_shukr_f01f0c08b7756/how-to-hire-a-mobile-app-developer-in-erbil-iraq-flutter-ios-and-android-1m72) — DEV #flutter · 9 Dec 2026
+- [What I learned building a coin identifier app with Flutter, Firebase and a vision model](https://dev.to/cointrove_d9f910784459e1c/what-i-learned-building-a-coin-identifier-app-with-flutter-firebase-and-a-vision-model-288d) — DEV #flutter · 9 Dec 2026
 - [form_expressions: لغة تعابير آمنة للنماذج الديناميكية بلغة Dart](https://dev.to/abdeldjalilchougui/formexpressions-lg-tbyr-amn-llnmdhj-ldynmyky-blg-dart-heo) — DEV #dart · 9 Dec 2026
-- [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
+- [How to Audit Your Agent Docs (and Turn Prose Rules into Lints)](https://codewithandrea.com/articles/audit-agent-docs/) — Code With Andrea · 9 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [I vibe coded the Bluetooth mouse app I wanted with Claude Code. It's open source.](https://dev.to/sagarcoded/i-vibe-coded-the-bluetooth-mouse-app-i-wanted-with-claude-code-its-open-source-1lm3) — DEV #android · 9 Dec 2026
-- [Deferred Deep Linking on iOS: How It Works Without an Install Referrer](https://dev.to/notifysphere/deferred-deep-linking-on-ios-how-it-works-without-an-install-referrer-5521) — DEV #ios · 9 Dec 2026
+- [Taming CoreAudio from Swift](https://dev.to/mohamedzeina/taming-coreaudio-from-swift-3m0c) — DEV #ios · 9 Dec 2026
+- [How to Tell If a Used Android Phone Is Still Worth Using for Development](https://dev.to/aby_tipe/how-to-tell-if-a-used-android-phone-is-still-worth-using-for-development-b94) — DEV #android · 9 Dec 2026
 
 ### AI & Agents
 
+- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) — Hugging Face Blog · 9 Dec 2026
 - [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) — Claude Code Releases · 8 Dec 2026
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
-- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [Stop Parsing arXiv Atom XML: Build a Scientific RAG Pipeline with Live JSON & DOI Verification](https://dev.to/l0gi0ver/stop-parsing-arxiv-atom-xml-build-a-scientific-rag-pipeline-with-live-json-doi-verification-2loe) — DEV #ai · 9 Dec 2026
-- [Stale instruction files: when your coding agent trusts the doc over the code](https://dev.to/dekita/stale-instruction-files-when-your-coding-agent-trusts-the-doc-over-the-code-19o3) — DEV #agents · 9 Dec 2026
+- [Git kept the diff. Agent-Git keeps the conversation that explains it](https://dev.to/dukeonai/git-kept-the-diff-agent-git-keeps-the-conversation-that-explains-it-oc7) — DEV #ai · 9 Dec 2026
+- [0 default access: Gemini minis get real identities](https://dev.to/frankchu/0-default-access-gemini-minis-get-real-identities-12be) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
