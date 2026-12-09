@@ -65,27 +65,27 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [What I learned building a coin identifier app with Flutter, Firebase and a vision model](https://dev.to/cointrove_d9f910784459e1c/what-i-learned-building-a-coin-identifier-app-with-flutter-firebase-and-a-vision-model-288d) — DEV #flutter · 9 Dec 2026
-- [form_expressions: لغة تعابير آمنة للنماذج الديناميكية بلغة Dart](https://dev.to/abdeldjalilchougui/formexpressions-lg-tbyr-amn-llnmdhj-ldynmyky-blg-dart-heo) — DEV #dart · 9 Dec 2026
+- [7 Flutter packages we published in 3 weeks (and the problems they solve)](https://dev.to/tellihatem/7-flutter-packages-we-published-in-3-weeks-and-the-problems-they-solve-4kd) — DEV #flutter · 9 Dec 2026
+- [One string from the weather API decides the whole theme in my Flutter app](https://dev.to/ahmedelbialy/one-string-from-the-weather-api-decides-the-whole-theme-in-my-flutter-app-32jh) — DEV #dart · 9 Dec 2026
 - [How to Audit Your Agent Docs (and Turn Prose Rules into Lints)](https://codewithandrea.com/articles/audit-agent-docs/) — Code With Andrea · 9 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/) — Kotlin Blog · 9 Dec 2026
+- [Opinionated Build Guidance for Large Projects](https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
-- [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Taming CoreAudio from Swift](https://dev.to/mohamedzeina/taming-coreaudio-from-swift-3m0c) — DEV #ios · 9 Dec 2026
-- [How to Tell If a Used Android Phone Is Still Worth Using for Development](https://dev.to/aby_tipe/how-to-tell-if-a-used-android-phone-is-still-worth-using-for-development-b94) — DEV #android · 9 Dec 2026
+- [How to compare travel eSIM prices: a practical checklist](https://dev.to/esimtu/how-to-compare-travel-esim-prices-a-practical-checklist-5f5k) — DEV #mobile · 9 Dec 2026
+- [Using an Android SIM's calls and texts on an iPhone: the options and their limits](https://dev.to/itellapp/using-an-android-sims-calls-and-texts-on-an-iphone-the-options-and-their-limits-5h3j) — DEV #android · 9 Dec 2026
 
 ### AI & Agents
 
-- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval) — Hugging Face Blog · 9 Dec 2026
-- [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) — Claude Code Releases · 8 Dec 2026
-- [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
-- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [Git kept the diff. Agent-Git keeps the conversation that explains it](https://dev.to/dukeonai/git-kept-the-diff-agent-git-keeps-the-conversation-that-explains-it-oc7) — DEV #ai · 9 Dec 2026
-- [0 default access: Gemini minis get real identities](https://dev.to/frankchu/0-default-access-gemini-minis-get-real-identities-12be) — DEV #agents · 9 Dec 2026
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) — Hugging Face Blog · 9 Dec 2026
+- [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/) — GitHub Blog — AI & ML · 9 Dec 2026
+- [We’re co-designing an AI research assistant for policymakers.](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) — Google AI Blog · 9 Dec 2026
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI News · 9 Dec 2026
+- [Publishing a remote MCP server to the official MCP Registry with HTTP domain verification](https://dev.to/entrenas/publishing-a-remote-mcp-server-to-the-official-mcp-registry-with-http-domain-verification-574) — DEV #ai · 9 Dec 2026
+- [Your buyer agent will meet email-only 3PLs: running a hybrid freight desk alongside the first 3PL on x402](https://dev.to/nettrux/your-buyer-agent-will-meet-email-only-3pls-running-a-hybrid-freight-desk-alongside-the-first-3pl-103c) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
