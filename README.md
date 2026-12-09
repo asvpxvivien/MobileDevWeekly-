@@ -66,7 +66,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [One string from the weather API decides the whole theme in my Flutter app](https://dev.to/ahmedelbialy/one-string-from-the-weather-api-decides-the-whole-theme-in-my-flutter-app-32jh) — DEV #flutter · 9 Dec 2026
+- [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #flutter · 9 Dec 2026
 - [Why 198.00 * 0.12 Fails Your Flutter Unit Test (And How to Design Offline-First Mobile Checkouts)](https://dev.to/mzulfaas/why-19800-012-fails-your-flutter-unit-test-and-how-to-design-offline-first-mobile-checkouts-317f) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Google Play's 12 testers rule: a 14-day plan for your first Android app](https://dev.to/famitha_ma_b9c13ab1d324e/google-plays-12-testers-rule-a-14-day-plan-for-your-first-android-app-183b) — DEV #mobile · 9 Dec 2026
-- [Why Customers Delete Apps — and How Small Businesses Keep Them](https://dev.to/nurulalamjewel/why-customers-delete-apps-and-how-small-businesses-keep-them-58bl) — DEV #android · 9 Dec 2026
+- [How to get Slack alerts for new 1-star App Store reviews (no server needed)](https://dev.to/duong_vu_849ad2e23c665cff/how-to-get-slack-alerts-for-new-1-star-app-store-reviews-no-server-needed-1cm) — DEV #ios · 9 Dec 2026
+- [Can an Old Phone Camera Detect a Fall? 30 Lines of NumPy Say a Fall Looks Like Walking to a Chair](https://dev.to/superfunicular/can-an-old-phone-camera-detect-a-fall-30-lines-of-numpy-say-a-fall-looks-like-walking-to-a-chair-5059) — DEV #android · 9 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [Fixing Salesforce Governor Limit Errors in Apex Triggers](https://dev.to/mahir_amaan_0f5bfc60bb9b7/fixing-salesforce-governor-limit-errors-in-apex-triggers-cna) — DEV #ai · 9 Dec 2026
-- [AI agent design patterns: the Agents and Humans library, kept current](https://dev.to/agentsandhumans/ai-agent-design-patterns-the-agents-and-humans-library-kept-current-3a31) — DEV #agents · 9 Dec 2026
+- [4 ffprobe checks before you publish an AI video clip (and an ffmpeg error that lies)](https://dev.to/aivideogt/4-ffprobe-checks-before-you-publish-an-ai-video-clip-and-an-ffmpeg-error-that-lies-2bh7) — DEV #ai · 9 Dec 2026
+- [I Scored My Own Shorts Hook With Pluck's Pay-Per-Call API, Then Read Its 402 Invoice](https://dev.to/febrian_permana_cb5fcc54e/i-scored-my-own-shorts-hook-with-plucks-pay-per-call-api-then-read-its-402-invoice-4f43) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
