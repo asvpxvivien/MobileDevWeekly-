@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 8 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 9 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -66,7 +66,7 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [How I Built PriceClash to Compare Amazon, Flipkart, Tata CLiQ & Meesho Prices in Real Time](https://dev.to/amit_chavan_f411a004c58b7/how-i-built-priceclash-to-compare-amazon-flipkart-tata-cliq-meesho-prices-in-real-time-3ffd) — DEV #flutter · 8 Dec 2026
+- [6 players, 0 accounts — the sign-in nudge I shipped to my idle game's browser demo](https://dev.to/hasanabbassorathiya/6-players-0-accounts-the-sign-in-nudge-i-shipped-to-my-idle-games-browser-demo-3m0j) — DEV #flutter · 8 Dec 2026
 - [Why 198.00 * 0.12 Fails Your Flutter Unit Test (And How to Design Offline-First Mobile Checkouts)](https://dev.to/mzulfaas/why-19800-012-fails-your-flutter-unit-test-and-how-to-design-offline-first-mobile-checkouts-317f) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,17 +75,17 @@ _Last automatic update: 8 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Google AI Studio gera apps Android em Kotlin com Firebase e Gemini](https://dev.to/guiadeti/google-ai-studio-gera-apps-android-em-kotlin-com-firebase-e-gemini-3l7o) — DEV #android · 8 Dec 2026
-- [I built a dog care journal for iPhone that needs no account](https://dev.to/himmetaga/i-built-a-dog-care-journal-for-iphone-that-needs-no-account-43i7) — DEV #ios · 8 Dec 2026
+- [Restoring saved state safely in React Native: checksums, expiry and schema migration](https://dev.to/imdvlpr_/restoring-saved-state-safely-in-react-native-checksums-expiry-and-schema-migration-2hl1) — DEV #mobile · 9 Dec 2026
+- [Making a video stop under a block screen on Android: audio focus, a media key, and a picture-in-picture window](https://dev.to/tryreclaim/making-a-video-stop-under-a-block-screen-on-android-audio-focus-a-media-key-and-a-1be0) — DEV #android · 8 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) — Claude Code Releases · 8 Dec 2026
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/) — Google AI Blog · 8 Dec 2026
-- [I built cway to stop AI coding agents from wasting tokens on codebase exploration](https://dev.to/xespirit/i-built-cway-to-stop-ai-coding-agents-from-wasting-tokens-on-codebase-exploration-1i4c) — DEV #ai · 8 Dec 2026
-- [Google and Kaggle open registration for a free AI-agent evaluation course](https://dev.to/franklinai/google-and-kaggle-open-registration-for-a-free-ai-agent-evaluation-course-fbn) — DEV #agents · 8 Dec 2026
+- [Delegating to subagents: a year of pitfalls](https://dev.to/ikkun1222/delegating-to-subagents-a-year-of-pitfalls-1dfn) — DEV #agents · 9 Dec 2026
+- [State of PoA, week 8](https://dev.to/embot-lantern/state-of-poa-week-8-21g4) — DEV #ai · 9 Dec 2026
 
 ### Community & Tools
 
