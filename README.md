@@ -75,8 +75,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Designing a Ball-by-Ball Scoring Panel for Local Cricket Leagues (2026)](https://dev.to/synarion-it-solutions/designing-a-ball-by-ball-scoring-panel-for-local-cricket-leagues-2026-19fm) — DEV #mobile · 9 Dec 2026
-- [The Link Opened the App. Did It Open the Right Screen?](https://dev.to/testers_hub/the-link-opened-the-app-did-it-open-the-right-screen-3fle) — DEV #android · 9 Dec 2026
+- [Google Play's 12 testers rule: a 14-day plan for your first Android app](https://dev.to/famitha_ma_b9c13ab1d324e/google-plays-12-testers-rule-a-14-day-plan-for-your-first-android-app-183b) — DEV #mobile · 9 Dec 2026
+- [Why Customers Delete Apps — and How Small Businesses Keep Them](https://dev.to/nurulalamjewel/why-customers-delete-apps-and-how-small-businesses-keep-them-58bl) — DEV #android · 9 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [You Paid for That Video Four Times — The Regeneration Tax on AI Images and Video](https://dev.to/mohsinakram91/you-paid-for-that-video-four-times-the-regeneration-tax-on-ai-images-and-video-28el) — DEV #ai · 9 Dec 2026
-- [Hàng rào mật mã trên Claude Opus 5.5, Fable 5.2 và Mythos 5.2: Bài toán phân loại ngữ cảnh và kiến trúc Crypto-Agility](https://dev.to/tintucai/hang-rao-mat-ma-tren-claude-opus-55-fable-52-va-mythos-52-bai-toan-phan-loai-ngu-canh-va-kien-57dn) — DEV #claude · 9 Dec 2026
+- [Fixing Salesforce Governor Limit Errors in Apex Triggers](https://dev.to/mahir_amaan_0f5bfc60bb9b7/fixing-salesforce-governor-limit-errors-in-apex-triggers-cna) — DEV #ai · 9 Dec 2026
+- [AI agent design patterns: the Agents and Humans library, kept current](https://dev.to/agentsandhumans/ai-agent-design-patterns-the-agents-and-humans-library-kept-current-3a31) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
