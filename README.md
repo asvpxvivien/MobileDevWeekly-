@@ -62,12 +62,12 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 
 ### Flutter & Dart
 
-- [3.14.3](https://github.com/dart-lang/sdk/releases/tag/3.14.3) — Dart SDK Releases · 8 Dec 2026
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #flutter · 9 Dec 2026
-- [Why 198.00 * 0.12 Fails Your Flutter Unit Test (And How to Design Offline-First Mobile Checkouts)](https://dev.to/mzulfaas/why-19800-012-fails-your-flutter-unit-test-and-how-to-design-offline-first-mobile-checkouts-317f) — DEV #dart · 8 Dec 2026
+- [How to Hire a Mobile App Developer in Erbil, Iraq (Flutter, iOS and Android)](https://dev.to/samad_shukr_f01f0c08b7756/how-to-hire-a-mobile-app-developer-in-erbil-iraq-flutter-ios-and-android-1m72) — DEV #flutter · 9 Dec 2026
+- [form_expressions: لغة تعابير آمنة للنماذج الديناميكية بلغة Dart](https://dev.to/abdeldjalilchougui/formexpressions-lg-tbyr-amn-llnmdhj-ldynmyky-blg-dart-heo) — DEV #dart · 9 Dec 2026
+- [The SQLite Wars: Sqlite3 vs Sqflite](https://medium.com/flutter-community/the-sqlite-wars-sqlite3-vs-sqflite-e8f3d970cca0) — Flutter Community · 6 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How to get Slack alerts for new 1-star App Store reviews (no server needed)](https://dev.to/duong_vu_849ad2e23c665cff/how-to-get-slack-alerts-for-new-1-star-app-store-reviews-no-server-needed-1cm) — DEV #ios · 9 Dec 2026
-- [Can an Old Phone Camera Detect a Fall? 30 Lines of NumPy Say a Fall Looks Like Walking to a Chair](https://dev.to/superfunicular/can-an-old-phone-camera-detect-a-fall-30-lines-of-numpy-say-a-fall-looks-like-walking-to-a-chair-5059) — DEV #android · 9 Dec 2026
+- [I vibe coded the Bluetooth mouse app I wanted with Claude Code. It's open source.](https://dev.to/sagarcoded/i-vibe-coded-the-bluetooth-mouse-app-i-wanted-with-claude-code-its-open-source-1lm3) — DEV #android · 9 Dec 2026
+- [Deferred Deep Linking on iOS: How It Works Without an Install Referrer](https://dev.to/notifysphere/deferred-deep-linking-on-ios-how-it-works-without-an-install-referrer-5521) — DEV #ios · 9 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [4 ffprobe checks before you publish an AI video clip (and an ffmpeg error that lies)](https://dev.to/aivideogt/4-ffprobe-checks-before-you-publish-an-ai-video-clip-and-an-ffmpeg-error-that-lies-2bh7) — DEV #ai · 9 Dec 2026
-- [I Scored My Own Shorts Hook With Pluck's Pay-Per-Call API, Then Read Its 402 Invoice](https://dev.to/febrian_permana_cb5fcc54e/i-scored-my-own-shorts-hook-with-plucks-pay-per-call-api-then-read-its-402-invoice-4f43) — DEV #agents · 9 Dec 2026
+- [Stop Parsing arXiv Atom XML: Build a Scientific RAG Pipeline with Live JSON & DOI Verification](https://dev.to/l0gi0ver/stop-parsing-arxiv-atom-xml-build-a-scientific-rag-pipeline-with-live-json-doi-verification-2loe) — DEV #ai · 9 Dec 2026
+- [Stale instruction files: when your coding agent trusts the doc over the code](https://dev.to/dekita/stale-instruction-files-when-your-coding-agent-trusts-the-doc-over-the-code-19o3) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
