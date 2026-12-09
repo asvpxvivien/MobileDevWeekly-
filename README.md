@@ -66,7 +66,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter Widget Testing: A Practical Guide](https://dev.to/uzairxdev/flutter-widget-testing-a-practical-guide-1e32) — DEV #flutter · 9 Dec 2026
+- [One string from the weather API decides the whole theme in my Flutter app](https://dev.to/ahmedelbialy/one-string-from-the-weather-api-decides-the-whole-theme-in-my-flutter-app-32jh) — DEV #flutter · 9 Dec 2026
 - [Why 198.00 * 0.12 Fails Your Flutter Unit Test (And How to Design Offline-First Mobile Checkouts)](https://dev.to/mzulfaas/why-19800-012-fails-your-flutter-unit-test-and-how-to-design-offline-first-mobile-checkouts-317f) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [A game for a trip with no signal](https://dev.to/irfan_sadidhrubo_17015b7/a-game-for-a-trip-with-no-signal-58jf) — DEV #ios · 9 Dec 2026
-- [آپدیت بازی گیر کرده؟ چهار پرونده که نشان می‌دهد مشکل معمولاً از فروشگاه نیست](https://dev.to/gamingirdb_ir/apdyt-bzy-gyr-khrdh-chhr-prwndh-khh-nshn-mydhd-mshkhl-mmwlan-z-frwshgh-nyst-2ad4) — DEV #mobile · 9 Dec 2026
+- [Designing a Ball-by-Ball Scoring Panel for Local Cricket Leagues (2026)](https://dev.to/synarion-it-solutions/designing-a-ball-by-ball-scoring-panel-for-local-cricket-leagues-2026-19fm) — DEV #mobile · 9 Dec 2026
+- [The Link Opened the App. Did It Open the Right Screen?](https://dev.to/testers_hub/the-link-opened-the-app-did-it-open-the-right-screen-3fle) — DEV #android · 9 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [Supabase sign-up works locally but fails in production: how to fix it](https://dev.to/valmirjunior2109spec/supabase-sign-up-works-locally-but-fails-in-production-how-to-fix-it-457p) — DEV #ai · 9 Dec 2026
-- [I Skipped the Search Tool After Counting 3,306 Messages](https://dev.to/zwolf25/i-skipped-the-search-tool-after-counting-3306-messages-3e2) — DEV #claude · 9 Dec 2026
+- [You Paid for That Video Four Times — The Regeneration Tax on AI Images and Video](https://dev.to/mohsinakram91/you-paid-for-that-video-four-times-the-regeneration-tax-on-ai-images-and-video-28el) — DEV #ai · 9 Dec 2026
+- [Hàng rào mật mã trên Claude Opus 5.5, Fable 5.2 và Mythos 5.2: Bài toán phân loại ngữ cảnh và kiến trúc Crypto-Agility](https://dev.to/tintucai/hang-rao-mat-ma-tren-claude-opus-55-fable-52-va-mythos-52-bai-toan-phan-loai-ngu-canh-va-kien-57dn) — DEV #claude · 9 Dec 2026
 
 ### Community & Tools
 
