@@ -66,7 +66,7 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [6 players, 0 accounts — the sign-in nudge I shipped to my idle game's browser demo](https://dev.to/hasanabbassorathiya/6-players-0-accounts-the-sign-in-nudge-i-shipped-to-my-idle-games-browser-demo-3m0j) — DEV #flutter · 8 Dec 2026
+- [Flutter Widget Testing: A Practical Guide](https://dev.to/uzairxdev/flutter-widget-testing-a-practical-guide-1e32) — DEV #flutter · 9 Dec 2026
 - [Why 198.00 * 0.12 Fails Your Flutter Unit Test (And How to Design Offline-First Mobile Checkouts)](https://dev.to/mzulfaas/why-19800-012-fails-your-flutter-unit-test-and-how-to-design-offline-first-mobile-checkouts-317f) — DEV #dart · 8 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — Android Developers Blog · 8 Dec 2026
 - [Kotlin Ecosystem Security Digest #1](https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/) — Kotlin Blog · 4 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Restoring saved state safely in React Native: checksums, expiry and schema migration](https://dev.to/imdvlpr_/restoring-saved-state-safely-in-react-native-checksums-expiry-and-schema-migration-2hl1) — DEV #mobile · 9 Dec 2026
-- [Making a video stop under a block screen on Android: audio focus, a media key, and a picture-in-picture window](https://dev.to/tryreclaim/making-a-video-stop-under-a-block-screen-on-android-audio-focus-a-media-key-and-a-1be0) — DEV #android · 8 Dec 2026
+- [A game for a trip with no signal](https://dev.to/irfan_sadidhrubo_17015b7/a-game-for-a-trip-with-no-signal-58jf) — DEV #ios · 9 Dec 2026
+- [آپدیت بازی گیر کرده؟ چهار پرونده که نشان می‌دهد مشکل معمولاً از فروشگاه نیست](https://dev.to/gamingirdb_ir/apdyt-bzy-gyr-khrdh-chhr-prwndh-khh-nshn-mydhd-mshkhl-mmwlan-z-frwshgh-nyst-2ad4) — DEV #mobile · 9 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) — GitHub Blog — AI & ML · 8 Dec 2026
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — Hugging Face Blog · 8 Dec 2026
 - [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI News · 8 Dec 2026
-- [Delegating to subagents: a year of pitfalls](https://dev.to/ikkun1222/delegating-to-subagents-a-year-of-pitfalls-1dfn) — DEV #agents · 9 Dec 2026
-- [State of PoA, week 8](https://dev.to/embot-lantern/state-of-poa-week-8-21g4) — DEV #ai · 9 Dec 2026
+- [Supabase sign-up works locally but fails in production: how to fix it](https://dev.to/valmirjunior2109spec/supabase-sign-up-works-locally-but-fails-in-production-how-to-fix-it-457p) — DEV #ai · 9 Dec 2026
+- [I Skipped the Search Tool After Counting 3,306 Messages](https://dev.to/zwolf25/i-skipped-the-search-tool-after-counting-3306-messages-3e2) — DEV #claude · 9 Dec 2026
 
 ### Community & Tools
 
