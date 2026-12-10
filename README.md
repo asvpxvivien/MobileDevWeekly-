@@ -75,17 +75,17 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Safari's Responsive Design Mode is not an iPhone](https://dev.to/driftstack/safaris-responsive-design-mode-is-not-an-iphone-2lkh) — DEV #ios · 10 Dec 2026
-- [Why :active does not work on iPhone Safari](https://dev.to/driftstack/why-active-does-not-work-on-iphone-safari-3n53) — DEV #mobile · 10 Dec 2026
+- [Flutter vs Native: How We Decide Which One an App Needs](https://dev.to/orientaltechsolutions/flutter-vs-native-how-we-decide-which-one-an-app-needs-32oo) — DEV #mobile · 10 Dec 2026
+- [How to get Slack alerts for new 1-star Google Play reviews (no server needed)](https://dev.to/duong_vu_849ad2e23c665cff/how-to-get-slack-alerts-for-new-1-star-google-play-reviews-no-server-needed-49b9) — DEV #android · 10 Dec 2026
 
 ### AI & Agents
 
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
 - [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
-- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face Blog · 9 Dec 2026
-- [SO-ARM101 AI 機器手臂 Thor 圖文教學：研揚 AAEON BOXER-8741AI 上安裝 SO-101 Sim-to-Real，從安裝到執行 AI 推論](https://dev.to/cavedu/so-arm101-ai-ji-qi-shou-bi-thor-tu-wen-jiao-xue-yan-yang-aaeon-boxer-8741ai-shang-an-zhuang-so-101-sim-to-realcong-an-zhuang-dao-zhi-xing-ai-tui-lun-57oj) — DEV #ai · 10 Dec 2026
-- [The Best Agent for Your Next Task Might Not Be the One That Knows Your Project](https://dev.to/memtensor/the-best-agent-for-your-next-task-might-not-be-the-one-that-knows-your-project-3931) — DEV #agents · 10 Dec 2026
+- [Multimodal Scenario Retrieval Needs Grounded Descriptions and Searchable Metadata](https://dev.to/yuanyuan0/multimodal-scenario-retrieval-needs-grounded-descriptions-and-searchable-metadata-4j6l) — DEV #ai · 10 Dec 2026
+- [Production AI Agents for Generative Media](https://dev.to/derrickryangiggs/production-ai-agents-for-generative-media-g1j) — DEV #agents · 10 Dec 2026
 
 ### Community & Tools
 
