@@ -66,8 +66,8 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Verifying Google Play purchases on the server with Firebase Cloud Functions](https://dev.to/khurram_shahid/verifying-google-play-purchases-on-the-server-with-firebase-cloud-functions-2hen) — DEV #flutter · 10 Dec 2026
-- [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #dart · 9 Dec 2026
+- [A BLE Pairing State Machine for a Flutter Pet Collar App](https://dev.to/videostrong_liu_df527f3bb/a-ble-pairing-state-machine-for-a-flutter-pet-collar-app-3ond) — DEV #flutter · 10 Dec 2026
+- [7 Flutter packages we published in 3 weeks (and the problems they solve)](https://dev.to/tellihatem/7-flutter-packages-we-published-in-3-weeks-and-the-problems-they-solve-4kd) — DEV #dart · 9 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Why your sticky header stops sticking on iPhone Safari](https://dev.to/driftstack/why-your-sticky-header-stops-sticking-on-iphone-safari-5d0b) — DEV #mobile · 10 Dec 2026
-- [Google App campaign: 480 Android installs in a week, only 48 ever opened the app](https://dev.to/signumhq/google-app-campaign-480-android-installs-in-a-week-only-48-ever-opened-the-app-33e0) — DEV #android · 10 Dec 2026
+- [Safari's Responsive Design Mode is not an iPhone](https://dev.to/driftstack/safaris-responsive-design-mode-is-not-an-iphone-2lkh) — DEV #ios · 10 Dec 2026
+- [Why :active does not work on iPhone Safari](https://dev.to/driftstack/why-active-does-not-work-on-iphone-safari-3n53) — DEV #mobile · 10 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
 - [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face Blog · 9 Dec 2026
-- [Script In, Episode Out: ViralPodcast AI as a Production-Pipeline Case Study](https://dev.to/thewarnerreviews/script-in-episode-out-viralpodcast-ai-as-a-production-pipeline-case-study-55nd) — DEV #ai · 10 Dec 2026
-- [Decoupling AI Subscriptions From Single IDEs: What Google's 30-Day AI Ultra Pilot and Claude Explore Change for Builders](https://dev.to/kling4ai-production/decoupling-ai-subscriptions-from-single-ides-what-googles-30-day-ai-ultra-pilot-and-claude-3cjh) — DEV #agents · 10 Dec 2026
+- [SO-ARM101 AI 機器手臂 Thor 圖文教學：研揚 AAEON BOXER-8741AI 上安裝 SO-101 Sim-to-Real，從安裝到執行 AI 推論](https://dev.to/cavedu/so-arm101-ai-ji-qi-shou-bi-thor-tu-wen-jiao-xue-yan-yang-aaeon-boxer-8741ai-shang-an-zhuang-so-101-sim-to-realcong-an-zhuang-dao-zhi-xing-ai-tui-lun-57oj) — DEV #ai · 10 Dec 2026
+- [The Best Agent for Your Next Task Might Not Be the One That Knows Your Project](https://dev.to/memtensor/the-best-agent-for-your-next-task-might-not-be-the-one-that-knows-your-project-3931) — DEV #agents · 10 Dec 2026
 
 ### Community & Tools
 
