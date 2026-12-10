@@ -66,7 +66,7 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [I built an open-source email app for 6 platforms with Flutter – here's what I learned](https://dev.to/daniel_painter_628c20dc89/i-built-an-open-source-email-app-for-6-platforms-with-flutter-heres-what-i-learned-148l) — DEV #flutter · 9 Dec 2026
+- [Flutter ListView.builder: Stop the Lag](https://dev.to/uzairxdev/flutter-listviewbuilder-stop-the-lag-2o25) — DEV #flutter · 10 Dec 2026
 - [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #dart · 9 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,17 +75,17 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Architecting a Battery-Efficient Geofencing Engine using Android's Fused Location Provider](https://dev.to/haseebthedev0/architecting-a-battery-efficient-geofencing-engine-using-androids-fused-location-provider-2egc) — DEV #android · 9 Dec 2026
-- [iPhone photos are HEIC: converting to JPG on Windows without losing the date](https://dev.to/wqpwzy/iphone-photos-are-heic-converting-to-jpg-on-windows-without-losing-the-date-1apc) — DEV #ios · 9 Dec 2026
+- [Building ALIKA AI: A Local-First Voice & Vision Companion for Windows and Android](https://dev.to/karansankhwar09tech/building-alika-ai-a-local-first-voice-vision-companion-for-windows-and-android-4oe5) — DEV #android · 10 Dec 2026
+- [One Week, Three iPhone Apps, Built in Parallel by One Non-Engineer and AI](https://dev.to/mork_studio/one-week-three-iphone-apps-built-in-parallel-by-one-non-engineer-and-ai-12hj) — DEV #ios · 10 Dec 2026
 
 ### AI & Agents
 
+- [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
 - [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face Blog · 9 Dec 2026
-- [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) — GitHub Blog — AI & ML · 9 Dec 2026
-- [When -67% Context Compression Backfires: Re-Reads & Thinking Raised Cost +22.3%](https://dev.to/tappers_/when-67-context-compression-backfires-re-reads-thinking-raised-cost-223-23e9) — DEV #ai · 10 Dec 2026
-- [When parallel agents collide: deciding merge conflicts with rules, a small model, and the tests](https://dev.to/vishalmysore/when-parallel-agents-collide-deciding-merge-conflicts-with-rules-a-small-model-and-the-tests-3gf2) — DEV #agents · 9 Dec 2026
+- [Antigravity Tutorial: Code with Parallel Agents](https://dev.to/dikzma/antigravity-tutorial-code-with-parallel-agents-3e2p) — DEV #ai · 10 Dec 2026
+- [Part 3: Five workflow patterns, and the integration patterns you already use](https://dev.to/thasha/part-3-five-workflow-patterns-and-the-integration-patterns-you-already-use-36a2) — DEV #claude · 10 Dec 2026
 
 ### Community & Tools
 
