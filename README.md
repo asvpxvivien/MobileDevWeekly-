@@ -72,20 +72,20 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 ### Mobile (Android & iOS)
 
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
-- [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
+- [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [i made my 1.17 mb player back off when your phone gets hot (thermal-aware decode)](https://dev.to/hammiwor/i-made-my-117-mb-player-back-off-when-your-phone-gets-hot-thermal-aware-decode-2pf2) — DEV #android · 10 Dec 2026
-- [Android permissions: the two-minute audit that finds the greedy apps](https://dev.to/systemandsecurity/android-permissions-the-two-minute-audit-that-finds-the-greedy-apps-12j1) — DEV #mobile · 10 Dec 2026
+- [Debug a Slow Cached WordPress Page by Testing the First Tap](https://dev.to/seooutback/debug-a-slow-cached-wordpress-page-by-testing-the-first-tap-3cha) — DEV #mobile · 10 Dec 2026
+- [From Field Work to iOS Software: Building ServiceCraft and Experimenting With AI Video Ads](https://dev.to/sametnail/from-field-work-to-ios-software-building-servicecraft-and-experimenting-with-ai-video-ads-28oc) — DEV #ios · 10 Dec 2026
 
 ### AI & Agents
 
+- [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
 - [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face Blog · 10 Dec 2026
 - [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI News · 10 Dec 2026
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
-- [Every Step Is 99.9% Reliable. Does Your Agent Finish?](https://dev.to/leandrocaladoapiglitch/every-step-is-999-reliable-does-your-agent-finish-41oc) — DEV #agents · 10 Dec 2026
-- [MiniMax M4 Tests Whether Open Weights Can Break Nvidia’s Grip](https://dev.to/spaisee/minimax-m4-tests-whether-open-weights-can-break-nvidias-grip-27ne) — DEV #ai · 10 Dec 2026
+- [GPT-6.2: Astra & Sol Unleashed](https://dev.to/vlad61758eng/gpt-62-astra-sol-unleashed-2kof) — DEV #agents · 10 Dec 2026
+- [Don't trust the model's answer: turning a sketch into a validated brief](https://dev.to/kseler/dont-trust-the-models-answer-turning-a-sketch-into-a-validated-brief-3fj7) — DEV #ai · 10 Dec 2026
 
 ### Community & Tools
 
