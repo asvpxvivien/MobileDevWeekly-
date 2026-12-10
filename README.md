@@ -58,16 +58,16 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 9 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 10 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
+- [native_stack_traces-v0.7.2](https://github.com/dart-lang/sdk/releases/tag/native_stack_traces-v0.7.2) — Dart SDK Releases · 9 Dec 2026
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
 - [I built an open-source email app for 6 platforms with Flutter – here's what I learned](https://dev.to/daniel_painter_628c20dc89/i-built-an-open-source-email-app-for-6-platforms-with-flutter-heres-what-i-learned-148l) — DEV #flutter · 9 Dec 2026
 - [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #dart · 9 Dec 2026
-- [How to Audit Your Agent Docs (and Turn Prose Rules into Lints)](https://codewithandrea.com/articles/audit-agent-docs/) — Code With Andrea · 9 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 9 December 2026 · [Browse the full archive →](news/RE
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Что на самом деле знает о вас SIM-карта: IMSI, ICCID и сотовые вышки](https://dev.to/ghostsims/chto-na-samom-dielie-znaiet-o-vas-sim-karta-imsi-iccid-i-sotovyie-vyshki-4h5i) — DEV #mobile · 9 Dec 2026
-- [I just wanted to know when ships passed my window 🚢](https://dev.to/n_o_z_edb609c1792bd2a/i-just-wanted-to-know-when-ships-passed-my-window-1fjk) — DEV #android · 9 Dec 2026
+- [Architecting a Battery-Efficient Geofencing Engine using Android's Fused Location Provider](https://dev.to/haseebthedev0/architecting-a-battery-efficient-geofencing-engine-using-androids-fused-location-provider-2egc) — DEV #android · 9 Dec 2026
+- [iPhone photos are HEIC: converting to JPG on Windows without losing the date](https://dev.to/wqpwzy/iphone-photos-are-heic-converting-to-jpg-on-windows-without-losing-the-date-1apc) — DEV #ios · 9 Dec 2026
 
 ### AI & Agents
 
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
 - [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face Blog · 9 Dec 2026
 - [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/) — GitHub Blog — AI & ML · 9 Dec 2026
-- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — OpenAI News · 9 Dec 2026
-- [Prometer un resultado (CED art. 2º)](https://dev.to/beanstechbr/prometer-un-resultado-ced-art-2o-1gl2) — DEV #ai · 9 Dec 2026
-- [Agent Checkout Needs a Receipt](https://dev.to/bec_ky_x/agent-checkout-needs-a-receipt-2877) — DEV #agents · 9 Dec 2026
+- [When -67% Context Compression Backfires: Re-Reads & Thinking Raised Cost +22.3%](https://dev.to/tappers_/when-67-context-compression-backfires-re-reads-thinking-raised-cost-223-23e9) — DEV #ai · 10 Dec 2026
+- [When parallel agents collide: deciding merge conflicts with rules, a small model, and the tests](https://dev.to/vishalmysore/when-parallel-agents-collide-deciding-merge-conflicts-with-rules-a-small-model-and-the-tests-3gf2) — DEV #agents · 9 Dec 2026
 
 ### Community & Tools
 
