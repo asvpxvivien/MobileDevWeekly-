@@ -63,11 +63,11 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 ### Flutter & Dart
 
 - [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
+- [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
-- [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
+- [I'm making four puzzle games for my mum, because the ones on her phone are mostly ads](https://dev.to/andronaft/im-making-four-puzzle-games-for-my-mum-because-the-ones-on-her-phone-are-mostly-ads-ck8) — DEV #flutter · 10 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
-- [A Flutter app with no server bill: when a local database is the whole backend](https://dev.to/stacklyn_labs/a-flutter-app-with-no-server-bill-when-a-local-database-is-the-whole-backend-4a1a) — DEV #flutter · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Debug a Slow Cached WordPress Page by Testing the First Tap](https://dev.to/seooutback/debug-a-slow-cached-wordpress-page-by-testing-the-first-tap-3cha) — DEV #mobile · 10 Dec 2026
-- [From Field Work to iOS Software: Building ServiceCraft and Experimenting With AI Video Ads](https://dev.to/sametnail/from-field-work-to-ios-software-building-servicecraft-and-experimenting-with-ai-video-ads-28oc) — DEV #ios · 10 Dec 2026
+- [What Is a LUT, and How Do You Use One in CapCut?](https://dev.to/john011/what-is-a-lut-and-how-do-you-use-one-in-capcut-5cn0) — DEV #mobile · 10 Dec 2026
+- [The button under the iPhone home indicator](https://dev.to/driftstack/the-button-under-the-iphone-home-indicator-56fp) — DEV #ios · 10 Dec 2026
 
 ### AI & Agents
 
+- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face Blog · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face Blog · 10 Dec 2026
 - [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI News · 10 Dec 2026
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [GPT-6.2: Astra & Sol Unleashed](https://dev.to/vlad61758eng/gpt-62-astra-sol-unleashed-2kof) — DEV #agents · 10 Dec 2026
-- [Don't trust the model's answer: turning a sketch into a validated brief](https://dev.to/kseler/dont-trust-the-models-answer-turning-a-sketch-into-a-validated-brief-3fj7) — DEV #ai · 10 Dec 2026
+- [What's new in Timon 0.1.15: loop detection for agents, faster Windows startup](https://dev.to/timon-ai/whats-new-in-timon-0115-loop-detection-for-agents-faster-windows-startup-4139) — DEV #ai · 10 Dec 2026
+- [Check G2 and Trustpilot reviews of competitors with Claude and MCP](https://dev.to/everyinfrahq/check-g2-and-trustpilot-reviews-of-competitors-with-claude-and-mcp-ipl) — DEV #claude · 10 Dec 2026
 
 ### Community & Tools
 
