@@ -66,17 +66,17 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [A BLE Pairing State Machine for a Flutter Pet Collar App](https://dev.to/videostrong_liu_df527f3bb/a-ble-pairing-state-machine-for-a-flutter-pet-collar-app-3ond) — DEV #flutter · 10 Dec 2026
-- [7 Flutter packages we published in 3 weeks (and the problems they solve)](https://dev.to/tellihatem/7-flutter-packages-we-published-in-3-weeks-and-the-problems-they-solve-4kd) — DEV #dart · 9 Dec 2026
+- [Why your Flutter app is harder to pentest and easier to break than you think](https://dev.to/samsec/why-your-flutter-app-is-harder-to-pentest-and-easier-to-break-than-you-think-4di8) — DEV #flutter · 10 Dec 2026
+- [Flutter vs Jetpack Compose: one mental model for both](https://dev.to/duong_vu_849ad2e23c665cff/flutter-vs-jetpack-compose-one-mental-model-for-both-339o) — DEV #dart · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
-- [Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code](https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/) — Kotlin Blog · 9 Dec 2026
+- [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Flutter vs Native: How We Decide Which One an App Needs](https://dev.to/orientaltechsolutions/flutter-vs-native-how-we-decide-which-one-an-app-needs-32oo) — DEV #mobile · 10 Dec 2026
-- [How to get Slack alerts for new 1-star Google Play reviews (no server needed)](https://dev.to/duong_vu_849ad2e23c665cff/how-to-get-slack-alerts-for-new-1-star-google-play-reviews-no-server-needed-49b9) — DEV #android · 10 Dec 2026
+- [How much does a mobile app cost? Published prices run from $10,000 to $300,000+](https://dev.to/tabishhassan5121472/how-much-does-a-mobile-app-cost-published-prices-run-from-10000-to-300000-3oip) — DEV #mobile · 10 Dec 2026
+- [10 Mac utility apps worth installing in 2026](https://dev.to/ojas_palorkar_973c159f6b3/10-mac-utility-apps-worth-installing-in-2026-1ib) — DEV #ios · 10 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
 - [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
-- [Multimodal Scenario Retrieval Needs Grounded Descriptions and Searchable Metadata](https://dev.to/yuanyuan0/multimodal-scenario-retrieval-needs-grounded-descriptions-and-searchable-metadata-4j6l) — DEV #ai · 10 Dec 2026
-- [Production AI Agents for Generative Media](https://dev.to/derrickryangiggs/production-ai-agents-for-generative-media-g1j) — DEV #agents · 10 Dec 2026
+- [Agent access to Gmail and Google Drive](https://dev.to/janosmurai/agent-access-to-gmail-and-google-drive-5fdi) — DEV #agents · 10 Dec 2026
+- [3 Actionable AI Opportunities — Dec 10, 2026: Influencer Campaigns, Agent Memory, and Layered Image Editing](https://dev.to/song_jevin_a77d25630258c7/3-actionable-ai-opportunities-dec-10-2026-influencer-campaigns-agent-memory-and-layered-image-aa0) — DEV #ai · 10 Dec 2026
 
 ### Community & Tools
 
