@@ -62,12 +62,12 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
-- [native_stack_traces-v0.7.2](https://github.com/dart-lang/sdk/releases/tag/native_stack_traces-v0.7.2) — Dart SDK Releases · 9 Dec 2026
+- [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Why your Flutter app is harder to pentest and easier to break than you think](https://dev.to/samsec/why-your-flutter-app-is-harder-to-pentest-and-easier-to-break-than-you-think-4di8) — DEV #flutter · 10 Dec 2026
-- [Flutter vs Jetpack Compose: one mental model for both](https://dev.to/duong_vu_849ad2e23c665cff/flutter-vs-jetpack-compose-one-mental-model-for-both-339o) — DEV #dart · 10 Dec 2026
+- [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
+- [A Flutter app with no server bill: when a local database is the whole backend](https://dev.to/stacklyn_labs/a-flutter-app-with-no-server-bill-when-a-local-database-is-the-whole-backend-4a1a) — DEV #flutter · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,21 +75,21 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [How much does a mobile app cost? Published prices run from $10,000 to $300,000+](https://dev.to/tabishhassan5121472/how-much-does-a-mobile-app-cost-published-prices-run-from-10000-to-300000-3oip) — DEV #mobile · 10 Dec 2026
-- [10 Mac utility apps worth installing in 2026](https://dev.to/ojas_palorkar_973c159f6b3/10-mac-utility-apps-worth-installing-in-2026-1ib) — DEV #ios · 10 Dec 2026
+- [i made my 1.17 mb player back off when your phone gets hot (thermal-aware decode)](https://dev.to/hammiwor/i-made-my-117-mb-player-back-off-when-your-phone-gets-hot-thermal-aware-decode-2pf2) — DEV #android · 10 Dec 2026
+- [Android permissions: the two-minute audit that finds the greedy apps](https://dev.to/systemandsecurity/android-permissions-the-two-minute-audit-that-finds-the-greedy-apps-12j1) — DEV #mobile · 10 Dec 2026
 
 ### AI & Agents
 
-- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face Blog · 10 Dec 2026
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — Hugging Face Blog · 10 Dec 2026
+- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI News · 10 Dec 2026
 - [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
-- [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
-- [Agent access to Gmail and Google Drive](https://dev.to/janosmurai/agent-access-to-gmail-and-google-drive-5fdi) — DEV #agents · 10 Dec 2026
-- [3 Actionable AI Opportunities — Dec 10, 2026: Influencer Campaigns, Agent Memory, and Layered Image Editing](https://dev.to/song_jevin_a77d25630258c7/3-actionable-ai-opportunities-dec-10-2026-influencer-campaigns-agent-memory-and-layered-image-aa0) — DEV #ai · 10 Dec 2026
+- [Every Step Is 99.9% Reliable. Does Your Agent Finish?](https://dev.to/leandrocaladoapiglitch/every-step-is-999-reliable-does-your-agent-finish-41oc) — DEV #agents · 10 Dec 2026
+- [MiniMax M4 Tests Whether Open Weights Can Break Nvidia’s Grip](https://dev.to/spaisee/minimax-m4-tests-whether-open-weights-can-break-nvidias-grip-27ne) — DEV #ai · 10 Dec 2026
 
 ### Community & Tools
 
-- [The real economics of AI inference](https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/) — Stack Overflow Blog · 8 Dec 2026
+- [No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?](https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/) — Stack Overflow Blog · 10 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
