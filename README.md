@@ -66,7 +66,7 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
 - [Beyond the six screens](https://flutter.dev/blog/beyond-the-six-screens) — Flutter Blog · 25 Nov 2026
 - [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
-- [Flutter ListView.builder: Stop the Lag](https://dev.to/uzairxdev/flutter-listviewbuilder-stop-the-lag-2o25) — DEV #flutter · 10 Dec 2026
+- [Verifying Google Play purchases on the server with Firebase Cloud Functions](https://dev.to/khurram_shahid/verifying-google-play-purchases-on-the-server-with-firebase-cloud-functions-2hen) — DEV #flutter · 10 Dec 2026
 - [SVG vs Lottie vs Rive in Flutter: which animation format to pick](https://dev.to/treamz/svg-vs-lottie-vs-rive-in-flutter-which-animation-format-to-pick-24j7) — DEV #dart · 9 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Migrate your Views UI to Jetpack Compose with Android Studio](https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose) — Android Developers Blog · 9 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Building ALIKA AI: A Local-First Voice & Vision Companion for Windows and Android](https://dev.to/karansankhwar09tech/building-alika-ai-a-local-first-voice-vision-companion-for-windows-and-android-4oe5) — DEV #android · 10 Dec 2026
-- [One Week, Three iPhone Apps, Built in Parallel by One Non-Engineer and AI](https://dev.to/mork_studio/one-week-three-iphone-apps-built-in-parallel-by-one-non-engineer-and-ai-12hj) — DEV #ios · 10 Dec 2026
+- [Why your sticky header stops sticking on iPhone Safari](https://dev.to/driftstack/why-your-sticky-header-stops-sticking-on-iphone-safari-5d0b) — DEV #mobile · 10 Dec 2026
+- [Google App campaign: 480 Android installs in a week, only 48 ever opened the app](https://dev.to/signumhq/google-app-campaign-480-android-installs-in-a-week-only-48-ever-opened-the-app-33e0) — DEV #android · 10 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · 9 Dec 2026
 - [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — Claude Code Releases · 9 Dec 2026
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — Hugging Face Blog · 9 Dec 2026
-- [Antigravity Tutorial: Code with Parallel Agents](https://dev.to/dikzma/antigravity-tutorial-code-with-parallel-agents-3e2p) — DEV #ai · 10 Dec 2026
-- [Part 3: Five workflow patterns, and the integration patterns you already use](https://dev.to/thasha/part-3-five-workflow-patterns-and-the-integration-patterns-you-already-use-36a2) — DEV #claude · 10 Dec 2026
+- [Script In, Episode Out: ViralPodcast AI as a Production-Pipeline Case Study](https://dev.to/thewarnerreviews/script-in-episode-out-viralpodcast-ai-as-a-production-pipeline-case-study-55nd) — DEV #ai · 10 Dec 2026
+- [Decoupling AI Subscriptions From Single IDEs: What Google's 30-Day AI Ultra Pilot and Claude Explore Change for Builders](https://dev.to/kling4ai-production/decoupling-ai-subscriptions-from-single-ides-what-googles-30-day-ai-ultra-pilot-and-claude-3cjh) — DEV #agents · 10 Dec 2026
 
 ### Community & Tools
 
