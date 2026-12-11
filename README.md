@@ -65,7 +65,7 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Build a Medicine Reminder App in Flutter](https://dev.to/uzairxdev/build-a-medicine-reminder-app-in-flutter-3aea) — DEV #flutter · 11 Dec 2026
+- [Firebase Test Lab shutdown 30 September 2027: check now](https://dev.to/israr-kundi/firebase-test-lab-shutdown-30-september-2027-check-now-2f3l) — DEV #flutter · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [Flutter vs Jetpack Compose: one mental model for both](https://dev.to/duong_vu_849ad2e23c665cff/flutter-vs-jetpack-compose-one-mental-model-for-both-339o) — DEV #dart · 10 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [WebKit's 1 GB wall: what on-device AI in a web app runs into on iPhone](https://dev.to/speaking-plus/webkits-1-gb-wall-what-on-device-ai-in-a-web-app-runs-into-on-iphone-7n1) — DEV #ios · 11 Dec 2026
-- [The Farmer With a Phone Now Has a Better Agronomist Than the District Office](https://dev.to/faraz_farhan_83ed23a154a2/the-farmer-with-a-phone-now-has-a-better-agronomist-than-the-district-office-fe2) — DEV #mobile · 11 Dec 2026
+- [Managing the Transition to Expo SDK 59.0.0 in Production](https://dev.to/techamit95ch/managing-the-transition-to-expo-sdk-5900-in-production-91k) — DEV #android · 11 Dec 2026
+- [Guideline 4.2 Minimum Functionality: Fix a Wrapper Rejection](https://dev.to/extensionbooster/guideline-42-minimum-functionality-fix-a-wrapper-rejection-c7m) — DEV #ios · 11 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face Blog · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [From Four Agents Fixing a Bug to Everyday Work: Our Year With Octo](https://dev.to/mininglamp/from-four-agents-fixing-a-bug-to-everyday-work-our-year-with-octo-e6n) — DEV #agents · 11 Dec 2026
-- [AI Makes Beautiful Slides. Here's How to Make NotebookLM Slides Editable](https://dev.to/kosei99/ai-makes-beautiful-slides-heres-how-to-make-notebooklm-slides-editable-51m4) — DEV #ai · 11 Dec 2026
+- [The Authorization Axis in Integration Patterns](https://dev.to/labyrinthanalytics/the-authorization-axis-in-integration-patterns-202j) — DEV #ai · 11 Dec 2026
+- [How to Point Claude Code at a Free Gemini API Key (and What You Lose)](https://dev.to/yangkai/how-to-point-claude-code-at-a-free-gemini-api-key-and-what-you-lose-433f) — DEV #claude · 11 Dec 2026
 
 ### Community & Tools
 
