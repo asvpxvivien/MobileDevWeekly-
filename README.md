@@ -65,18 +65,18 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Firebase Test Lab shutdown 30 September 2027: check now](https://dev.to/israr-kundi/firebase-test-lab-shutdown-30-september-2027-check-now-2f3l) — DEV #flutter · 11 Dec 2026
+- [root_toast: رسائل toast في Flutter لا تحجبها الـ bottom sheets ولا لوحة المفاتيح](https://dev.to/abdeldjalilchougui/roottoast-rsyl-toast-fy-flutter-l-thjbh-l-bottom-sheets-wl-lwh-lmftyh-3acg) — DEV #flutter · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
-- [Flutter vs Jetpack Compose: one mental model for both](https://dev.to/duong_vu_849ad2e23c665cff/flutter-vs-jetpack-compose-one-mental-model-for-both-339o) — DEV #dart · 10 Dec 2026
+- [qibla_math: الرياضيات التي وراء بوصلة القبلة، بـ Dart خالص](https://dev.to/abdeldjalilchougui/qiblamath-lrydyt-lty-wr-bwsl-lqbl-b-dart-khls-4hm2) — DEV #dart · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [An open-source app with my app's name went viral. Here's what happened to my installs.](https://dev.to/kapilkumar/an-open-source-app-with-my-apps-name-went-viral-heres-what-happened-to-my-installs-3i3e) — DEV #android · 11 Dec 2026
-- [How to Choose the Best React Native Development Company in Canada](https://dev.to/devang_chavda_641057d210b/how-to-choose-the-best-react-native-development-company-in-canada-3a80) — DEV #mobile · 11 Dec 2026
+- [Video Call Battery Drain: Measuring 9 Apps on Android and iOS](https://dev.to/testdevlab/video-call-battery-drain-measuring-9-apps-on-android-and-ios-2gh7) — DEV #ios · 11 Dec 2026
+- [Google Play Data Safety Form: A Developer's Walkthrough](https://dev.to/fyno_technologiessmcpri/google-play-data-safety-form-a-developers-walkthrough-1ib) — DEV #android · 11 Dec 2026
+- [Mobile MCP Servers Compared: appium-mcp vs Maestro MCP](https://dev.to/test-squad/mobile-mcp-servers-compared-appium-mcp-vs-maestro-mcp-3284) — DEV #mobile · 11 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face Blog · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [Your agent answered. Did memory actually run?](https://dev.to/rick1330/your-agent-answered-did-memory-actually-run-36bb) — DEV #agents · 11 Dec 2026
-- [Claude Code deleted a user's existing git clone on a remote cluster via SSH, unprompted](https://dev.to/ramdai_bista/claude-code-deleted-a-users-existing-git-clone-on-a-remote-cluster-via-ssh-unprompted-3io1) — DEV #claude · 11 Dec 2026
+- [Case Study: AI Agents That Find Token Listing Leads for a Crypto Exchange](https://dev.to/ginete/case-study-ai-agents-that-find-token-listing-leads-for-a-crypto-exchange-3jl3) — DEV #agents · 11 Dec 2026
+- [Thiết Kế API Cho Công Cụ Bất Đồng Bộ: Trạng Thái 202 Accepted, Job ID và Endpoint Kiểm Tra Trạng Thái Cho Claude](https://dev.to/sebbasstian/thiet-ke-api-cho-cong-cu-bat-dong-bo-trang-thai-202-accepted-job-id-va-endpoint-kiem-tra-trang-30af) — DEV #claude · 11 Dec 2026
 
 ### Community & Tools
 
-- [No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?](https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/) — Stack Overflow Blog · 10 Dec 2026
+- [Turning watts into tokens without melting the rack](https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/) — Stack Overflow Blog · 11 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
