@@ -65,8 +65,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [dwds-v28.0.0](https://github.com/dart-lang/sdk/releases/tag/dwds-v28.0.0) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [QuotaDeck 1.0: o que mudou entre a 0.7 e a primeira versão stable](https://dev.to/thiagoperea/quotadeck-10-o-que-mudou-entre-a-07-e-a-primeira-versao-stable-5408) — DEV #flutter · 11 Dec 2026
-- [How to convert festive shapes and letters to points on a map](https://dev.to/rachaele/how-to-convert-shapes-and-letters-to-points-on-a-map-4l58) — DEV #dart · 11 Dec 2026
+- [How my Flutter email archiver checks every message on disk before deleting it over IMAP](https://dev.to/maurizio_pizzolante_54c8b/how-my-flutter-email-archiver-checks-every-message-on-disk-before-deleting-it-over-imap-3ac7) — DEV #flutter · 11 Dec 2026
+- [resilient_ws: عميلا WebSocket و SSE لـ Dart يصمدان أمام الشبكات السيئة](https://dev.to/abdeldjalilchougui/resilientws-myl-websocket-w-sse-l-dart-ysmdn-mm-lshbkt-lsyy-2jg1) — DEV #dart · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,18 +74,18 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Taskade Genesis: Generate Images. Preview Agents. Build Mobile Apps.](https://dev.to/taskade/taskade-genesis-generate-images-preview-agents-build-mobile-apps-2o3p) — DEV #mobile · 11 Dec 2026
-- [HonDash only ran on Android, so I decompiled it and built Dash92 for iOS](https://dev.to/rfoel/hondash-only-ran-on-android-so-i-decompiled-it-and-built-dash92-for-ios-4i0f) — DEV #ios · 11 Dec 2026
-- [Turning a PWA into a signed Android APK, and the file that decides whether it opens as an app](https://dev.to/elsaeed_hmd/turning-a-pwa-into-a-signed-android-apk-and-the-file-that-decides-whether-it-opens-as-an-app-31o3) — DEV #android · 11 Dec 2026
+- [Recurring all-day events losing a day at the clock change: count dates, not hours](https://dev.to/onibaku/recurring-all-day-events-losing-a-day-at-the-clock-change-count-dates-not-hours-508d) — DEV #android · 11 Dec 2026
+- [SDNN RMSSD: building a WHOOP-style Recovery score on Apple Watch data (and the 0.515 bug that gave us 100%)](https://dev.to/healthyapp/sdnn-rmssd-building-a-whoop-style-recovery-score-on-apple-watch-data-and-the-x0515-bug-that-2e62) — DEV #ios · 11 Dec 2026
+- [Video Streaming App Development Cost in Libya in 2027: Live Video Versus an On-Demand Library](https://dev.to/chirag191094/video-streaming-app-development-cost-in-libya-in-2027-live-video-versus-an-on-demand-library-918) — DEV #mobile · 11 Dec 2026
 
 ### AI & Agents
 
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) — OpenAI News · 11 Dec 2026
+- [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — Claude Code Releases · 11 Dec 2026
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
-- [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) — Claude Code Releases · 10 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [How to Find the Right SEO Expert for Your Business Goals](https://dev.to/abdulmoeez/how-to-find-the-right-seo-expert-for-your-business-goals-18cb) — DEV #ai · 11 Dec 2026
-- [Shipping a Local-First Pi Router to npm](https://dev.to/_firelinks/shipping-a-local-first-pi-router-to-npm-3jcg) — DEV #agents · 11 Dec 2026
+- [Verifiable Agent Audit Trail: the category, the standard, and the one-minute check](https://dev.to/rambozambo/verifiable-agent-audit-trail-the-category-the-standard-and-the-one-minute-check-4c7b) — DEV #agents · 11 Dec 2026
+- [How We Built a Stateless Remote Streamable HTTP MCP Server on Cloudflare Workers](https://dev.to/xpelidev/how-we-built-a-stateless-remote-streamable-http-mcp-server-on-cloudflare-workers-598k) — DEV #ai · 11 Dec 2026
 
 ### Community & Tools
 
