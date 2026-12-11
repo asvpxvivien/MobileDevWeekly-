@@ -65,7 +65,7 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [root_toast: رسائل toast في Flutter لا تحجبها الـ bottom sheets ولا لوحة المفاتيح](https://dev.to/abdeldjalilchougui/roottoast-rsyl-toast-fy-flutter-l-thjbh-l-bottom-sheets-wl-lwh-lmftyh-3acg) — DEV #flutter · 11 Dec 2026
+- [Two lines in analysis_options.yaml, and the analyzer catches the Arabic literal that can never match](https://dev.to/ghon4/two-lines-in-analysisoptionsyaml-and-the-analyzer-catches-the-arabic-literal-that-can-never-match-lp4) — DEV #flutter · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [qibla_math: الرياضيات التي وراء بوصلة القبلة، بـ Dart خالص](https://dev.to/abdeldjalilchougui/qiblamath-lrydyt-lty-wr-bwsl-lqbl-b-dart-khls-4hm2) — DEV #dart · 10 Dec 2026
 
@@ -74,18 +74,18 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Video Call Battery Drain: Measuring 9 Apps on Android and iOS](https://dev.to/testdevlab/video-call-battery-drain-measuring-9-apps-on-android-and-ios-2gh7) — DEV #ios · 11 Dec 2026
-- [Google Play Data Safety Form: A Developer's Walkthrough](https://dev.to/fyno_technologiessmcpri/google-play-data-safety-form-a-developers-walkthrough-1ib) — DEV #android · 11 Dec 2026
-- [Mobile MCP Servers Compared: appium-mcp vs Maestro MCP](https://dev.to/test-squad/mobile-mcp-servers-compared-appium-mcp-vs-maestro-mcp-3284) — DEV #mobile · 11 Dec 2026
+- [How to Choose a Free Movie App for Android Without the Headaches](https://dev.to/abdullah_khan_e14ed30b5c4/how-to-choose-a-free-movie-app-for-android-without-the-headaches-2fad) — DEV #android · 11 Dec 2026
+- [How I added on-device podcast transcription to my iOS app](https://dev.to/timefrancesco/how-i-added-on-device-podcast-transcription-to-my-ios-app-52gn) — DEV #mobile · 11 Dec 2026
+- [Engineering XiaoX: Building a Native SwiftUI, StoreKit iOS Tool (Native On-Device iOS Utility)](https://dev.to/666_wly_4710f2fec073129d1/engineering-xiaox-building-a-native-swiftui-storekit-ios-tool-native-on-device-ios-utility-1h7o) — DEV #ios · 11 Dec 2026
 
 ### AI & Agents
 
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) — Hugging Face Blog · 11 Dec 2026
 - [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) — Claude Code Releases · 10 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face Blog · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [Case Study: AI Agents That Find Token Listing Leads for a Crypto Exchange](https://dev.to/ginete/case-study-ai-agents-that-find-token-listing-leads-for-a-crypto-exchange-3jl3) — DEV #agents · 11 Dec 2026
-- [Thiết Kế API Cho Công Cụ Bất Đồng Bộ: Trạng Thái 202 Accepted, Job ID và Endpoint Kiểm Tra Trạng Thái Cho Claude](https://dev.to/sebbasstian/thiet-ke-api-cho-cong-cu-bat-dong-bo-trang-thai-202-accepted-job-id-va-endpoint-kiem-tra-trang-30af) — DEV #claude · 11 Dec 2026
+- [I built an MCP server so AI agents can join my affiliate program in one tool call](https://dev.to/tatasunvip/i-built-an-mcp-server-so-ai-agents-can-join-my-affiliate-program-in-one-tool-call-2kil) — DEV #agents · 11 Dec 2026
+- [n8n Guide for Beginners: Build Your First Workflow](https://dev.to/evans_ademilua/n8n-guide-for-beginners-build-your-first-workflow-c9l) — DEV #ai · 11 Dec 2026
 
 ### Community & Tools
 
