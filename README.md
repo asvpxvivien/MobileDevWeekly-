@@ -75,8 +75,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [Managing the Transition to Expo SDK 59.0.0 in Production](https://dev.to/techamit95ch/managing-the-transition-to-expo-sdk-5900-in-production-91k) — DEV #android · 11 Dec 2026
-- [Guideline 4.2 Minimum Functionality: Fix a Wrapper Rejection](https://dev.to/extensionbooster/guideline-42-minimum-functionality-fix-a-wrapper-rejection-c7m) — DEV #ios · 11 Dec 2026
+- [An open-source app with my app's name went viral. Here's what happened to my installs.](https://dev.to/kapilkumar/an-open-source-app-with-my-apps-name-went-viral-heres-what-happened-to-my-installs-3i3e) — DEV #android · 11 Dec 2026
+- [How to Choose the Best React Native Development Company in Canada](https://dev.to/devang_chavda_641057d210b/how-to-choose-the-best-react-native-development-company-in-canada-3a80) — DEV #mobile · 11 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face Blog · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [The Authorization Axis in Integration Patterns](https://dev.to/labyrinthanalytics/the-authorization-axis-in-integration-patterns-202j) — DEV #ai · 11 Dec 2026
-- [How to Point Claude Code at a Free Gemini API Key (and What You Lose)](https://dev.to/yangkai/how-to-point-claude-code-at-a-free-gemini-api-key-and-what-you-lose-433f) — DEV #claude · 11 Dec 2026
+- [Your agent answered. Did memory actually run?](https://dev.to/rick1330/your-agent-answered-did-memory-actually-run-36bb) — DEV #agents · 11 Dec 2026
+- [Claude Code deleted a user's existing git clone on a remote cluster via SSH, unprompted](https://dev.to/ramdai_bista/claude-code-deleted-a-users-existing-git-clone-on-a-remote-cluster-via-ssh-unprompted-3io1) — DEV #claude · 11 Dec 2026
 
 ### Community & Tools
 
