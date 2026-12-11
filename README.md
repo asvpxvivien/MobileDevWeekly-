@@ -62,30 +62,30 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
+- [native_stack_traces-v0.7.3](https://github.com/dart-lang/sdk/releases/tag/native_stack_traces-v0.7.3) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Two lines in analysis_options.yaml, and the analyzer catches the Arabic literal that can never match](https://dev.to/ghon4/two-lines-in-analysisoptionsyaml-and-the-analyzer-catches-the-arabic-literal-that-can-never-match-lp4) — DEV #flutter · 11 Dec 2026
+- [A modular ERP in Flutter and Supabase: domain in the middle, security in the database](https://dev.to/stacklyn_labs/a-modular-erp-in-flutter-and-supabase-domain-in-the-middle-security-in-the-database-5h33) — DEV #flutter · 11 Dec 2026
+- [How to convert festive shapes and letters to points on a map](https://dev.to/rachaele/how-to-convert-shapes-and-letters-to-points-on-a-map-4l58) — DEV #dart · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
-- [qibla_math: الرياضيات التي وراء بوصلة القبلة، بـ Dart خالص](https://dev.to/abdeldjalilchougui/qiblamath-lrydyt-lty-wr-bwsl-lqbl-b-dart-khls-4hm2) — DEV #dart · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [How to Choose a Free Movie App for Android Without the Headaches](https://dev.to/abdullah_khan_e14ed30b5c4/how-to-choose-a-free-movie-app-for-android-without-the-headaches-2fad) — DEV #android · 11 Dec 2026
-- [How I added on-device podcast transcription to my iOS app](https://dev.to/timefrancesco/how-i-added-on-device-podcast-transcription-to-my-ios-app-52gn) — DEV #mobile · 11 Dec 2026
-- [Engineering XiaoX: Building a Native SwiftUI, StoreKit iOS Tool (Native On-Device iOS Utility)](https://dev.to/666_wly_4710f2fec073129d1/engineering-xiaox-building-a-native-swiftui-storekit-ios-tool-native-on-device-ios-utility-1h7o) — DEV #ios · 11 Dec 2026
+- [Tinjauan rp888 untuk Pengguna Mobile dan Apa yang Akan Dipelajari](https://dev.to/triggewangglitch/tinjauan-rp888-untuk-pengguna-mobile-dan-apa-yang-akan-dipelajari-3347) — DEV #android · 11 Dec 2026
+- [Reading an Episode List Before You Press Play: A Practical Guide for Vertical Short Dramas](https://dev.to/fangao/reading-an-episode-list-before-you-press-play-a-practical-guide-for-vertical-short-dramas-56d2) — DEV #mobile · 11 Dec 2026
+- [Testing an iOS app with strangers: TestFlight public links and what testers need](https://dev.to/founder_can/testing-an-ios-app-with-strangers-testflight-public-links-and-what-testers-need-1hlo) — DEV #ios · 11 Dec 2026
 
 ### AI & Agents
 
-- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) — Hugging Face Blog · 11 Dec 2026
+- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) — Claude Code Releases · 10 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [I built an MCP server so AI agents can join my affiliate program in one tool call](https://dev.to/tatasunvip/i-built-an-mcp-server-so-ai-agents-can-join-my-affiliate-program-in-one-tool-call-2kil) — DEV #agents · 11 Dec 2026
-- [n8n Guide for Beginners: Build Your First Workflow](https://dev.to/evans_ademilua/n8n-guide-for-beginners-build-your-first-workflow-c9l) — DEV #ai · 11 Dec 2026
+- [A Recall Notice Is Not a Brand Match: A Safe Routing Contract for Customer Chat](https://dev.to/isabelle_dubuis_d858453d7/a-recall-notice-is-not-a-brand-match-a-safe-routing-contract-for-customer-chat-32p) — DEV #ai · 11 Dec 2026
+- [ai-memory: Claude Code left a handoff note, Codex and Hermes picked it up](https://dev.to/dukeonai/ai-memory-claude-code-left-a-handoff-note-codex-and-hermes-picked-it-up-3k03) — DEV #agents · 11 Dec 2026
 
 ### Community & Tools
 
