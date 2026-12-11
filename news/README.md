@@ -19,6 +19,6 @@ An article is never listed twice: once it appears in the archive, it is skipped 
 <!-- INDEX-START -->
 ### 2026
 
-- [December 2026](2026/2026-12.md) — 1612 articles
+- [December 2026](2026/2026-12.md) — 1632 articles
 - [November 2026](2026/2026-11.md) — 162 articles
 <!-- INDEX-END -->

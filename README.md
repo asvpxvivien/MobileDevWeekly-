@@ -58,16 +58,16 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 10 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 11 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
+- [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [dartpad-v0.2.1](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.1) — Dart SDK Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Update CHANGELOG for 3.50.2 (#197966)](https://github.com/flutter/flutter/releases/tag/3.50.2) — Flutter Releases · 4 Dec 2026
-- [Announcing Dart 3.14](https://dart.dev/blog/announcing-dart-3-14) — Dart Blog · 11 Nov 2026
 - [I'm making four puzzle games for my mum, because the ones on her phone are mostly ads](https://dev.to/andronaft/im-making-four-puzzle-games-for-my-mum-because-the-ones-on-her-phone-are-mostly-ads-ck8) — DEV #flutter · 10 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
+- [Flutter vs Jetpack Compose: one mental model for both](https://dev.to/duong_vu_849ad2e23c665cff/flutter-vs-jetpack-compose-one-mental-model-for-both-339o) — DEV #dart · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 10 December 2026 · [Browse the full archive →](news/R
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
 - [What's new in Swift: November 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-november-2026/) — Swift.org · 11 Nov 2026
-- [What Is a LUT, and How Do You Use One in CapCut?](https://dev.to/john011/what-is-a-lut-and-how-do-you-use-one-in-capcut-5cn0) — DEV #mobile · 10 Dec 2026
-- [The button under the iPhone home indicator](https://dev.to/driftstack/the-button-under-the-iphone-home-indicator-56fp) — DEV #ios · 10 Dec 2026
+- [Engineering Geofencing: Balancing Battery and Precision in Muffle](https://dev.to/haseebthedev0/engineering-geofencing-balancing-battery-and-precision-in-muffle-4e40) — DEV #android · 10 Dec 2026
+- [What to check before you trust a period app with your cycle](https://dev.to/zorino_nsd_f3b1845be66ddb/what-to-check-before-you-trust-a-period-app-with-your-cycle-4fp3) — DEV #mobile · 10 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) — Claude Code Releases · 10 Dec 2026
+- [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
 - [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — Hugging Face Blog · 10 Dec 2026
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/) — Google AI Blog · 10 Dec 2026
-- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing) — OpenAI News · 10 Dec 2026
-- [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [What's new in Timon 0.1.15: loop detection for agents, faster Windows startup](https://dev.to/timon-ai/whats-new-in-timon-0115-loop-detection-for-agents-faster-windows-startup-4139) — DEV #ai · 10 Dec 2026
-- [Check G2 and Trustpilot reviews of competitors with Claude and MCP](https://dev.to/everyinfrahq/check-g2-and-trustpilot-reviews-of-competitors-with-claude-and-mcp-ipl) — DEV #claude · 10 Dec 2026
+- [how to add an ai team to claude duet](https://dev.to/lodar/how-to-add-an-ai-team-to-claude-duet-54cn) — DEV #ai · 11 Dec 2026
+- [Testing timeouts and retries when a coding agent calls a model gateway](https://dev.to/routemuxai/testing-timeouts-and-retries-when-a-coding-agent-calls-a-model-gateway-24dd) — DEV #agents · 11 Dec 2026
 
 ### Community & Tools
 
