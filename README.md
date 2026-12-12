@@ -65,8 +65,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [dwds-v28.0.0](https://github.com/dart-lang/sdk/releases/tag/dwds-v28.0.0) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [sync_outbox: صندوق إرسال موثوق لتطبيقات Dart و Flutter التي تعمل دون اتصال](https://dev.to/abdeldjalilchougui/syncoutbox-sndwq-rsl-mwthwq-lttbyqt-dart-w-flutter-lty-tml-dwn-tsl-3k42) — DEV #flutter · 12 Dec 2026
-- [Flutter desktop: the blank window before your app appears](https://dev.to/frankmilvus/flutter-desktop-the-blank-window-before-your-app-appears-49kj) — DEV #dart · 12 Dec 2026
+- [I built an offline-first property management app for small landlords](https://dev.to/keydoro/i-built-an-offline-first-property-management-app-for-small-landlords-3fka) — DEV #flutter · 12 Dec 2026
+- [solar_events: الشروق والغروب والشفق وموقع الشمس بلغة Dart فقط](https://dev.to/abdeldjalilchougui/solarevents-lshrwq-wlgrwb-wlshfq-wmwq-lshms-blg-dart-fqt-3613) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,9 +74,9 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [FreeDroid: A 100% On-Device AI Coding Agent & Alpine Linux Workbench for Android](https://dev.to/ygunasekhar72ops/freedroid-a-100-on-device-ai-coding-agent-alpine-linux-workbench-for-android-clf) — DEV #android · 12 Dec 2026
-- [Designing Low-Latency Two-Way Voice AI Translation Across 58 Languages With Natural Barge-In on iPhone & Mac](https://dev.to/mincho_milev_c7753077d5af/designing-low-latency-two-way-voice-ai-translation-across-58-languages-with-natural-barge-in-on-4ag1) — DEV #ios · 12 Dec 2026
-- [Store Listing That Converts: A Pre-Launch Checklist](https://dev.to/extensionbooster/store-listing-that-converts-a-pre-launch-checklist-4k6a) — DEV #mobile · 12 Dec 2026
+- [how my 1.17 mb player cold-starts fast on a 2 gb phone: empty application class, zero permissions, webview-first](https://dev.to/hammiwor/how-my-117-mb-player-cold-starts-fast-on-a-2-gb-phone-empty-application-class-zero-permissions-2o7l) — DEV #android · 12 Dec 2026
+- [Buffer alternatives for app marketing on TikTok and Shorts (2026)](https://dev.to/vidur_saini/buffer-alternatives-for-app-marketing-on-tiktok-and-shorts-2026-1f70) — DEV #mobile · 12 Dec 2026
+- [Rejected under Guideline 5.6 for "hidden features" with no feature named? A checklist for Capacitor and Expo apps](https://dev.to/melucifer/rejected-under-guideline-56-for-hidden-features-with-no-feature-named-a-checklist-for-capacitor-9fi) — DEV #ios · 12 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Why your AI agent can't see WebMCP tools (and a 1-file fix)](https://dev.to/hgptr/why-your-ai-agent-cant-see-webmcp-tools-and-a-1-file-fix-1hp) — DEV #ai · 12 Dec 2026
-- [3 skills became 584: what EvoCrew's own benchmark says about AI teams that remember](https://dev.to/dukeonai/3-skills-became-584-what-evocrews-own-benchmark-says-about-ai-teams-that-remember-4da4) — DEV #agents · 12 Dec 2026
+- [From Chatbot to AI Agent: How Agents Take Actions](https://dev.to/janmejaisingh/from-chatbot-to-ai-agent-how-agents-take-actions-h2k) — DEV #agents · 12 Dec 2026
+- [Your inference server just learned to say no](https://dev.to/iiruchating/your-inference-server-just-learned-to-say-no-3536) — DEV #ai · 12 Dec 2026
 
 ### Community & Tools
 
