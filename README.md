@@ -65,7 +65,7 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [dwds-v28.0.0](https://github.com/dart-lang/sdk/releases/tag/dwds-v28.0.0) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [A Python AI sidecar next to your Flutter desktop app: kill the orphaned process first](https://dev.to/stacklyn_labs/a-python-ai-sidecar-next-to-your-flutter-desktop-app-kill-the-orphaned-process-first-2k64) — DEV #flutter · 12 Dec 2026
+- [sync_outbox: صندوق إرسال موثوق لتطبيقات Dart و Flutter التي تعمل دون اتصال](https://dev.to/abdeldjalilchougui/syncoutbox-sndwq-rsl-mwthwq-lttbyqt-dart-w-flutter-lty-tml-dwn-tsl-3k42) — DEV #flutter · 12 Dec 2026
 - [Flutter desktop: the blank window before your app appears](https://dev.to/frankmilvus/flutter-desktop-the-blank-window-before-your-app-appears-49kj) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
@@ -84,8 +84,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Qwen3.5-4B Monitor v3: Catching a Live Opus Heredoc Hack, Why We Rejected DPO (13% FPR), and 180 Sprints](https://dev.to/naditu/qwen35-4b-monitor-v3-catching-a-live-opus-heredoc-hack-why-we-rejected-dpo-13-fpr-and-180-1nb8) — DEV #claude · 12 Dec 2026
-- [Assembly After the Local-First Shift: A Better Chat Workspace and More Reliable Multi-Agent Runs](https://dev.to/anubhab_das/assembly-after-the-local-first-shift-a-better-chat-workspace-and-more-reliable-multi-agent-runs-51id) — DEV #ai · 12 Dec 2026
+- [Why your AI agent can't see WebMCP tools (and a 1-file fix)](https://dev.to/hgptr/why-your-ai-agent-cant-see-webmcp-tools-and-a-1-file-fix-1hp) — DEV #ai · 12 Dec 2026
+- [3 skills became 584: what EvoCrew's own benchmark says about AI teams that remember](https://dev.to/dukeonai/3-skills-became-584-what-evocrews-own-benchmark-says-about-ai-teams-that-remember-4da4) — DEV #agents · 12 Dec 2026
 
 ### Community & Tools
 
