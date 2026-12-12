@@ -65,7 +65,7 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [dwds-v28.0.0](https://github.com/dart-lang/sdk/releases/tag/dwds-v28.0.0) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [How my Flutter email archiver checks every message on disk before deleting it over IMAP](https://dev.to/maurizio_pizzolante_54c8b/how-my-flutter-email-archiver-checks-every-message-on-disk-before-deleting-it-over-imap-3ac7) — DEV #flutter · 11 Dec 2026
+- [Build a Fruit Slice Game in Flutter](https://dev.to/uzairxdev/build-a-fruit-slice-game-in-flutter-p2m) — DEV #flutter · 12 Dec 2026
 - [resilient_ws: عميلا WebSocket و SSE لـ Dart يصمدان أمام الشبكات السيئة](https://dev.to/abdeldjalilchougui/resilientws-myl-websocket-w-sse-l-dart-ysmdn-mm-lshbkt-lsyy-2jg1) — DEV #dart · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Should I pay for SocialLite to block Reels at work, or go free? (iPhone, 2026)](https://dev.to/ayumu_kitabayashi_8e0de96/should-i-pay-for-sociallite-to-block-reels-at-work-or-go-free-iphone-2026-3ah7) — DEV #ios · 12 Dec 2026
-- [DPI is not a photo size: what a "413 531, 100 KB" upload actually checks](https://dev.to/chobonggi3/dpi-is-not-a-photo-size-what-a-413x531-100-kb-upload-actually-checks-iel) — DEV #android · 11 Dec 2026
-- [Why I built an offline-first POS for small shops in Egypt](https://dev.to/fareshany/why-i-built-an-offline-first-pos-for-small-shops-in-egypt-ddf) — DEV #mobile · 11 Dec 2026
+- [Tuning Bullet Speed and Touch Hitboxes for Fair Mobile Bullet-Hell (PAW ACE - Part 2)](https://dev.to/smeegames/tuning-bullet-speed-and-touch-hitboxes-for-fair-mobile-bullet-hell-paw-ace-part-2-4gal) — DEV #mobile · 12 Dec 2026
+- [What happens to muscle memory when your Android home screen spins?](https://dev.to/space_x_8ff51a7338e262a10/what-happens-to-muscle-memory-when-your-android-home-screen-spins-2o67) — DEV #android · 12 Dec 2026
+- [A ZIP file is not a photo album: saving every photo of a post from a web page to the phone's gallery](https://dev.to/fgcui/a-zip-file-is-not-a-photo-album-saving-every-photo-of-a-post-from-a-web-page-to-the-phones-gallery-1g9n) — DEV #ios · 12 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Antigravity Web vs. Antigravity App for Remote Machines: Why Your SSH Sidebar Looks Empty](https://dev.to/codingcatdev/antigravity-web-vs-antigravity-app-for-remote-machines-why-your-ssh-sidebar-looks-empty-5b4d) — DEV #ai · 12 Dec 2026
-- [Your Agent Reported $10,606.94. The Table Held $96,761.35. It Never Saw the Other 900 Rows.](https://dev.to/yuya_ai_lab/your-agent-reported-1060694-the-table-held-9676135-it-never-saw-the-other-900-rows-3942) — DEV #agents · 11 Dec 2026
+- [UCP 保证来源，不保证信任：Agentic Commerce 的协议边界与 MTO 的位置](https://dev.to/duckwolf/ucp-bao-zheng-lai-yuan-bu-bao-zheng-xin-ren-agentic-commerce-de-xie-yi-bian-jie-yu-mto-de-wei-zhi-5ga) — DEV #agents · 12 Dec 2026
+- [The 5-Part AI Prompt Formula for Beginners](https://dev.to/dikzma/the-5-part-ai-prompt-formula-for-beginners-561p) — DEV #ai · 12 Dec 2026
 
 ### Community & Tools
 
