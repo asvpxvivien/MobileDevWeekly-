@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 11 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 12 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -74,9 +74,9 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
+- [Should I pay for SocialLite to block Reels at work, or go free? (iPhone, 2026)](https://dev.to/ayumu_kitabayashi_8e0de96/should-i-pay-for-sociallite-to-block-reels-at-work-or-go-free-iphone-2026-3ah7) — DEV #ios · 12 Dec 2026
 - [DPI is not a photo size: what a "413 531, 100 KB" upload actually checks](https://dev.to/chobonggi3/dpi-is-not-a-photo-size-what-a-413x531-100-kb-upload-actually-checks-iel) — DEV #android · 11 Dec 2026
 - [Why I built an offline-first POS for small shops in Egypt](https://dev.to/fareshany/why-i-built-an-offline-first-pos-for-small-shops-in-egypt-ddf) — DEV #mobile · 11 Dec 2026
-- [The 2026 $40,400 SALT Phase-Out Cliff (45.5% Effective Marginal Rate): Exact JS Math & OBBBA Rules](https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9) — DEV #ios · 11 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 11 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Chamar as coisas pelo nome: o Bitcoin furou os 46 mil, voltou, e eu segui de fora (#41)](https://dev.to/leovbranco/chamar-as-coisas-pelo-nome-o-bitcoin-furou-os-46-mil-voltou-e-eu-segui-de-fora-41-2c46) — DEV #ai · 11 Dec 2026
-- [OpenAI lança GPT-6.3 Astra com risco crítico em cibersegurança](https://dev.to/guiadeti/openai-lanca-gpt-63-astra-com-risco-critico-em-ciberseguranca-15j8) — DEV #claude · 11 Dec 2026
+- [Antigravity Web vs. Antigravity App for Remote Machines: Why Your SSH Sidebar Looks Empty](https://dev.to/codingcatdev/antigravity-web-vs-antigravity-app-for-remote-machines-why-your-ssh-sidebar-looks-empty-5b4d) — DEV #ai · 12 Dec 2026
+- [Your Agent Reported $10,606.94. The Table Held $96,761.35. It Never Saw the Other 900 Rows.](https://dev.to/yuya_ai_lab/your-agent-reported-1060694-the-table-held-9676135-it-never-saw-the-other-900-rows-3942) — DEV #agents · 11 Dec 2026
 
 ### Community & Tools
 
