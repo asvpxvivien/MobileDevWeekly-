@@ -65,8 +65,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [dwds-v28.0.0](https://github.com/dart-lang/sdk/releases/tag/dwds-v28.0.0) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Build a Fruit Slice Game in Flutter](https://dev.to/uzairxdev/build-a-fruit-slice-game-in-flutter-p2m) — DEV #flutter · 12 Dec 2026
-- [resilient_ws: عميلا WebSocket و SSE لـ Dart يصمدان أمام الشبكات السيئة](https://dev.to/abdeldjalilchougui/resilientws-myl-websocket-w-sse-l-dart-ysmdn-mm-lshbkt-lsyy-2jg1) — DEV #dart · 11 Dec 2026
+- [Architecting a 1,000-Screen Restaurant Ops, POS & KDS System in Flutter 3.x and React 18](https://dev.to/ndroidhub/architecting-a-1000-screen-restaurant-ops-pos-kds-system-in-flutter-3x-and-react-18-4460) — DEV #flutter · 12 Dec 2026
+- [Why I'm collecting my Flutter utilities in one repo](https://dev.to/ahmedelbialy/why-im-collecting-my-flutter-utilities-in-one-repo-5853) — DEV #dart · 11 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,9 +74,9 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Tuning Bullet Speed and Touch Hitboxes for Fair Mobile Bullet-Hell (PAW ACE - Part 2)](https://dev.to/smeegames/tuning-bullet-speed-and-touch-hitboxes-for-fair-mobile-bullet-hell-paw-ace-part-2-4gal) — DEV #mobile · 12 Dec 2026
-- [What happens to muscle memory when your Android home screen spins?](https://dev.to/space_x_8ff51a7338e262a10/what-happens-to-muscle-memory-when-your-android-home-screen-spins-2o67) — DEV #android · 12 Dec 2026
-- [A ZIP file is not a photo album: saving every photo of a post from a web page to the phone's gallery](https://dev.to/fgcui/a-zip-file-is-not-a-photo-album-saving-every-photo-of-a-post-from-a-web-page-to-the-phones-gallery-1g9n) — DEV #ios · 12 Dec 2026
+- [Muslim Launcher Is Now Available on Google Play](https://dev.to/cas8398/muslim-launcher-is-now-available-on-google-play-52in) — DEV #android · 12 Dec 2026
+- [How Crypto QR Payments Work (And Why They Beat Wallet Addresses)](https://dev.to/monexia_a15f050abf03d9642/how-crypto-qr-payments-work-and-why-they-beat-wallet-addresses-1dk3) — DEV #mobile · 12 Dec 2026
+- [Ads that hack outdated iPhones the moment the page opens](https://dev.to/artbanrox/ads-that-hack-outdated-iphones-the-moment-the-page-opens-5fb4) — DEV #ios · 12 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [UCP 保证来源，不保证信任：Agentic Commerce 的协议边界与 MTO 的位置](https://dev.to/duckwolf/ucp-bao-zheng-lai-yuan-bu-bao-zheng-xin-ren-agentic-commerce-de-xie-yi-bian-jie-yu-mto-de-wei-zhi-5ga) — DEV #agents · 12 Dec 2026
-- [The 5-Part AI Prompt Formula for Beginners](https://dev.to/dikzma/the-5-part-ai-prompt-formula-for-beginners-561p) — DEV #ai · 12 Dec 2026
+- [Cline's 'read-only' Plan Mode doesn't cover MCP tools — so it writes files anyway](https://dev.to/ramdai_bista/clines-read-only-plan-mode-doesnt-cover-mcp-tools-so-it-writes-files-anyway-4hoj) — DEV #ai · 12 Dec 2026
+- [Donald Knuth and Claude's Cycles: the reports repeat](https://dev.to/mihai_leanzero/donald-knuth-and-claudes-cycles-the-reports-repeat-fm) — DEV #claude · 12 Dec 2026
 
 ### Community & Tools
 
