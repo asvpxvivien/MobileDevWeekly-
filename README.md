@@ -62,10 +62,10 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
-- [dwds-v28.0.0](https://github.com/dart-lang/sdk/releases/tag/dwds-v28.0.0) — Dart SDK Releases · 11 Dec 2026
+- [native_stack_traces-v0.7.3](https://github.com/dart-lang/sdk/releases/tag/native_stack_traces-v0.7.3) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [I built an offline-first property management app for small landlords](https://dev.to/keydoro/i-built-an-offline-first-property-management-app-for-small-landlords-3fka) — DEV #flutter · 12 Dec 2026
+- [SwiftUI developer learning Flutter: what carries over, what's new, 30-day plan](https://dev.to/switchbyskill/swiftui-developer-learning-flutter-what-carries-over-whats-new-30-day-plan-3fa5) — DEV #flutter · 12 Dec 2026
 - [solar_events: الشروق والغروب والشفق وموقع الشمس بلغة Dart فقط](https://dev.to/abdeldjalilchougui/solarevents-lshrwq-wlgrwb-wlshfq-wmwq-lshms-blg-dart-fqt-3613) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [how my 1.17 mb player cold-starts fast on a 2 gb phone: empty application class, zero permissions, webview-first](https://dev.to/hammiwor/how-my-117-mb-player-cold-starts-fast-on-a-2-gb-phone-empty-application-class-zero-permissions-2o7l) — DEV #android · 12 Dec 2026
-- [Buffer alternatives for app marketing on TikTok and Shorts (2026)](https://dev.to/vidur_saini/buffer-alternatives-for-app-marketing-on-tiktok-and-shorts-2026-1f70) — DEV #mobile · 12 Dec 2026
-- [Rejected under Guideline 5.6 for "hidden features" with no feature named? A checklist for Capacitor and Expo apps](https://dev.to/melucifer/rejected-under-guideline-56-for-hidden-features-with-no-feature-named-a-checklist-for-capacitor-9fi) — DEV #ios · 12 Dec 2026
+- [Architecting a Low-Latency Geofencing Engine for Android](https://dev.to/haseebthedev0/architecting-a-low-latency-geofencing-engine-for-android-1kjj) — DEV #android · 12 Dec 2026
+- [some vs any, Generics and Type Erasure in Swift: Interview Answers](https://dev.to/sachin6174/some-vs-any-generics-and-type-erasure-in-swift-interview-answers-30h5) — DEV #ios · 12 Dec 2026
+- [Feedmind- Track you personal growth](https://dev.to/jeandelio7/feedmind-track-you-personal-growth-4ajm) — DEV #mobile · 12 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [From Chatbot to AI Agent: How Agents Take Actions](https://dev.to/janmejaisingh/from-chatbot-to-ai-agent-how-agents-take-actions-h2k) — DEV #agents · 12 Dec 2026
-- [Your inference server just learned to say no](https://dev.to/iiruchating/your-inference-server-just-learned-to-say-no-3536) — DEV #ai · 12 Dec 2026
+- [Automate Telegram Growth Effortlessly](https://dev.to/vlad61758eng/automate-telegram-growth-effortlessly-4d8c) — DEV #ai · 12 Dec 2026
+- [GPT-6.3 Astra vs Claude Fable 5.2: Cost, Coding](https://dev.to/projedefteri/gpt-63-astra-vs-claude-fable-52-cost-coding-3ppp) — DEV #claude · 12 Dec 2026
 
 ### Community & Tools
 
