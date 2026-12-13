@@ -64,7 +64,7 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [We didn't beat Shorebird and OverPush on users. We beat them on your bill, and on assets.](https://dev.to/kiranbjm/we-didnt-beat-shorebird-and-overpush-on-users-we-beat-them-on-your-bill-and-on-assets-225c) — DEV #flutter · 13 Dec 2026
+- [Shipping a Branded Smart Camera App: Full In-House vs. White-Label vs. Flutter SDK](https://dev.to/clovin/shipping-a-branded-smart-camera-app-full-in-house-vs-white-label-vs-flutter-sdk-1mki) — DEV #flutter · 13 Dec 2026
 - [Adding a SEPA payment QR code to PDF invoices in Flutter (EPC / GiroCode)](https://dev.to/circuittrace/adding-a-sepa-payment-qr-code-to-pdf-invoices-in-flutter-epc-girocode-k0o) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
@@ -74,9 +74,9 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [How to Choose the Right Phone Case: Style, Protection and Everyday Use](https://dev.to/mobilearcadediss786/how-to-choose-the-right-phone-case-style-protection-and-everyday-use-2nhb) — DEV #mobile · 13 Dec 2026
+- [An Android App Link opened the browser. Check these three things in order.](https://dev.to/owenscott/an-android-app-link-opened-the-browser-check-these-three-things-in-order-40pi) — DEV #android · 13 Dec 2026
+- [How we use TypeSafe Jev across 10+ features in Dishworthy](https://dev.to/mtklein98/how-we-use-typesafe-jev-across-10-features-in-dishworthy-103h) — DEV #mobile · 13 Dec 2026
 - [Managing Multiple Telegram Accounts on iPhone and iPad: Needs Reply, Keyword Alerts, and Scam Protection in ALinkgram](https://dev.to/alinkgram/managing-multiple-telegram-accounts-on-iphone-and-ipad-needs-reply-keyword-alerts-and-scam-1pjl) — DEV #ios · 13 Dec 2026
-- [Why is my app's rating prompt not getting ratings? How to fix it](https://dev.to/vidur_saini/why-is-my-apps-rating-prompt-not-getting-ratings-how-to-fix-it-3o8n) — DEV #android · 13 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [The Best AI Developer Isn't the One Who Knows AI. It's the One Who Knows What to Automate. 🤖](https://dev.to/rithish_abinav_3ee1972297/the-best-ai-developer-isnt-the-one-who-knows-ai-its-the-one-who-knows-what-to-automate-1ofd) — DEV #ai · 13 Dec 2026
-- [Do you feel that with opus 5.5 high + effort, finishing simple feature becomes endless? It finds and suggests millions of micro edge cases to handle or micro features to add! And all of this with extremely complex english))](https://dev.to/haikasatryan/do-you-feel-that-with-opus-55-high-effort-finishing-simple-feature-becomes-endless-it-finds-jh1) — DEV #claude · 13 Dec 2026
+- [Preventing Duplicate Execution from Concurrent Webhook Deliveries with Atomic Redis Locks](https://dev.to/toai/preventing-duplicate-execution-from-concurrent-webhook-deliveries-with-atomic-redis-locks-594b) — DEV #ai · 13 Dec 2026
+- [Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots](https://dev.to/ryan2027/your-agent-does-not-need-eyes-agent-desktop-reads-the-accessibility-tree-instead-of-screenshots-16h5) — DEV #agents · 13 Dec 2026
 
 ### Community & Tools
 
