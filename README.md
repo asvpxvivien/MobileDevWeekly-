@@ -58,25 +58,25 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 12 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 13 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
-- [native_stack_traces-v0.7.3](https://github.com/dart-lang/sdk/releases/tag/native_stack_traces-v0.7.3) — Dart SDK Releases · 11 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [SwiftUI developer learning Flutter: what carries over, what's new, 30-day plan](https://dev.to/switchbyskill/swiftui-developer-learning-flutter-what-carries-over-whats-new-30-day-plan-3fa5) — DEV #flutter · 12 Dec 2026
-- [solar_events: الشروق والغروب والشفق وموقع الشمس بلغة Dart فقط](https://dev.to/abdeldjalilchougui/solarevents-lshrwq-wlgrwb-wlshfq-wmwq-lshms-blg-dart-fqt-3613) — DEV #dart · 12 Dec 2026
+- [End-to-end encrypted sync without user accounts: a pairing code, AES-GCM and last-write-wins in Flutter](https://dev.to/circuittrace/end-to-end-encrypted-sync-without-user-accounts-a-pairing-code-aes-gcm-and-last-write-wins-in-5hbe) — DEV #flutter · 12 Dec 2026
+- [Outlook.com IMAP in a Flutter app: OAuth 2.0 with PKCE, a loopback redirect and XOAUTH2](https://dev.to/maurizio_pizzolante_54c8b/outlookcom-imap-in-a-flutter-app-oauth-20-with-pkce-a-loopback-redirect-and-xoauth2-1nbn) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
+- [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Architecting a Low-Latency Geofencing Engine for Android](https://dev.to/haseebthedev0/architecting-a-low-latency-geofencing-engine-for-android-1kjj) — DEV #android · 12 Dec 2026
-- [some vs any, Generics and Type Erasure in Swift: Interview Answers](https://dev.to/sachin6174/some-vs-any-generics-and-type-erasure-in-swift-interview-answers-30h5) — DEV #ios · 12 Dec 2026
-- [Feedmind- Track you personal growth](https://dev.to/jeandelio7/feedmind-track-you-personal-growth-4ajm) — DEV #mobile · 12 Dec 2026
+- [My CAPT and CIPT Experience: Learning Mobile Security Through Real Assessments](https://dev.to/araizcorp/my-capt-and-cipt-experience-learning-mobile-security-through-real-assessments-3of2) — DEV #android · 12 Dec 2026
+- [Hentai-Park: A Cross-Platform Adult Content Client](https://dev.to/gittrending/hentai-park-a-cross-platform-adult-content-client-3lkg) — DEV #mobile · 12 Dec 2026
+- [My QR photo generator failed every long link in JavaScript. The Swift version passed them all](https://dev.to/christopher_yurg_1e5aa92f/my-qr-photo-generator-failed-every-long-link-in-javascript-the-swift-version-passed-them-all-3nfo) — DEV #ios · 12 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 12 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Automate Telegram Growth Effortlessly](https://dev.to/vlad61758eng/automate-telegram-growth-effortlessly-4d8c) — DEV #ai · 12 Dec 2026
-- [GPT-6.3 Astra vs Claude Fable 5.2: Cost, Coding](https://dev.to/projedefteri/gpt-63-astra-vs-claude-fable-52-cost-coding-3ppp) — DEV #claude · 12 Dec 2026
+- [GPT-6.3 Astra vs 6.2 Astra on an ad account review: we planted 13 problems in two fake accounts](https://dev.to/toffu_ai/gpt-63-astra-vs-62-astra-on-an-ad-account-review-we-planted-13-problems-in-two-fake-accounts-pdj) — DEV #ai · 13 Dec 2026
+- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — Simon Willison · 12 Dec 2026
 
 ### Community & Tools
 
