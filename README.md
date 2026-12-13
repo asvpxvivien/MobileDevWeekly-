@@ -74,8 +74,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
+- [Niche of the Week: Photo editors apps](https://dev.to/nichenestapp/niche-of-the-week-photo-editors-apps-10d9) — DEV #mobile · 13 Dec 2026
 - [An Android App Link opened the browser. Check these three things in order.](https://dev.to/owenscott/an-android-app-link-opened-the-browser-check-these-three-things-in-order-40pi) — DEV #android · 13 Dec 2026
-- [How we use TypeSafe Jev across 10+ features in Dishworthy](https://dev.to/mtklein98/how-we-use-typesafe-jev-across-10-features-in-dishworthy-103h) — DEV #mobile · 13 Dec 2026
 - [Managing Multiple Telegram Accounts on iPhone and iPad: Needs Reply, Keyword Alerts, and Scam Protection in ALinkgram](https://dev.to/alinkgram/managing-multiple-telegram-accounts-on-iphone-and-ipad-needs-reply-keyword-alerts-and-scam-1pjl) — DEV #ios · 13 Dec 2026
 
 ### AI & Agents
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Preventing Duplicate Execution from Concurrent Webhook Deliveries with Atomic Redis Locks](https://dev.to/toai/preventing-duplicate-execution-from-concurrent-webhook-deliveries-with-atomic-redis-locks-594b) — DEV #ai · 13 Dec 2026
-- [Your agent does not need eyes: agent-desktop reads the accessibility tree instead of screenshots](https://dev.to/ryan2027/your-agent-does-not-need-eyes-agent-desktop-reads-the-accessibility-tree-instead-of-screenshots-16h5) — DEV #agents · 13 Dec 2026
+- [Why use many token when few do trick: caveman makes your coding agent say less and read less](https://dev.to/ryan2027/why-use-many-token-when-few-do-trick-caveman-makes-your-coding-agent-say-less-and-read-less-2okf) — DEV #ai · 13 Dec 2026
+- [Why my AI game coach kept contradicting the scoreboard (and the 5-line fix)](https://dev.to/chadtdyar/why-my-ai-game-coach-kept-contradicting-the-scoreboard-and-the-5-line-fix-26nb) — DEV #agents · 13 Dec 2026
 
 ### Community & Tools
 
