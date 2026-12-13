@@ -64,7 +64,7 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Android 17 SMS OTP delay: fix auto-read login](https://dev.to/israr-kundi/android-17-sms-otp-delay-fix-auto-read-login-pkg) — DEV #flutter · 13 Dec 2026
+- [JNI NewByteArray called with pending exception: a MediaPipe context overflow aborts the blocking path](https://dev.to/ghon4/jni-newbytearray-called-with-pending-exception-a-mediapipe-context-overflow-aborts-the-blocking-2060) — DEV #flutter · 13 Dec 2026
 - [Flutter OTA Update Tutorial (2026): Ship a Dart Fix Users See on the First Open](https://dev.to/overpush_dev/flutter-ota-update-tutorial-2026-ship-a-dart-fix-users-see-on-the-first-open-2fbb) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
@@ -74,9 +74,9 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [How Do Low-Level Mobile Servicing Protocols (BROM, EDL 9008, Download Mode, and DFU) Work Under the Hood?](https://dev.to/jennifer_garcia_56ccd5436/how-do-low-level-mobile-servicing-protocols-brom-edl-9008-download-mode-and-dfu-work-under-the-219j) — DEV #android · 13 Dec 2026
-- [Intune DDM Available Apps on iPhone: Company Portal Setup Guide](https://dev.to/epifive/intune-ddm-available-apps-on-iphone-company-portal-setup-guide-4j4g) — DEV #ios · 13 Dec 2026
-- [Choosing a Claude Code mobile app: official Claude app, Happy, Paseo, or a self-hosted ADE](https://dev.to/hugo-lange/choosing-a-claude-code-mobile-app-official-claude-app-happy-paseo-or-a-self-hosted-ade-4ng0) — DEV #mobile · 13 Dec 2026
+- [Closed testing swap: 12 testers for 14 days (Android)](https://dev.to/storeplaystudio/closed-testing-swap-12-testers-for-14-days-android-2bdg) — DEV #android · 13 Dec 2026
+- [React Native Payments: Handle Pay by Bank Returns and Status](https://dev.to/jafaronpayments/react-native-payments-handle-pay-by-bank-returns-and-status-416i) — DEV #mobile · 13 Dec 2026
+- [iOS System Design Interview: How to Answer (With a Worked Example)](https://dev.to/sachin6174/ios-system-design-interview-how-to-answer-with-a-worked-example-k7a) — DEV #ios · 13 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Crush 1.0 Gives the Coding Agent a Real Terminal You Can Take Back — and Compaction You Can Audit](https://dev.to/argumentmoney8117/crush-10-gives-the-coding-agent-a-real-terminal-you-can-take-back-and-compaction-you-can-audit-5flm) — DEV #ai · 13 Dec 2026
-- [ReplayOS – Open-Source Local-First Debugging & Replay for AI Agents](https://dev.to/parthwebde12/replayos-open-source-local-first-debugging-replay-for-ai-agents-4on4) — DEV #agents · 13 Dec 2026
+- [I Monitored 108 Official AI Pricing Pages Across 50 Labs — Here's What's Still Truly Free Without a Credit Card (Late 2026)](https://dev.to/nicholas_teng_6e69ea4fb0d/i-monitored-108-official-ai-pricing-pages-across-50-labs-heres-whats-still-truly-free-without-a-j3k) — DEV #ai · 13 Dec 2026
+- [GitHub Trending & Open-Source 12/2026: Proton Lumo Code, Google AX, Cosmopolitan v5 và làn sóng Agent Control Plane](https://dev.to/dieupxse/github-trending-open-source-122026-proton-lumo-code-google-ax-cosmopolitan-v5-va-lan-song-3dp6) — DEV #agents · 13 Dec 2026
 
 ### Community & Tools
 
