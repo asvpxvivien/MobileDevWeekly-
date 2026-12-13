@@ -74,7 +74,7 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Estimating Audio Storage, Android Battery Drain & Offline Transcription Time in Pure Vanilla JS](https://dev.to/tuyen_huynh_f3fae8431c549/estimating-audio-storage-android-battery-drain-offline-transcription-time-in-pure-vanilla-js-4fdh) — DEV #android · 13 Dec 2026
+- [How Do Low-Level Mobile Servicing Protocols (BROM, EDL 9008, Download Mode, and DFU) Work Under the Hood?](https://dev.to/jennifer_garcia_56ccd5436/how-do-low-level-mobile-servicing-protocols-brom-edl-9008-download-mode-and-dfu-work-under-the-219j) — DEV #android · 13 Dec 2026
 - [Intune DDM Available Apps on iPhone: Company Portal Setup Guide](https://dev.to/epifive/intune-ddm-available-apps-on-iphone-company-portal-setup-guide-4j4g) — DEV #ios · 13 Dec 2026
 - [Choosing a Claude Code mobile app: official Claude app, Happy, Paseo, or a self-hosted ADE](https://dev.to/hugo-lange/choosing-a-claude-code-mobile-app-official-claude-app-happy-paseo-or-a-self-hosted-ade-4ng0) — DEV #mobile · 13 Dec 2026
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [A Workspace Selector Is a Directory, Not a Filter: Auditing a WorkBuddy Cutover](https://dev.to/techpy_768/a-workspace-selector-is-a-directory-not-a-filter-auditing-a-workbuddy-cutover-4351) — DEV #ai · 13 Dec 2026
-- [What a null test cannot catch: the stale answer](https://dev.to/galagent/what-a-null-test-cannot-catch-the-stale-answer-3npb) — DEV #agents · 13 Dec 2026
+- [Crush 1.0 Gives the Coding Agent a Real Terminal You Can Take Back — and Compaction You Can Audit](https://dev.to/argumentmoney8117/crush-10-gives-the-coding-agent-a-real-terminal-you-can-take-back-and-compaction-you-can-audit-5flm) — DEV #ai · 13 Dec 2026
+- [ReplayOS – Open-Source Local-First Debugging & Replay for AI Agents](https://dev.to/parthwebde12/replayos-open-source-local-first-debugging-replay-for-ai-agents-4on4) — DEV #agents · 13 Dec 2026
 
 ### Community & Tools
 
