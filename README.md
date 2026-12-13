@@ -64,7 +64,7 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Hi DEV! I'm Saurabh Sahu, a Full Stack Developer from Lucknow 👋](https://dev.to/saurabh_sahu_8d324fc54582/hi-dev-im-saurabh-sahu-a-full-stack-developer-from-lucknow-80l) — DEV #flutter · 13 Dec 2026
+- [Migrating off Firebase Dynamic Links before 11 January 2027: an engineering checklist](https://dev.to/dashlink/migrating-off-firebase-dynamic-links-before-11-january-2027-an-engineering-checklist-1on5) — DEV #flutter · 13 Dec 2026
 - [sync_outbox: صندوق إرسال موثوق لتطبيقات Dart و Flutter التي تعمل دون اتصال](https://dev.to/abdeldjalilchougui/syncoutbox-sndwq-rsl-mwthwq-lttbyqt-dart-w-flutter-lty-tml-dwn-tsl-3k42) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
@@ -74,9 +74,9 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Building EasyMicrojob: An Offline-Ready Android Micro-Task App with a Fair Randomizer](https://dev.to/valdow_valdowb_a5124ce71f/building-easymicrojob-an-offline-ready-android-micro-task-app-with-a-fair-randomizer-37fm) — DEV #android · 13 Dec 2026
-- [Check how much model quota an AI agent has left from your phone](https://dev.to/hugo-lange/check-how-much-model-quota-an-ai-agent-has-left-from-your-phone-2fag) — DEV #mobile · 13 Dec 2026
-- [iPhone 17 and 18 Pro: getUserMedia may give you the ultra wide front camera](https://dev.to/ruishan_yuian_63f1d154/iphone-17-and-18-pro-getusermedia-may-give-you-the-ultra-wide-front-camera-3pl6) — DEV #ios · 13 Dec 2026
+- [Your Free Apps Have Lodgers, and You Never Signed the Lease](https://dev.to/sergheipogor/your-free-apps-have-lodgers-and-you-never-signed-the-lease-1p20) — DEV #android · 13 Dec 2026
+- [Check a host's AI process CPU and memory from your phone: Resource Manager (read-only)](https://dev.to/hugo-lange/check-a-hosts-ai-process-cpu-and-memory-from-your-phone-resource-manager-read-only-5aa6) — DEV #mobile · 13 Dec 2026
+- [How do you record iOS bugs? The Simulator can record itself](https://dev.to/paste_ready_engineer/how-do-you-record-ios-bugs-the-simulator-can-record-itself-51g3) — DEV #ios · 13 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Your AI coding agent is wasting ~43k tokens before you type a word — I built an MCP router to fix that](https://dev.to/altitudezhangcommits/your-ai-coding-agent-is-wasting-43k-tokens-before-you-type-a-word-i-built-an-mcp-router-to-fix-2770) — DEV #agents · 13 Dec 2026
-- [Import a Colour OBJ into Bambu Studio: AMS Multicolor 3D Prints from One Photo](https://dev.to/stlify/import-a-colour-obj-into-bambu-studio-ams-multicolor-3d-prints-from-one-photo-4o7f) — DEV #ai · 13 Dec 2026
+- [Designing Reliable Agentic Systems: Why System Prompts Aren't Enough](https://dev.to/gins_cyriac/designing-reliable-agentic-systems-why-system-prompts-arent-enough-479i) — DEV #agents · 13 Dec 2026
+- [A scheduler for a bot that lives on your laptop: DST gaps, sleep, and not replaying 720 missed runs](https://dev.to/ale_ukr/a-scheduler-for-a-bot-that-lives-on-your-laptop-dst-gaps-sleep-and-not-replaying-720-missed-runs-b80) — DEV #ai · 13 Dec 2026
 
 ### Community & Tools
 
