@@ -64,8 +64,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [End-to-end encrypted sync without user accounts: a pairing code, AES-GCM and last-write-wins in Flutter](https://dev.to/circuittrace/end-to-end-encrypted-sync-without-user-accounts-a-pairing-code-aes-gcm-and-last-write-wins-in-5hbe) — DEV #flutter · 12 Dec 2026
-- [Outlook.com IMAP in a Flutter app: OAuth 2.0 with PKCE, a loopback redirect and XOAUTH2](https://dev.to/maurizio_pizzolante_54c8b/outlookcom-imap-in-a-flutter-app-oauth-20-with-pkce-a-loopback-redirect-and-xoauth2-1nbn) — DEV #dart · 12 Dec 2026
+- [Flutter Image Optimization: Faster Loads](https://dev.to/uzairxdev/flutter-image-optimization-faster-loads-2mpp) — DEV #flutter · 13 Dec 2026
+- [Flutter OTA Update Tutorial (2026): Ship a Dart Fix Users See on the First Open](https://dev.to/overpush_dev/flutter-ota-update-tutorial-2026-ship-a-dart-fix-users-see-on-the-first-open-2fbb) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [My CAPT and CIPT Experience: Learning Mobile Security Through Real Assessments](https://dev.to/araizcorp/my-capt-and-cipt-experience-learning-mobile-security-through-real-assessments-3of2) — DEV #android · 12 Dec 2026
-- [Hentai-Park: A Cross-Platform Adult Content Client](https://dev.to/gittrending/hentai-park-a-cross-platform-adult-content-client-3lkg) — DEV #mobile · 12 Dec 2026
-- [My QR photo generator failed every long link in JavaScript. The Swift version passed them all](https://dev.to/christopher_yurg_1e5aa92f/my-qr-photo-generator-failed-every-long-link-in-javascript-the-swift-version-passed-them-all-3nfo) — DEV #ios · 12 Dec 2026
+- [A 4.7-star app and a 2.7-star week: what 300 store reviews say that the rating hides](https://dev.to/madae_studio/a-47-star-app-and-a-27-star-week-what-300-store-reviews-say-that-the-rating-hides-536) — DEV #android · 13 Dec 2026
+- [Microsoft To Do is retiring on June 30, 2027. Here's how I'd move my My Day routine](https://dev.to/khnh_l_940c2d537a13a8c3/microsoft-to-do-is-retiring-on-june-30-2027-heres-how-id-move-my-my-day-routine-3ooh) — DEV #mobile · 13 Dec 2026
+- [Apple Rejected Your WebView App? How to Fix Guideline 4.2](https://dev.to/vignesh_vignesh_6b46894db/apple-rejected-your-webview-app-how-to-fix-guideline-42-7pn) — DEV #ios · 13 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [GPT-6.3 Astra vs 6.2 Astra on an ad account review: we planted 13 problems in two fake accounts](https://dev.to/toffu_ai/gpt-63-astra-vs-62-astra-on-an-ad-account-review-we-planted-13-problems-in-two-fake-accounts-pdj) — DEV #ai · 13 Dec 2026
-- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — Simon Willison · 12 Dec 2026
+- [Deterministic Guardrails for Tool-Using Agents — and a Scanner for Post-Quantum Readiness](https://dev.to/conkachawda/deterministic-guardrails-for-tool-using-agents-and-a-scanner-for-post-quantum-readiness-6nc) — DEV #agents · 13 Dec 2026
+- [Building an Amazon AI operations workbench: four things to wire first, and what to keep human](https://dev.to/chenfeng_ai/building-an-amazon-ai-operations-workbench-four-things-to-wire-first-and-what-to-keep-human-24lf) — DEV #ai · 13 Dec 2026
 
 ### Community & Tools
 
