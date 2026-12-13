@@ -64,8 +64,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Migrating off Firebase Dynamic Links before 11 January 2027: an engineering checklist](https://dev.to/dashlink/migrating-off-firebase-dynamic-links-before-11-january-2027-an-engineering-checklist-1on5) — DEV #flutter · 13 Dec 2026
-- [sync_outbox: صندوق إرسال موثوق لتطبيقات Dart و Flutter التي تعمل دون اتصال](https://dev.to/abdeldjalilchougui/syncoutbox-sndwq-rsl-mwthwq-lttbyqt-dart-w-flutter-lty-tml-dwn-tsl-3k42) — DEV #dart · 12 Dec 2026
+- [We didn't beat Shorebird and OverPush on users. We beat them on your bill, and on assets.](https://dev.to/kiranbjm/we-didnt-beat-shorebird-and-overpush-on-users-we-beat-them-on-your-bill-and-on-assets-225c) — DEV #flutter · 13 Dec 2026
+- [Adding a SEPA payment QR code to PDF invoices in Flutter (EPC / GiroCode)](https://dev.to/circuittrace/adding-a-sepa-payment-qr-code-to-pdf-invoices-in-flutter-epc-girocode-k0o) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Your Free Apps Have Lodgers, and You Never Signed the Lease](https://dev.to/sergheipogor/your-free-apps-have-lodgers-and-you-never-signed-the-lease-1p20) — DEV #android · 13 Dec 2026
-- [Check a host's AI process CPU and memory from your phone: Resource Manager (read-only)](https://dev.to/hugo-lange/check-a-hosts-ai-process-cpu-and-memory-from-your-phone-resource-manager-read-only-5aa6) — DEV #mobile · 13 Dec 2026
-- [How do you record iOS bugs? The Simulator can record itself](https://dev.to/paste_ready_engineer/how-do-you-record-ios-bugs-the-simulator-can-record-itself-51g3) — DEV #ios · 13 Dec 2026
+- [How to Choose the Right Phone Case: Style, Protection and Everyday Use](https://dev.to/mobilearcadediss786/how-to-choose-the-right-phone-case-style-protection-and-everyday-use-2nhb) — DEV #mobile · 13 Dec 2026
+- [Managing Multiple Telegram Accounts on iPhone and iPad: Needs Reply, Keyword Alerts, and Scam Protection in ALinkgram](https://dev.to/alinkgram/managing-multiple-telegram-accounts-on-iphone-and-ipad-needs-reply-keyword-alerts-and-scam-1pjl) — DEV #ios · 13 Dec 2026
+- [Why is my app's rating prompt not getting ratings? How to fix it](https://dev.to/vidur_saini/why-is-my-apps-rating-prompt-not-getting-ratings-how-to-fix-it-3o8n) — DEV #android · 13 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Designing Reliable Agentic Systems: Why System Prompts Aren't Enough](https://dev.to/gins_cyriac/designing-reliable-agentic-systems-why-system-prompts-arent-enough-479i) — DEV #agents · 13 Dec 2026
-- [A scheduler for a bot that lives on your laptop: DST gaps, sleep, and not replaying 720 missed runs](https://dev.to/ale_ukr/a-scheduler-for-a-bot-that-lives-on-your-laptop-dst-gaps-sleep-and-not-replaying-720-missed-runs-b80) — DEV #ai · 13 Dec 2026
+- [The Best AI Developer Isn't the One Who Knows AI. It's the One Who Knows What to Automate. 🤖](https://dev.to/rithish_abinav_3ee1972297/the-best-ai-developer-isnt-the-one-who-knows-ai-its-the-one-who-knows-what-to-automate-1ofd) — DEV #ai · 13 Dec 2026
+- [Do you feel that with opus 5.5 high + effort, finishing simple feature becomes endless? It finds and suggests millions of micro edge cases to handle or micro features to add! And all of this with extremely complex english))](https://dev.to/haikasatryan/do-you-feel-that-with-opus-55-high-effort-finishing-simple-feature-becomes-endless-it-finds-jh1) — DEV #claude · 13 Dec 2026
 
 ### Community & Tools
 
