@@ -74,9 +74,9 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [No Accessibility Hacks: How We Patched AOSP 15 InputDispatcher (CodexTouchGuard) for Safe Background Virtual Display Automation](https://dev.to/_744916e3b59240015446c/no-accessibility-hacks-how-we-patched-aosp-15-inputdispatcher-codextouchguard-for-safe-5bhn) — DEV #android · 14 Dec 2026
-- [Check App Store keyword difficulty for free with the iTunes Search API](https://dev.to/kyung_shikmin_357d21bac5/check-app-store-keyword-difficulty-for-free-with-the-itunes-search-api-b81) — DEV #ios · 14 Dec 2026
-- [Use Antigravity, Claude Code and Codex remotely from your phone: why TaroBird is the self-hosted choice](https://dev.to/hugo-lange/use-antigravity-claude-code-and-codex-remotely-from-your-phone-why-tarobird-is-the-self-hosted-1bbp) — DEV #mobile · 14 Dec 2026
+- [TestFlight or Google Play closed testing: which test track to use, and when](https://dev.to/sophie_fa_6ed935b0601d76/testflight-or-google-play-closed-testing-which-test-track-to-use-and-when-ha2) — DEV #android · 14 Dec 2026
+- [Truck Booking App Development: A Complete Guide 2027](https://dev.to/iampandey/truck-booking-app-development-a-complete-guide-2027-29ei) — DEV #mobile · 14 Dec 2026
+- [Open-Sourcing 7,298 Illustrated IELTS Words (CC BY 4.0) & Shipping Ciguang iOS v1.2.5 in 5 Languages](https://dev.to/ciguang_app/open-sourcing-7298-illustrated-ielts-words-cc-by-40-shipping-ciguang-ios-v125-in-5-languages-54f6) — DEV #ios · 14 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Preventing Schema Drift in FastAPI and Pydantic by Disabling Implicit Type Coercion](https://dev.to/toai/preventing-schema-drift-in-fastapi-and-pydantic-by-disabling-implicit-type-coercion-3fjp) — DEV #ai · 14 Dec 2026
-- [Debugging Claude Code "Region Not Supported", Stripe Declines, and WebRTC Leaks (Free Checker + Zero-Dep CLI)](https://dev.to/fusae57/debugging-claude-code-region-not-supported-stripe-declines-and-webrtc-leaks-free-checker--1p3p) — DEV #claude · 14 Dec 2026
+- [Estimate LLM API spend bands before you fund another workflow pilot](https://dev.to/rajiv_gupta_00c1f07d3c79b/estimate-llm-api-spend-bands-before-you-fund-another-workflow-pilot-c67) — DEV #ai · 14 Dec 2026
+- [I cannot post in my own product, and that is the product](https://dev.to/amit2403/i-cannot-post-in-my-own-product-and-that-is-the-product-356n) — DEV #agents · 14 Dec 2026
 
 ### Community & Tools
 
