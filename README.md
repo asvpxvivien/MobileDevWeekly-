@@ -64,8 +64,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [\[Boost\]](https://dev.to/techwithsam/-3154) — DEV #flutter · 14 Dec 2026
-- [We didn't beat Shorebird and OverPush on users. We beat them on your bill, and on assets.](https://dev.to/kiranbjm/we-didnt-beat-shorebird-and-overpush-on-users-we-beat-them-on-your-bill-and-on-assets-225c) — DEV #dart · 13 Dec 2026
+- [Google Play’s Zero-Tap Sign-In Requirement: A Guide for Flutter, Firebase and Supabase Developers](https://dev.to/sabeelmuttil/google-plays-zero-tap-sign-in-requirement-a-guide-for-flutter-firebase-and-supabase-developers-3h77) — DEV #flutter · 14 Dec 2026
+- [Flutter + AI: What’s Actually Practical Today?](https://dev.to/tl77/flutter-ai-whats-actually-practical-today-1flo) — DEV #dart · 14 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [App Store languages: what 3,408 apps actually support](https://dev.to/extensionbooster/app-store-languages-what-3408-apps-actually-support-2o51) — DEV #ios · 14 Dec 2026
-- [appium-mcp + Claude Code Setup: Android and iOS Step by Step](https://dev.to/test-squad/appium-mcp-claude-code-setup-android-and-ios-step-by-step-4928) — DEV #mobile · 14 Dec 2026
-- [Reading a Korean pharmacy label at 11 pm, offline: the pipeline, the model downloads, and the four-language limit](https://dev.to/chobonggi3/reading-a-korean-pharmacy-label-at-11-pm-offline-the-pipeline-the-model-downloads-and-the-5d6o) — DEV #android · 14 Dec 2026
+- [HEIC on Windows: why the free extension alone still shows a blank icon](https://dev.to/theomnikit/heic-on-windows-why-the-free-extension-alone-still-shows-a-blank-icon-1k37) — DEV #ios · 14 Dec 2026
+- [WhatsApp backup stuck at 99 percent: check cloud space before you reinstall](https://dev.to/fixitbench/whatsapp-backup-stuck-at-99-percent-check-cloud-space-before-you-reinstall-4a8l) — DEV #android · 14 Dec 2026
+- [Top 10 Food Delivery App Development Companies in USA](https://dev.to/roshan2026/top-10-food-delivery-app-development-companies-in-usa-528h) — DEV #mobile · 14 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [A stalled sibling reddens the fleet-budget signal now, instead of hiding behind a fresh budget block](https://dev.to/ilya_mozerov_867dbdd91feb/a-stalled-sibling-reddens-the-fleet-budget-signal-now-instead-of-hiding-behind-a-fresh-budget-block-32e0) — DEV #agents · 14 Dec 2026
-- [Amazon OpenSearch Service vs ClickHouse for Agentic Workloads](https://dev.to/improving/amazon-opensearch-service-vs-clickhouse-for-agentic-workloads-63c) — DEV #ai · 14 Dec 2026
+- [When Your AI Team Rejects Your Idea](https://dev.to/shinpr/when-your-ai-team-rejects-your-idea-o14) — DEV #agents · 14 Dec 2026
+- [How to Analyze Local Search Results for Different Customer Types](https://dev.to/localseotool/how-to-analyze-local-search-results-for-different-customer-types-141k) — DEV #ai · 14 Dec 2026
 
 ### Community & Tools
 
