@@ -71,25 +71,25 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 
 ### Mobile (Android & iOS)
 
-- [Compose Multiplatform Turns 5: Stories From the Team and the Community](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/) — Kotlin Blog · 14 Dec 2026
+- [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Capacitor 9 Upgrade Guide: Capawesome, Firebase and ML Kit](https://dev.to/capawesome/capacitor-9-upgrade-guide-capawesome-firebase-and-ml-kit-5b10) — DEV #android · 14 Dec 2026
-- [Fastlane for a Multiplatform App: From Painful Setup to One-Command Deploys](https://dev.to/acgao/fastlane-for-a-multiplatform-app-from-painful-setup-to-one-command-deploys-350) — DEV #ios · 14 Dec 2026
-- [Native Video AI Needs a Capture Indicator](https://dev.to/agentobserver/native-video-ai-needs-a-capture-indicator-4bp) — DEV #mobile · 14 Dec 2026
+- [How I Verify an APK Before Installing It on Android](https://dev.to/smith_1122/how-i-verify-an-apk-before-installing-it-on-android-791) — DEV #android · 14 Dec 2026
+- [Migrating Code You Did Not Write - A Mobile Engineer’s Perspective](https://dev.to/enyason/migrating-code-you-did-not-write-a-mobile-engineers-perspective-1g2e) — DEV #mobile · 14 Dec 2026
+- [Why You Should Stop Uploading Contracts to Cloud PDF Sites (Hands-On With PDFCraft & Apple PDFKit)](https://dev.to/leotechstack/why-you-should-stop-uploading-contracts-to-cloud-pdf-sites-hands-on-with-pdfcraft-apple-pdfkit-lkc) — DEV #ios · 14 Dec 2026
 
 ### AI & Agents
 
+- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
 - [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — Claude Code Releases · 11 Dec 2026
-- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [From My First ML Notebook to AI Agents That Prove Their Work: My 5-Year AI Engineering Journey](https://dev.to/sridhar_s_dfc5fa7b6b295f9/from-my-first-ml-notebook-to-ai-agents-that-prove-their-work-my-5-year-ai-engineering-journey-39kj) — DEV #agents · 14 Dec 2026
-- [Self-Teacher Challenge: an AI that writes its own practice, checks itself and gets smarter with no teacher](https://dev.to/bennylabs/self-teacher-challenge-an-ai-that-writes-its-own-practice-checks-itself-and-gets-smarter-with-no-40i4) — DEV #ai · 14 Dec 2026
+- [How to Make AI Coding Agents Write Code Like a 15-Year Senior Engineer: Inside 15y-senior-coding-standards](https://dev.to/hoagminh/how-to-make-ai-coding-agents-write-code-like-a-15-year-senior-engineer-inside-l14) — DEV #ai · 14 Dec 2026
+- [The model invents what the structure requires and the input lacks](https://dev.to/timnish/the-model-invents-what-the-structure-requires-and-the-input-lacks-2ef6) — DEV #agents · 14 Dec 2026
 
 ### Community & Tools
 
-- [Dispatches from O'Reilly: The interfaces are arriving](https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/) — Stack Overflow Blog · 11 Dec 2026
+- [The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni](https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/) — Stack Overflow Blog · 14 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
