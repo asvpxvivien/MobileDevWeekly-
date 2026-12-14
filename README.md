@@ -64,28 +64,28 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Ship the fix. Then make sure it lands: critical patches, feature flags and more for Flutter code push](https://dev.to/kiranbjm/ship-the-fix-then-make-sure-it-lands-critical-patches-feature-flags-and-more-for-flutter-code-5ff2) — DEV #flutter · 14 Dec 2026
-- [Flutter + AI: What’s Actually Practical Today?](https://dev.to/tl77/flutter-ai-whats-actually-practical-today-1flo) — DEV #dart · 14 Dec 2026
+- [What I learned building a phone price site for Pakistan](https://dev.to/shamstechpk/what-i-learned-building-a-phone-price-site-for-pakistan-9f6) — DEV #flutter · 14 Dec 2026
+- [Stop Building Shimmer Skeletons from Scratch in Flutter 🚀](https://dev.to/shoeb_shaikh_600b90cda36d/stop-building-shimmer-skeletons-from-scratch-in-flutter-4532) — DEV #dart · 14 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [Migrate your current users to a new app with App Replacement](https://developer.apple.com/news/migrate-users-with-app-replacement) — Apple Developer News · 14 Dec 2026
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
-- [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [How I Verify an APK Before Installing It on Android](https://dev.to/smith_1122/how-i-verify-an-apk-before-installing-it-on-android-791) — DEV #android · 14 Dec 2026
-- [Migrating Code You Did Not Write - A Mobile Engineer’s Perspective](https://dev.to/enyason/migrating-code-you-did-not-write-a-mobile-engineers-perspective-1g2e) — DEV #mobile · 14 Dec 2026
-- [Why You Should Stop Uploading Contracts to Cloud PDF Sites (Hands-On With PDFCraft & Apple PDFKit)](https://dev.to/leotechstack/why-you-should-stop-uploading-contracts-to-cloud-pdf-sites-hands-on-with-pdfcraft-apple-pdfkit-lkc) — DEV #ios · 14 Dec 2026
+- [Recording takes 5 minutes, editing takes the evening: what we built to fix that](https://dev.to/tech_weu_faf5eb5068fe9fff/recording-takes-5-minutes-editing-takes-the-evening-what-we-built-to-fix-that-53k0) — DEV #mobile · 14 Dec 2026
+- [What I learned building a daily sports trivia game on my own](https://dev.to/arvinsoltanimotlagh/what-i-learned-building-a-daily-sports-trivia-game-on-my-own-2l22) — DEV #ios · 14 Dec 2026
+- [SoifGo: Turn Your Android Phone into a Platform for Custom HTML Tools and IoT](https://dev.to/saeid_moghadam/soifgo-turn-your-android-phone-into-a-platform-for-custom-html-tools-and-iot-250p) — DEV #android · 14 Dec 2026
 
 ### AI & Agents
 
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
-- [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — Claude Code Releases · 11 Dec 2026
+- [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — Claude Code Releases · 14 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [How to Make AI Coding Agents Write Code Like a 15-Year Senior Engineer: Inside 15y-senior-coding-standards](https://dev.to/hoagminh/how-to-make-ai-coding-agents-write-code-like-a-15-year-senior-engineer-inside-l14) — DEV #ai · 14 Dec 2026
-- [The model invents what the structure requires and the input lacks](https://dev.to/timnish/the-model-invents-what-the-structure-requires-and-the-input-lacks-2ef6) — DEV #agents · 14 Dec 2026
+- [South Korea Launches Free AI for All Assistants From SK Telecom KT and Kakao](https://dev.to/yanming_liu_e0e17dd6bf1be/south-korea-launches-free-ai-for-all-assistants-from-sk-telecom-kt-and-kakao-4mm6) — DEV #ai · 14 Dec 2026
+- [Your email asks for a retainer. The owner has not seen one result yet.](https://dev.to/nurmusan/your-email-asks-for-a-retainer-the-owner-has-not-seen-one-result-yet-568h) — DEV #agents · 14 Dec 2026
 
 ### Community & Tools
 
