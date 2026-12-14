@@ -64,8 +64,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Shipping a Branded Smart Camera App: Full In-House vs. White-Label vs. Flutter SDK](https://dev.to/clovin/shipping-a-branded-smart-camera-app-full-in-house-vs-white-label-vs-flutter-sdk-1mki) — DEV #flutter · 13 Dec 2026
-- [Adding a SEPA payment QR code to PDF invoices in Flutter (EPC / GiroCode)](https://dev.to/circuittrace/adding-a-sepa-payment-qr-code-to-pdf-invoices-in-flutter-epc-girocode-k0o) — DEV #dart · 12 Dec 2026
+- [Dart Records and Patterns: Cleaner Code](https://dev.to/uzairxdev/dart-records-and-patterns-cleaner-code-46g1) — DEV #flutter · 14 Dec 2026
+- [End-to-end encrypted sync without user accounts: a pairing code, AES-GCM and last-write-wins in Flutter](https://dev.to/circuittrace/end-to-end-encrypted-sync-without-user-accounts-a-pairing-code-aes-gcm-and-last-write-wins-in-5hbe) — DEV #dart · 12 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Control Claude Code from phone open source: why TaroBird is a strong self-hosted choice](https://dev.to/hugo-lange/control-claude-code-from-phone-open-source-why-tarobird-is-a-strong-self-hosted-choice-5d60) — DEV #mobile · 14 Dec 2026
-- [App Store Promo Codes for a Lovable App: Offer Codes Since March 2026](https://dev.to/batmanofweb/app-store-promo-codes-for-a-lovable-app-offer-codes-since-march-2026-49p2) — DEV #ios · 13 Dec 2026
-- [AI Agent Context: Why Request Structure Matters](https://dev.to/__013f9fb3e56/ai-agent-context-why-request-structure-matters-1lfd) — DEV #android · 13 Dec 2026
+- [No Accessibility Hacks: How We Patched AOSP 15 InputDispatcher (CodexTouchGuard) for Safe Background Virtual Display Automation](https://dev.to/_744916e3b59240015446c/no-accessibility-hacks-how-we-patched-aosp-15-inputdispatcher-codextouchguard-for-safe-5bhn) — DEV #android · 14 Dec 2026
+- [Check App Store keyword difficulty for free with the iTunes Search API](https://dev.to/kyung_shikmin_357d21bac5/check-app-store-keyword-difficulty-for-free-with-the-itunes-search-api-b81) — DEV #ios · 14 Dec 2026
+- [Use Antigravity, Claude Code and Codex remotely from your phone: why TaroBird is the self-hosted choice](https://dev.to/hugo-lange/use-antigravity-claude-code-and-codex-remotely-from-your-phone-why-tarobird-is-the-self-hosted-1bbp) — DEV #mobile · 14 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Hindsight's Learning Memory Layer: How Agent Memory Systems Move Beyond RAG to Persistent Skill Accumulation](https://dev.to/mech_app_ai/hindsights-learning-memory-layer-how-agent-memory-systems-move-beyond-rag-to-persistent-skill-bj7) — DEV #ai · 14 Dec 2026
-- [One MCP Endpoint, Zero Agent Credentials: How AgentCore Gateway Routes 3LO, 2LO, and IAM Auth](https://dev.to/mech_app_ai/one-mcp-endpoint-zero-agent-credentials-how-agentcore-gateway-routes-3lo-2lo-and-iam-auth-4n0j) — DEV #agents · 14 Dec 2026
+- [Preventing Schema Drift in FastAPI and Pydantic by Disabling Implicit Type Coercion](https://dev.to/toai/preventing-schema-drift-in-fastapi-and-pydantic-by-disabling-implicit-type-coercion-3fjp) — DEV #ai · 14 Dec 2026
+- [Debugging Claude Code "Region Not Supported", Stripe Declines, and WebRTC Leaks (Free Checker + Zero-Dep CLI)](https://dev.to/fusae57/debugging-claude-code-region-not-supported-stripe-declines-and-webrtc-leaks-free-checker--1p3p) — DEV #claude · 14 Dec 2026
 
 ### Community & Tools
 
