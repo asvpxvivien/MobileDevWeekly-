@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 13 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 14 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -74,9 +74,9 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [Niche of the Week: Photo editors apps](https://dev.to/nichenestapp/niche-of-the-week-photo-editors-apps-10d9) — DEV #mobile · 13 Dec 2026
-- [An Android App Link opened the browser. Check these three things in order.](https://dev.to/owenscott/an-android-app-link-opened-the-browser-check-these-three-things-in-order-40pi) — DEV #android · 13 Dec 2026
-- [Managing Multiple Telegram Accounts on iPhone and iPad: Needs Reply, Keyword Alerts, and Scam Protection in ALinkgram](https://dev.to/alinkgram/managing-multiple-telegram-accounts-on-iphone-and-ipad-needs-reply-keyword-alerts-and-scam-1pjl) — DEV #ios · 13 Dec 2026
+- [Control Claude Code from phone open source: why TaroBird is a strong self-hosted choice](https://dev.to/hugo-lange/control-claude-code-from-phone-open-source-why-tarobird-is-a-strong-self-hosted-choice-5d60) — DEV #mobile · 14 Dec 2026
+- [App Store Promo Codes for a Lovable App: Offer Codes Since March 2026](https://dev.to/batmanofweb/app-store-promo-codes-for-a-lovable-app-offer-codes-since-march-2026-49p2) — DEV #ios · 13 Dec 2026
+- [AI Agent Context: Why Request Structure Matters](https://dev.to/__013f9fb3e56/ai-agent-context-why-request-structure-matters-1lfd) — DEV #android · 13 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 13 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Why use many token when few do trick: caveman makes your coding agent say less and read less](https://dev.to/ryan2027/why-use-many-token-when-few-do-trick-caveman-makes-your-coding-agent-say-less-and-read-less-2okf) — DEV #ai · 13 Dec 2026
-- [Why my AI game coach kept contradicting the scoreboard (and the 5-line fix)](https://dev.to/chadtdyar/why-my-ai-game-coach-kept-contradicting-the-scoreboard-and-the-5-line-fix-26nb) — DEV #agents · 13 Dec 2026
+- [Hindsight's Learning Memory Layer: How Agent Memory Systems Move Beyond RAG to Persistent Skill Accumulation](https://dev.to/mech_app_ai/hindsights-learning-memory-layer-how-agent-memory-systems-move-beyond-rag-to-persistent-skill-bj7) — DEV #ai · 14 Dec 2026
+- [One MCP Endpoint, Zero Agent Credentials: How AgentCore Gateway Routes 3LO, 2LO, and IAM Auth](https://dev.to/mech_app_ai/one-mcp-endpoint-zero-agent-credentials-how-agentcore-gateway-routes-3lo-2lo-and-iam-auth-4n0j) — DEV #agents · 14 Dec 2026
 
 ### Community & Tools
 
