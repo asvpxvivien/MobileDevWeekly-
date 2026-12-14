@@ -64,7 +64,7 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Why We Built a Self-Hosted eCommerce Stack with Next.js, Fastify, Redis & Flutter (Instead of Monolithic PHP](https://dev.to/riaj53/why-we-built-a-self-hosted-ecommerce-stack-with-nextjs-fastify-redis-flutter-instead-of-50a7) — DEV #flutter · 14 Dec 2026
+- [Ship the fix. Then make sure it lands: critical patches, feature flags and more for Flutter code push](https://dev.to/kiranbjm/ship-the-fix-then-make-sure-it-lands-critical-patches-feature-flags-and-more-for-flutter-code-5ff2) — DEV #flutter · 14 Dec 2026
 - [Flutter + AI: What’s Actually Practical Today?](https://dev.to/tl77/flutter-ai-whats-actually-practical-today-1flo) — DEV #dart · 14 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
@@ -74,9 +74,9 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Compose Multiplatform Turns 5: Stories From the Team and the Community](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [🚀 Kotlin Coroutines Explained: Why Every Android Developer Should Learn Them](https://dev.to/sonu-kumar-singh-28/kotlin-coroutines-explained-why-every-android-developer-should-learn-them-3l3o) — DEV #android · 14 Dec 2026
-- [I built an iOS app just to get photos off a keychain camera](https://dev.to/rfoel/i-built-an-ios-app-just-to-get-photos-off-a-keychain-camera-2k5o) — DEV #ios · 14 Dec 2026
-- [Not just offline: how Covatom reaches family in another city over Nostr](https://dev.to/chalidade/not-just-offline-how-covatom-reaches-family-in-another-city-over-nostr-4815) — DEV #mobile · 14 Dec 2026
+- [Capacitor 9 Upgrade Guide: Capawesome, Firebase and ML Kit](https://dev.to/capawesome/capacitor-9-upgrade-guide-capawesome-firebase-and-ml-kit-5b10) — DEV #android · 14 Dec 2026
+- [Fastlane for a Multiplatform App: From Painful Setup to One-Command Deploys](https://dev.to/acgao/fastlane-for-a-multiplatform-app-from-painful-setup-to-one-command-deploys-350) — DEV #ios · 14 Dec 2026
+- [Native Video AI Needs a Capture Indicator](https://dev.to/agentobserver/native-video-ai-needs-a-capture-indicator-4bp) — DEV #mobile · 14 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Top AI Workforce Trends of 2026: Why Companies Are Training Teams, Not Merely Hiring Experts](https://dev.to/denissalatin/top-ai-workforce-trends-of-2026-why-companies-are-training-teams-not-merely-hiring-experts-4k5h) — DEV #ai · 14 Dec 2026
-- [DeepSeek atualiza o V4.1 Flash com foco em agentes e uso do computador](https://dev.to/guiadeti/deepseek-atualiza-o-v41-flash-com-foco-em-agentes-e-uso-do-computador-2i28) — DEV #claude · 14 Dec 2026
+- [From My First ML Notebook to AI Agents That Prove Their Work: My 5-Year AI Engineering Journey](https://dev.to/sridhar_s_dfc5fa7b6b295f9/from-my-first-ml-notebook-to-ai-agents-that-prove-their-work-my-5-year-ai-engineering-journey-39kj) — DEV #agents · 14 Dec 2026
+- [Self-Teacher Challenge: an AI that writes its own practice, checks itself and gets smarter with no teacher](https://dev.to/bennylabs/self-teacher-challenge-an-ai-that-writes-its-own-practice-checks-itself-and-gets-smarter-with-no-40i4) — DEV #ai · 14 Dec 2026
 
 ### Community & Tools
 
