@@ -64,19 +64,19 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Google Play’s Zero-Tap Sign-In Requirement: A Guide for Flutter, Firebase and Supabase Developers](https://dev.to/sabeelmuttil/google-plays-zero-tap-sign-in-requirement-a-guide-for-flutter-firebase-and-supabase-developers-3h77) — DEV #flutter · 14 Dec 2026
+- [Why We Built a Self-Hosted eCommerce Stack with Next.js, Fastify, Redis & Flutter (Instead of Monolithic PHP](https://dev.to/riaj53/why-we-built-a-self-hosted-ecommerce-stack-with-nextjs-fastify-redis-flutter-instead-of-50a7) — DEV #flutter · 14 Dec 2026
 - [Flutter + AI: What’s Actually Practical Today?](https://dev.to/tl77/flutter-ai-whats-actually-practical-today-1flo) — DEV #dart · 14 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
-- [Messaging in Microservices: A Beginner’s Guide to Apache Kafka](https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/) — Kotlin Blog · 10 Dec 2026
+- [Compose Multiplatform Turns 5: Stories From the Team and the Community](https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
 - [Hello Developer: December 2026](https://developer.apple.com/news/?id=z7a901rb) — Apple Developer News · 8 Dec 2026
-- [HEIC on Windows: why the free extension alone still shows a blank icon](https://dev.to/theomnikit/heic-on-windows-why-the-free-extension-alone-still-shows-a-blank-icon-1k37) — DEV #ios · 14 Dec 2026
-- [WhatsApp backup stuck at 99 percent: check cloud space before you reinstall](https://dev.to/fixitbench/whatsapp-backup-stuck-at-99-percent-check-cloud-space-before-you-reinstall-4a8l) — DEV #android · 14 Dec 2026
-- [Top 10 Food Delivery App Development Companies in USA](https://dev.to/roshan2026/top-10-food-delivery-app-development-companies-in-usa-528h) — DEV #mobile · 14 Dec 2026
+- [🚀 Kotlin Coroutines Explained: Why Every Android Developer Should Learn Them](https://dev.to/sonu-kumar-singh-28/kotlin-coroutines-explained-why-every-android-developer-should-learn-them-3l3o) — DEV #android · 14 Dec 2026
+- [I built an iOS app just to get photos off a keychain camera](https://dev.to/rfoel/i-built-an-ios-app-just-to-get-photos-off-a-keychain-camera-2k5o) — DEV #ios · 14 Dec 2026
+- [Not just offline: how Covatom reaches family in another city over Nostr](https://dev.to/chalidade/not-just-offline-how-covatom-reaches-family-in-another-city-over-nostr-4815) — DEV #mobile · 14 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 14 December 2026 · [Browse the full archive →](news/R
 - [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI News · 11 Dec 2026
 - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) — Hugging Face Blog · 11 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [When Your AI Team Rejects Your Idea](https://dev.to/shinpr/when-your-ai-team-rejects-your-idea-o14) — DEV #agents · 14 Dec 2026
-- [How to Analyze Local Search Results for Different Customer Types](https://dev.to/localseotool/how-to-analyze-local-search-results-for-different-customer-types-141k) — DEV #ai · 14 Dec 2026
+- [Top AI Workforce Trends of 2026: Why Companies Are Training Teams, Not Merely Hiring Experts](https://dev.to/denissalatin/top-ai-workforce-trends-of-2026-why-companies-are-training-teams-not-merely-hiring-experts-4k5h) — DEV #ai · 14 Dec 2026
+- [DeepSeek atualiza o V4.1 Flash com foco em agentes e uso do computador](https://dev.to/guiadeti/deepseek-atualiza-o-v41-flash-com-foco-em-agentes-e-uso-do-computador-2i28) — DEV #claude · 14 Dec 2026
 
 ### Community & Tools
 
