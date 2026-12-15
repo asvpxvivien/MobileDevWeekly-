@@ -62,21 +62,21 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
+- [3.14.4](https://github.com/dart-lang/sdk/releases/tag/3.14.4) — Dart SDK Releases · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [What It Really Takes to Build a Website or App for a Small Business in India](https://dev.to/kartiksabale/what-it-really-takes-to-build-a-website-or-app-for-a-small-business-in-india-1mca) — DEV #flutter · 15 Dec 2026
-- [What a Flutter App Costs in 2026](https://dev.to/puneetpalarneja/what-a-flutter-app-costs-in-2026-4kkf) — DEV #dart · 14 Dec 2026
+- [Building a 200-Screen Dual-Platform Banking & Crypto Trading UI System in Flutter 3.x and React](https://dev.to/ndroidhub/building-a-200-screen-dual-platform-banking-crypto-trading-ui-system-in-flutter-3x-and-react-4hjc) — DEV #flutter · 15 Dec 2026
+- [Building a one-attempt exam app with Flutter and Firestore](https://dev.to/plain_pixel_6829aa83604/building-a-one-attempt-exam-app-with-flutter-and-firestore-45i8) — DEV #dart · 14 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
-- [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Scale your subscriptions with Group Purchases](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) — Apple Developer News · 14 Dec 2026
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
-- [Bluetooth earbuds keep connecting to the wrong phone or laptop: stop the stealing](https://dev.to/fixitbench/bluetooth-earbuds-keep-connecting-to-the-wrong-phone-or-laptop-stop-the-stealing-3mkn) — DEV #android · 15 Dec 2026
-- [Hands-On Teardown: Offline Field Punch Lists, PencilKit Photo Markup, and Client-Signed PDFs in SiteProof on iOS](https://dev.to/leotechstack/hands-on-teardown-offline-field-punch-lists-pencilkit-photo-markup-and-client-signed-pdfs-in-9o7) — DEV #ios · 15 Dec 2026
-- [Server-Driven UI](https://dev.to/godofgeeks/server-driven-ui-12h7) — DEV #mobile · 15 Dec 2026
+- [An exam countdown in an Arabic RTL interface](https://dev.to/elsaeed_hmd/an-exam-countdown-in-an-arabic-rtl-interface-ap5) — DEV #mobile · 15 Dec 2026
+- [Talking to Claude Code by voice from my iPhone](https://dev.to/ronalddev/talking-to-claude-code-by-voice-from-my-iphone-o7p) — DEV #ios · 15 Dec 2026
+- [I built Afterglow, a personal media player for your own sources](https://dev.to/deadshiftdev/i-built-afterglow-a-personal-media-player-for-your-own-sources-3im6) — DEV #android · 15 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
 - [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — Claude Code Releases · 14 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [AI Can Write Code. Can Your Portfolio Prove You Understand it?](https://dev.to/zoneitsolutions/ai-can-write-code-can-your-portfolio-prove-you-understand-it-30g1) — DEV #ai · 15 Dec 2026
-- [Claude Skills halten sich nicht an Regeln? Mit API-Tests die Einhaltung erzwingen](https://dev.to/emree_demir/claude-skills-halten-sich-nicht-an-regeln-mit-api-tests-die-einhaltung-erzwingen-3cl4) — DEV #agents · 15 Dec 2026
+- [Teaching a graph to read the news in order: what I learned building on SelfGraph](https://dev.to/__official__1/teaching-a-graph-to-read-the-news-in-order-what-i-learned-building-on-selfgraph-3984) — DEV #ai · 15 Dec 2026
+- [Step 13: A warning is a green light](https://dev.to/lbdremy/step-13-a-warning-is-a-green-light-1h9b) — DEV #agents · 15 Dec 2026
 
 ### Community & Tools
 
-- [The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni](https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/) — Stack Overflow Blog · 14 Dec 2026
+- [Data is a civil liberties issue](https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/) — Stack Overflow Blog · 15 Dec 2026
 - [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
 <!-- NEWS-END -->
 
