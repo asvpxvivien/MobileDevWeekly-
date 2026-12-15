@@ -74,9 +74,9 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [Scale your subscriptions with Group Purchases](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) — Apple Developer News · 14 Dec 2026
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
-- [Why Cold App Store Links Convert at 0% (and How We Built a 3-Second Web Hook + Offline Lunar-Leap Engine for Daoyou v1.0.3)](https://dev.to/ze_zhang_d4b657537c324dd8/why-cold-app-store-links-convert-at-0-and-how-we-built-a-3-second-web-hook-offline-lunar-leap-5fab) — DEV #ios · 15 Dec 2026
-- [Samsung phone hot while charging: change the setup before you blame the battery](https://dev.to/fixitbench/samsung-phone-hot-while-charging-change-the-setup-before-you-blame-the-battery-4g5d) — DEV #android · 15 Dec 2026
-- [Panam: Building a Local-First Personal Finance Tracker](https://dev.to/nikhil-d-crypto/panam-building-a-local-first-personal-finance-tracker-4154) — DEV #mobile · 15 Dec 2026
+- [Mobile Payments, Part 4 of 4: Designing Checkout for the Day Everything Goes Wrong](https://dev.to/mohitkoley/mobile-payments-part-4-of-4-designing-checkout-for-the-day-everything-goes-wrong-44h7) — DEV #android · 15 Dec 2026
+- [Claude Code on Linux driving a cloud iPhone simulator: the call trace and two misses](https://dev.to/mobilebox/claude-code-on-linux-driving-a-cloud-iphone-simulator-the-call-trace-and-two-misses-2888) — DEV #mobile · 15 Dec 2026
+- [Track App Store top grossing charts by category (iPhone, iPad, Mac) into a spreadsheet](https://dev.to/scrapecapy/track-app-store-top-grossing-charts-by-category-iphone-ipad-mac-into-a-spreadsheet-19e) — DEV #ios · 15 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
 - [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — Claude Code Releases · 14 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Run Claude Code and Codex Together in Orca with Git Worktrees](https://dev.to/buluo/run-claude-code-and-codex-together-in-orca-with-git-worktrees-2p70) — DEV #ai · 15 Dec 2026
-- [How to Start Vibe Coding: The Roadmap Nobody Gave You](https://dev.to/jennyouyang/how-to-start-vibe-coding-the-roadmap-nobody-gave-you-59hp) — DEV #claude · 15 Dec 2026
+- [How to turn one photo into a cartoon version of yourself](https://dev.to/daviddeng/how-to-turn-one-photo-into-a-cartoon-version-of-yourself-50am) — DEV #ai · 15 Dec 2026
+- [Memory APIs for Support Bots Picking Up Unresolved Tickets Across Chats: Integration Effort and Running Costs](https://dev.to/memtensor/memory-apis-for-support-bots-picking-up-unresolved-tickets-across-chats-integration-effort-and-i48) — DEV #agents · 15 Dec 2026
 
 ### Community & Tools
 
