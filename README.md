@@ -64,8 +64,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [What I learned building a phone price site for Pakistan](https://dev.to/shamstechpk/what-i-learned-building-a-phone-price-site-for-pakistan-9f6) — DEV #flutter · 14 Dec 2026
-- [Stop Building Shimmer Skeletons from Scratch in Flutter 🚀](https://dev.to/shoeb_shaikh_600b90cda36d/stop-building-shimmer-skeletons-from-scratch-in-flutter-4532) — DEV #dart · 14 Dec 2026
+- [Flutter Golden Tests: Catch UI Changes](https://dev.to/uzairxdev/flutter-golden-tests-catch-ui-changes-165k) — DEV #flutter · 15 Dec 2026
+- [How to Add Real-Time Beauty Filters in Flutter (Face Filter SDK Tutorial)](https://dev.to/pachoolo/how-to-add-real-time-beauty-filters-in-flutter-face-filter-sdk-tutorial-2ajd) — DEV #dart · 14 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 - [From Classroom to App Store: The Story Behind SHOT Pattern](https://verygood.ventures/blog/eric-duffett-shot-pattern-from-classroom-to-app-store/) — Very Good Ventures · 10 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [Scale your subscriptions with Group Purchases](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) — Apple Developer News · 14 Dec 2026
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
-- [Why Mobile Sci-Fi 4X Games Don't Need 2 GB or Pop-Up Ads: Building a 14.2 MB 3D Space Strategy Game in OpenGL ES 3.0](https://dev.to/navula_llc_cf798752300cfa/why-mobile-sci-fi-4x-games-dont-need-2-gb-or-pop-up-ads-building-a-142-mb-3d-space-strategy-game-27ki) — DEV #android · 15 Dec 2026
-- [How InkFolio, an AI handwritten notes app for iPad, uses CloudHike as its backend](https://dev.to/cloudhike/how-inkfolio-an-ai-handwritten-notes-app-for-ipad-uses-cloudhike-as-its-backend-j24) — DEV #ios · 14 Dec 2026
-- [Recording takes 5 minutes, editing takes the evening: what we built to fix that](https://dev.to/tech_weu_faf5eb5068fe9fff/recording-takes-5-minutes-editing-takes-the-evening-what-we-built-to-fix-that-53k0) — DEV #mobile · 14 Dec 2026
+- [Google Play Closed Testing Requirements: 12 Testers, 14 Days & Production Access](https://dev.to/trlabs/google-play-closed-testing-requirements-12-testers-14-days-production-access-n9p) — DEV #android · 15 Dec 2026
+- [Server-Driven UI](https://dev.to/godofgeeks/server-driven-ui-12h7) — DEV #mobile · 15 Dec 2026
+- [From Empty Xcode Project to TestFlight with Claude Code and Codex: My 8-Step Mac Workflow for Shipping a SwiftUI App (2026)](https://dev.to/jeff_feldman_7ab3898/from-empty-xcode-project-to-testflight-with-claude-code-and-codex-my-8-step-mac-workflow-for-5bcp) — DEV #ios · 15 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
 - [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — Claude Code Releases · 14 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [AI News Dec 15: Speed Sold by the Hour, Understanding Sold Separately](https://dev.to/trillioniar_s_14a3c313e14/ai-news-dec-15-speed-sold-by-the-hour-understanding-sold-separately-30m6) — DEV #ai · 15 Dec 2026
-- [A plant that yielded still lost wakes: count the starts that have no yield of their own](https://dev.to/ilya_mozerov_867dbdd91feb/a-plant-that-yielded-still-lost-wakes-count-the-starts-that-have-no-yield-of-their-own-4427) — DEV #agents · 15 Dec 2026
+- [Oracle afirma ter financiamento para expansão de IA até 2030](https://dev.to/guiadeti/oracle-afirma-ter-financiamento-para-expansao-de-ia-ate-2030-2a1j) — DEV #ai · 15 Dec 2026
+- [Tracing an Agent That Isn't Allowed to Act: What Spans Showed About a Proposes-Only Choreographer](https://dev.to/josiah_wilson_f2388a1e12c/tracing-an-agent-that-isnt-allowed-to-act-what-spans-showed-about-a-proposes-only-choreographer-5e2c) — DEV #agents · 15 Dec 2026
 
 ### Community & Tools
 
