@@ -65,8 +65,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [3.14.4](https://github.com/dart-lang/sdk/releases/tag/3.14.4) — Dart SDK Releases · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
-- [Building a 200-Screen Dual-Platform Banking & Crypto Trading UI System in Flutter 3.x and React](https://dev.to/ndroidhub/building-a-200-screen-dual-platform-banking-crypto-trading-ui-system-in-flutter-3x-and-react-4hjc) — DEV #flutter · 15 Dec 2026
-- [Building a one-attempt exam app with Flutter and Firestore](https://dev.to/plain_pixel_6829aa83604/building-a-one-attempt-exam-app-with-flutter-and-firestore-45i8) — DEV #dart · 14 Dec 2026
+- [Flutter Packages You Can Delete Today](https://dev.to/tl77/flutter-packages-you-can-delete-today-43ff) — DEV #dart · 15 Dec 2026
+- [A new-lead alert on the on-duty phone is only useful if it arrives, can be claimed once, and keeps time on the server](https://dev.to/hasnan_khan_dev_0/a-new-lead-alert-on-the-on-duty-phone-is-only-useful-if-it-arrives-can-be-claimed-once-and-keeps-2562) — DEV #flutter · 15 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,9 +74,9 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [Scale your subscriptions with Group Purchases](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) — Apple Developer News · 14 Dec 2026
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
-- [An exam countdown in an Arabic RTL interface](https://dev.to/elsaeed_hmd/an-exam-countdown-in-an-arabic-rtl-interface-ap5) — DEV #mobile · 15 Dec 2026
-- [Talking to Claude Code by voice from my iPhone](https://dev.to/ronalddev/talking-to-claude-code-by-voice-from-my-iphone-o7p) — DEV #ios · 15 Dec 2026
-- [I built Afterglow, a personal media player for your own sources](https://dev.to/deadshiftdev/i-built-afterglow-a-personal-media-player-for-your-own-sources-3im6) — DEV #android · 15 Dec 2026
+- [Why Cold App Store Links Convert at 0% (and How We Built a 3-Second Web Hook + Offline Lunar-Leap Engine for Daoyou v1.0.3)](https://dev.to/ze_zhang_d4b657537c324dd8/why-cold-app-store-links-convert-at-0-and-how-we-built-a-3-second-web-hook-offline-lunar-leap-5fab) — DEV #ios · 15 Dec 2026
+- [Samsung phone hot while charging: change the setup before you blame the battery](https://dev.to/fixitbench/samsung-phone-hot-while-charging-change-the-setup-before-you-blame-the-battery-4g5d) — DEV #android · 15 Dec 2026
+- [Panam: Building a Local-First Personal Finance Tracker](https://dev.to/nikhil-d-crypto/panam-building-a-local-first-personal-finance-tracker-4154) — DEV #mobile · 15 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
 - [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — Claude Code Releases · 14 Dec 2026
 - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [Teaching a graph to read the news in order: what I learned building on SelfGraph](https://dev.to/__official__1/teaching-a-graph-to-read-the-news-in-order-what-i-learned-building-on-selfgraph-3984) — DEV #ai · 15 Dec 2026
-- [Step 13: A warning is a green light](https://dev.to/lbdremy/step-13-a-warning-is-a-green-light-1h9b) — DEV #agents · 15 Dec 2026
+- [Run Claude Code and Codex Together in Orca with Git Worktrees](https://dev.to/buluo/run-claude-code-and-codex-together-in-orca-with-git-worktrees-2p70) — DEV #ai · 15 Dec 2026
+- [How to Start Vibe Coding: The Roadmap Nobody Gave You](https://dev.to/jennyouyang/how-to-start-vibe-coding-the-roadmap-nobody-gave-you-59hp) — DEV #claude · 15 Dec 2026
 
 ### Community & Tools
 
