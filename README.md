@@ -65,8 +65,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [3.14.4](https://github.com/dart-lang/sdk/releases/tag/3.14.4) — Dart SDK Releases · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
 - [Introducing Flutter Bench](https://flutter.dev/blog/introducing-flutter-bench) — Flutter Blog · 10 Dec 2026
+- [The four chores in every Flutter initial commit, and why they should be generated](https://dev.to/stacklyn_labs/the-four-chores-in-every-flutter-initial-commit-and-why-they-should-be-generated-2hj2) — DEV #flutter · 15 Dec 2026
 - [Flutter Packages You Can Delete Today](https://dev.to/tl77/flutter-packages-you-can-delete-today-43ff) — DEV #dart · 15 Dec 2026
-- [A new-lead alert on the on-duty phone is only useful if it arrives, can be claimed once, and keeps time on the server](https://dev.to/hasnan_khan_dev_0/a-new-lead-alert-on-the-on-duty-phone-is-only-useful-if-it-arrives-can-be-claimed-once-and-keeps-2562) — DEV #flutter · 15 Dec 2026
 - [Migrating a Flutter Plugin from Platform Channels to JNIgen: Let’s do it!](https://medium.com/flutter-community/migrating-a-flutter-plugin-from-platform-channels-0d8b66edd1be) — Flutter Community · 10 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,18 +74,18 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [Scale your subscriptions with Group Purchases](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) — Apple Developer News · 14 Dec 2026
 - [Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support](https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/) — Kotlin Blog · 14 Dec 2026
 - [Start building audio experiences for intelligent eyewear today](https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today) — Android Developers Blog · 10 Dec 2026
-- [Mobile Payments, Part 4 of 4: Designing Checkout for the Day Everything Goes Wrong](https://dev.to/mohitkoley/mobile-payments-part-4-of-4-designing-checkout-for-the-day-everything-goes-wrong-44h7) — DEV #android · 15 Dec 2026
-- [Claude Code on Linux driving a cloud iPhone simulator: the call trace and two misses](https://dev.to/mobilebox/claude-code-on-linux-driving-a-cloud-iphone-simulator-the-call-trace-and-two-misses-2888) — DEV #mobile · 15 Dec 2026
-- [Track App Store top grossing charts by category (iPhone, iPad, Mac) into a spreadsheet](https://dev.to/scrapecapy/track-app-store-top-grossing-charts-by-category-iphone-ipad-mac-into-a-spreadsheet-19e) — DEV #ios · 15 Dec 2026
+- [The Paper Drawer Every Home Has, and How to Empty It](https://dev.to/sergheipogor/the-paper-drawer-every-home-has-and-how-to-empty-it-50ap) — DEV #android · 15 Dec 2026
+- [Why Free Games Sell You the End of a Wait They Invented](https://dev.to/sergheipogor/why-free-games-sell-you-the-end-of-a-wait-they-invented-5d69) — DEV #mobile · 15 Dec 2026
+- [I got tired of plugging in my iPhone to test camera code, so I gave the iOS Simulator a camera](https://dev.to/huy_hunh_a54f74946d15eff/i-got-tired-of-plugging-in-my-iphone-to-test-camera-code-so-i-gave-the-ios-simulator-a-camera-4cnp) — DEV #ios · 15 Dec 2026
 
 ### AI & Agents
 
-- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference) — Hugging Face Blog · 14 Dec 2026
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI News · 14 Dec 2026
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) — Hugging Face Blog · 15 Dec 2026
+- [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/) — Google AI Blog · 15 Dec 2026
+- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — OpenAI News · 15 Dec 2026
 - [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — Claude Code Releases · 14 Dec 2026
-- [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/) — GitHub Blog — AI & ML · 10 Dec 2026
-- [How to turn one photo into a cartoon version of yourself](https://dev.to/daviddeng/how-to-turn-one-photo-into-a-cartoon-version-of-yourself-50am) — DEV #ai · 15 Dec 2026
-- [Memory APIs for Support Bots Picking Up Unresolved Tickets Across Chats: Integration Effort and Running Costs](https://dev.to/memtensor/memory-apis-for-support-bots-picking-up-unresolved-tickets-across-chats-integration-effort-and-i48) — DEV #agents · 15 Dec 2026
+- [The Contract Is the Thing](https://dev.to/apireno/the-contract-is-the-thing-2b8p) — DEV #ai · 15 Dec 2026
+- [Your Agent Remembers Who the User Was, Not Who They Are](https://dev.to/synapcores/your-agent-remembers-who-the-user-was-not-who-they-are-jim) — DEV #agents · 15 Dec 2026
 
 ### Community & Tools
 
