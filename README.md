@@ -65,27 +65,27 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [3.14.4](https://github.com/dart-lang/sdk/releases/tag/3.14.4) — Dart SDK Releases · 15 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [The four chores in every Flutter initial commit, and why they should be generated](https://dev.to/stacklyn_labs/the-four-chores-in-every-flutter-initial-commit-and-why-they-should-be-generated-2hj2) — DEV #flutter · 15 Dec 2026
+- [Building an Offline-First Novel Writing App with Flutter and Cloudflare](https://dev.to/hayakato/building-an-offline-first-novel-writing-app-with-flutter-and-cloudflare-1og2) — DEV #flutter · 15 Dec 2026
 - [Flutter Packages You Can Delete Today](https://dev.to/tl77/flutter-packages-you-can-delete-today-43ff) — DEV #dart · 15 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
 - [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) — Kotlin Blog · 15 Dec 2026
-- [Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android](https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android) — Android Developers Blog · 15 Dec 2026
-- [Scale your subscriptions with Group Purchases](https://developer.apple.com/news/scale-subscriptions-with-group-purchases) — Apple Developer News · 14 Dec 2026
-- [Beyond Safe Area Insets: Adaptive Navigation Layout for iPhone Duo in UIKit](https://dev.to/maximkomlev/beyond-safe-area-insets-adaptive-navigation-layout-for-iphone-duo-in-uikit-4kdk) — DEV #ios · 15 Dec 2026
-- [All-in-One Undated Digital Planner (2026-2030+): 537-Page Vector PDF for iPad & Android](https://dev.to/toemarketing/all-in-one-undated-digital-planner-2026-2030-537-page-vector-pdf-for-ipad-android-29pb) — DEV #android · 15 Dec 2026
-- [How many YouTube Shorts a day should an app post? (2026 data)](https://dev.to/vidur_saini/how-many-youtube-shorts-a-day-should-an-app-post-2026-data-l54) — DEV #mobile · 15 Dec 2026
+- [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
+- [Hands-On Teardown: On-Device Chord Extraction, Viterbi Smoothing, and Guided Tempo Loops in StemChordAI on iOS](https://dev.to/leotechstack/hands-on-teardown-on-device-chord-extraction-viterbi-smoothing-and-guided-tempo-loops-in-4pjd) — DEV #ios · 15 Dec 2026
+- [Taskade Genesis: Build Mobile Apps on Your Phone. No Code, Any Device](https://dev.to/taskade/taskade-genesis-build-mobile-apps-on-your-phone-no-code-any-device-3epi) — DEV #mobile · 15 Dec 2026
+- [Best Android cloud phones in 2026 by use case: multi-account management, app testing, and gaming](https://dev.to/statech777/best-android-cloud-phones-in-2026-by-use-case-multi-account-management-app-testing-and-gaming-65j) — DEV #android · 15 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — Claude Code Releases · 15 Dec 2026
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
-- [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) — Google AI Blog · 15 Dec 2026
-- [How GitHub Copilot Fusion can save energy on coding agent tasks](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/) — GitHub Blog — AI & ML · 15 Dec 2026
-- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) — OpenAI News · 15 Dec 2026
-- [How ChatGPT (LLMs) Works - Excellent Graphical Illustration Video](https://dev.to/furkangozukara/how-chatgpt-llms-works-excellent-graphical-illustration-video-2lpk) — DEV #ai · 15 Dec 2026
-- [Chatbot vs AI Agent Explained Simply: Tools, Skills & Human Approval Gates (AI for Noobs Ep. 3)](https://dev.to/juno_08ca200da8eaaaa4a819/chatbot-vs-ai-agent-explained-simply-tools-skills-human-approval-gates-ai-for-noobs-ep-3-396) — DEV #agents · 15 Dec 2026
+- [The judgement bubble](https://openai.com/index/the-judgement-bubble) — OpenAI News · 15 Dec 2026
+- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
+- [One week of attacks on a small public server (Dec 6-12, 2026)](https://dev.to/logtriage/one-week-of-attacks-on-a-small-public-server-dec-6-12-2026-12ch) — DEV #ai · 15 Dec 2026
+- [Count the Kinds](https://dev.to/imacto/count-the-kinds-29c4) — DEV #agents · 15 Dec 2026
 
 ### Community & Tools
 
