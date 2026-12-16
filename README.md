@@ -65,8 +65,8 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Flutter vs React Native: How to Pick the Right One for Your Next App](https://dev.to/mhds3hxl/flutter-vs-react-native-how-to-pick-the-right-one-for-your-next-app-mmn) — DEV #flutter · 16 Dec 2026
-- [Flutter state management comparison on one screen](https://dev.to/duong_vu_849ad2e23c665cff/flutter-state-management-comparison-on-one-screen-2211) — DEV #dart · 16 Dec 2026
+- [Scheduled jobs in a desktop app that users close: catch-up, claims and idempotent writes](https://dev.to/cty_verital/scheduled-jobs-in-a-desktop-app-that-users-close-catch-up-claims-and-idempotent-writes-ikn) — DEV #flutter · 16 Dec 2026
+- [Shipping v1.6.2 of a Flutter IMAP Email Archiver Across 5 Platforms (iOS, iPadOS, macOS, Android & Windows MSIX)](https://dev.to/maurizio_pizzolante_54c8b/shipping-v162-of-a-flutter-imap-email-archiver-across-5-platforms-ios-ipados-macos-android--4125) — DEV #dart · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,9 +74,9 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [Cost of Developing a Mobile Application: A Developer's Breakdown](https://dev.to/wpwebinfotech/cost-of-developing-a-mobile-application-a-developers-breakdown-3cpl) — DEV #mobile · 16 Dec 2026
-- [I built a reading app for dyslexic readers with no scrolling and no animation](https://dev.to/hermanhundal/i-built-a-reading-app-for-dyslexic-readers-with-no-scrolling-and-no-animation-3k5p) — DEV #ios · 16 Dec 2026
-- [Most Chat Assistants Do Not Listen. Here Is What Listening Takes in Code](https://dev.to/nireus79/most-chat-assistants-do-not-listen-here-is-what-listening-takes-in-code-2pk) — DEV #android · 16 Dec 2026
+- [Your Google Play Translations Can Be Grammatically Correct — and Still Be Wrong](https://dev.to/vladimir_gordievski_68a21/your-google-play-translations-can-be-grammatically-correct-and-still-be-wrong-2oak) — DEV #android · 16 Dec 2026
+- [Animated app mascot: Lottie, Rive, WebP or sprites](https://dev.to/personifold/animated-app-mascot-lottie-rive-webp-or-sprites-53j8) — DEV #mobile · 16 Dec 2026
+- [Did my App Store listing change work? One month of Apple's own numbers](https://dev.to/yury_brei_c50dfc5b56728e2/did-my-app-store-listing-change-work-one-month-of-apples-own-numbers-272h) — DEV #ios · 16 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — Claude Code Releases · 15 Dec 2026
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
 - [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
-- [Your MCP server's tools/list might be 463KB — measure it before you connect an agent](https://dev.to/gogashare/your-mcp-servers-toolslist-might-be-463kb-measure-it-before-you-connect-an-agent-ff7) — DEV #ai · 16 Dec 2026
-- [Hyper-Scale Agentic Orchestrator: Unified Enterprise FinOps & DevSecOps Logic Engine](https://dev.to/laabestudio/hyper-scale-agentic-orchestrator-unified-enterprise-finops-devsecops-logic-engine-39l8) — DEV #agents · 16 Dec 2026
+- [Why DX is the Only Filter for Impending Code Overload](https://dev.to/elhassu/why-dx-is-the-only-filter-for-impending-code-overload-3cc6) — DEV #ai · 16 Dec 2026
+- [your coding agent needs more than a sandbox.](https://dev.to/bydhruvil/your-coding-agent-needs-more-than-a-sandbox-i6p) — DEV #claude · 16 Dec 2026
 
 ### Community & Tools
 
