@@ -65,7 +65,7 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Scheduled jobs in a desktop app that users close: catch-up, claims and idempotent writes](https://dev.to/cty_verital/scheduled-jobs-in-a-desktop-app-that-users-close-catch-up-claims-and-idempotent-writes-ikn) — DEV #flutter · 16 Dec 2026
+- [MacroKit is now PhoneSheets: Excel formulas as plain steps, registers, and a free trial (all offline, in Flutter)](https://dev.to/balu_marikanti/macrokit-is-now-phonesheets-excel-formulas-as-plain-steps-registers-and-a-free-trial-all-2lok) — DEV #flutter · 16 Dec 2026
 - [Shipping v1.6.2 of a Flutter IMAP Email Archiver Across 5 Platforms (iOS, iPadOS, macOS, Android & Windows MSIX)](https://dev.to/maurizio_pizzolante_54c8b/shipping-v162-of-a-flutter-imap-email-archiver-across-5-platforms-ios-ipados-macos-android--4125) — DEV #dart · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -74,18 +74,18 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [Your Google Play Translations Can Be Grammatically Correct — and Still Be Wrong](https://dev.to/vladimir_gordievski_68a21/your-google-play-translations-can-be-grammatically-correct-and-still-be-wrong-2oak) — DEV #android · 16 Dec 2026
-- [Animated app mascot: Lottie, Rive, WebP or sprites](https://dev.to/personifold/animated-app-mascot-lottie-rive-webp-or-sprites-53j8) — DEV #mobile · 16 Dec 2026
-- [Did my App Store listing change work? One month of Apple's own numbers](https://dev.to/yury_brei_c50dfc5b56728e2/did-my-app-store-listing-change-work-one-month-of-apples-own-numbers-272h) — DEV #ios · 16 Dec 2026
+- [Can You Stop It at the Perfect Moment? Perfect Pause: Timing Master Turns the Viral Pause Challenge Into 1000+ Levels](https://dev.to/realtechno_lab/can-you-stop-it-at-the-perfect-moment-perfect-pause-timing-master-turns-the-viral-pause-challenge-3gae) — DEV #android · 16 Dec 2026
+- [How to Publish an App on the App Store in 2027 (Step by Step)](https://dev.to/aimapple/how-to-publish-an-app-on-the-app-store-in-2027-step-by-step-glg) — DEV #ios · 16 Dec 2026
+- [Google Play feature graphic examples by layout](https://dev.to/keymaker_technologies/google-play-feature-graphic-examples-by-layout-3d1k) — DEV #mobile · 16 Dec 2026
 
 ### AI & Agents
 
+- [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
+- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
 - [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — OpenAI News · 16 Dec 2026
 - [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — Claude Code Releases · 15 Dec 2026
-- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
-- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
-- [Why DX is the Only Filter for Impending Code Overload](https://dev.to/elhassu/why-dx-is-the-only-filter-for-impending-code-overload-3cc6) — DEV #ai · 16 Dec 2026
-- [your coding agent needs more than a sandbox.](https://dev.to/bydhruvil/your-coding-agent-needs-more-than-a-sandbox-i6p) — DEV #claude · 16 Dec 2026
+- [Stop Building a Bigger Harness. Start With the Bare Prompt.](https://dev.to/priyansh_singhal_5975e7d3/stop-building-a-bigger-harness-start-with-the-bare-prompt-4ngg) — DEV #ai · 16 Dec 2026
+- [I gave 3 coding agents the ponytail skill. All 3 dropped the same feature.](https://dev.to/guyzhangzhang/i-gave-3-coding-agents-the-ponytail-skill-all-3-dropped-the-same-feature-2h5) — DEV #claude · 16 Dec 2026
 
 ### Community & Tools
 
