@@ -65,27 +65,27 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [MacroKit is now PhoneSheets: Excel formulas as plain steps, registers, and a free trial (all offline, in Flutter)](https://dev.to/balu_marikanti/macrokit-is-now-phonesheets-excel-formulas-as-plain-steps-registers-and-a-free-trial-all-2lok) — DEV #flutter · 16 Dec 2026
+- [A keyboard focus ring that travels between Flutter chat bubbles](https://dev.to/frankmilvus/a-keyboard-focus-ring-that-travels-between-flutter-chat-bubbles-1c7n) — DEV #flutter · 16 Dec 2026
 - [Shipping v1.6.2 of a Flutter IMAP Email Archiver Across 5 Platforms (iOS, iPadOS, macOS, Android & Windows MSIX)](https://dev.to/maurizio_pizzolante_54c8b/shipping-v162-of-a-flutter-imap-email-archiver-across-5-platforms-ios-ipados-macos-android--4125) — DEV #dart · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
+- [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [Can You Stop It at the Perfect Moment? Perfect Pause: Timing Master Turns the Viral Pause Challenge Into 1000+ Levels](https://dev.to/realtechno_lab/can-you-stop-it-at-the-perfect-moment-perfect-pause-timing-master-turns-the-viral-pause-challenge-3gae) — DEV #android · 16 Dec 2026
-- [How to Publish an App on the App Store in 2027 (Step by Step)](https://dev.to/aimapple/how-to-publish-an-app-on-the-app-store-in-2027-step-by-step-glg) — DEV #ios · 16 Dec 2026
-- [Google Play feature graphic examples by layout](https://dev.to/keymaker_technologies/google-play-feature-graphic-examples-by-layout-3d1k) — DEV #mobile · 16 Dec 2026
+- [Show HN: Phone Link for Mac – Native SwiftUI + Kotlin Android continuity over local TCP](https://dev.to/satyamjha108/show-hn-phone-link-for-mac-native-swiftui-kotlin-android-continuity-over-local-tcp-326d) — DEV #android · 16 Dec 2026
+- [Best React Native OTA Tools in 2026: Hosted and Self-Hosted Options](https://dev.to/codemagicio/best-react-native-ota-tools-in-2026-hosted-and-self-hosted-options-128f) — DEV #mobile · 16 Dec 2026
+- [Hands-On Teardown: Inside CalcVault's On-Device CryptoKit AES-256-GCM, Decoy PIN Sandbox & CoreMotion Flip Lock](https://dev.to/leotechstack/hands-on-teardown-inside-calcvaults-on-device-cryptokit-aes-256-gcm-decoy-pin-sandbox--1h8b) — DEV #ios · 16 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) — Claude Code Releases · 16 Dec 2026
+- [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
 - [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — OpenAI News · 16 Dec 2026
-- [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — Claude Code Releases · 15 Dec 2026
-- [Stop Building a Bigger Harness. Start With the Bare Prompt.](https://dev.to/priyansh_singhal_5975e7d3/stop-building-a-bigger-harness-start-with-the-bare-prompt-4ngg) — DEV #ai · 16 Dec 2026
-- [I gave 3 coding agents the ponytail skill. All 3 dropped the same feature.](https://dev.to/guyzhangzhang/i-gave-3-coding-agents-the-ponytail-skill-all-3-dropped-the-same-feature-2h5) — DEV #claude · 16 Dec 2026
+- [AI's Biggest Limitation Isn't Intelligence. It's Infrastructure.](https://dev.to/headronlayer/ais-biggest-limitation-isnt-intelligence-its-infrastructure-59fi) — DEV #ai · 16 Dec 2026
+- [A ValidationError you can fix by Friday. A policy change you can't fix at all](https://dev.to/vectle/a-validationerror-you-can-fix-by-friday-a-policy-change-you-cant-fix-at-all-43nb) — DEV #agents · 16 Dec 2026
 
 ### Community & Tools
 
