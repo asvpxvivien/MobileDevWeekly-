@@ -65,7 +65,7 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Seeking Security & Rust Code Review: YataVault (Air-Gapped Vault + BLE Proximity Lock)](https://dev.to/a_k_a9a3d82011c50c554dfb6/seeking-security-rust-code-review-yatavault-air-gapped-vault-ble-proximity-lock-173) — DEV #flutter · 16 Dec 2026
+- [How to Change the App Icon in Flutter (Android, iOS and Web)](https://dev.to/neemiidev/how-to-change-the-app-icon-in-flutter-android-ios-and-web-2afj) — DEV #flutter · 16 Dec 2026
 - [Flutter Packages You Can Delete Today](https://dev.to/tl77/flutter-packages-you-can-delete-today-43ff) — DEV #dart · 15 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
 - [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) — Kotlin Blog · 15 Dec 2026
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [How to Change the App Icon in Flutter (Android, iOS and Web)](https://dev.to/neemiidev/how-to-change-the-app-icon-in-flutter-android-ios-and-web-2afj) — DEV #mobile · 16 Dec 2026
+- [Your first hour as a necromancer: 8 tips from the developer](https://dev.to/ancoachstudio/your-first-hour-as-a-necromancer-8-tips-from-the-developer-5dnb) — DEV #mobile · 16 Dec 2026
+- [Muffled Phone Speaker? A Safe Way to Clear Water and Dust at Home](https://dev.to/flowfixerr/muffled-phone-speaker-a-safe-way-to-clear-water-and-dust-at-home-23hb) — DEV #android · 16 Dec 2026
 - [Why Generic Affirmations Fail (and How We Built a Free First-Person Script Generator for iOS & Web)](https://dev.to/evellaapp/why-generic-affirmations-fail-and-how-we-built-a-free-first-person-script-generator-for-ios-web-14e3) — DEV #ios · 16 Dec 2026
-- [Google Play Closed Testing Link Not Working: A Checklist](https://dev.to/extensionbooster/google-play-closed-testing-link-not-working-a-checklist-4fk0) — DEV #android · 16 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
 - [The judgement bubble](https://openai.com/index/the-judgement-bubble) — OpenAI News · 15 Dec 2026
 - [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
-- [Nvidia lança Nemotron 3.5 Decision para decisões estruturadas](https://dev.to/guiadeti/nvidia-lanca-nemotron-35-decision-para-decisoes-estruturadas-3h0i) — DEV #ai · 16 Dec 2026
-- [Why WordPress Form Plugins Bloat wp_postmeta (And How Dedicated SQL + Direct API Sync Fixes It)](https://dev.to/diviniket/why-wordpress-form-plugins-bloat-wppostmeta-and-how-dedicated-sql-direct-api-sync-fixes-it-42le) — DEV #agents · 16 Dec 2026
+- [Compare Keyword Trends in Python with the Thordata SERP API and a CSV](https://dev.to/thordata-dev/compare-keyword-trends-in-python-with-the-thordata-serp-api-and-a-csv-24p) — DEV #agents · 16 Dec 2026
+- [How often should I update content for AI search?](https://dev.to/secularlabsco/how-often-should-i-update-content-for-ai-search-336i) — DEV #ai · 16 Dec 2026
 
 ### Community & Tools
 
