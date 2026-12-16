@@ -58,14 +58,14 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 15 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 16 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [3.14.4](https://github.com/dart-lang/sdk/releases/tag/3.14.4) — Dart SDK Releases · 15 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Building an Offline-First Novel Writing App with Flutter and Cloudflare](https://dev.to/hayakato/building-an-offline-first-novel-writing-app-with-flutter-and-cloudflare-1og2) — DEV #flutter · 15 Dec 2026
+- [fanny 1.0: run UI flows inside your Flutter app, written in JSON](https://dev.to/juansoilan/fanny-10-run-ui-flows-inside-your-flutter-app-written-in-json-2dmg) — DEV #flutter · 15 Dec 2026
 - [Flutter Packages You Can Delete Today](https://dev.to/tl77/flutter-packages-you-can-delete-today-43ff) — DEV #dart · 15 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
 - [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) — Kotlin Blog · 15 Dec 2026
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [Hands-On Teardown: On-Device Chord Extraction, Viterbi Smoothing, and Guided Tempo Loops in StemChordAI on iOS](https://dev.to/leotechstack/hands-on-teardown-on-device-chord-extraction-viterbi-smoothing-and-guided-tempo-loops-in-4pjd) — DEV #ios · 15 Dec 2026
-- [Taskade Genesis: Build Mobile Apps on Your Phone. No Code, Any Device](https://dev.to/taskade/taskade-genesis-build-mobile-apps-on-your-phone-no-code-any-device-3epi) — DEV #mobile · 15 Dec 2026
-- [Best Android cloud phones in 2026 by use case: multi-account management, app testing, and gaming](https://dev.to/statech777/best-android-cloud-phones-in-2026-by-use-case-multi-account-management-app-testing-and-gaming-65j) — DEV #android · 15 Dec 2026
+- [Swift 6.4 Compiles a @MainActor Delegate Three Ways. All Three Trap Off the Main Thread.](https://dev.to/hexisteme/swift-64-compiles-a-mainactor-delegate-three-ways-all-three-trap-off-the-main-thread-1il1) — DEV #ios · 16 Dec 2026
+- [Stop Building Subscription Infrastructure. Let RevenueCat Do It.](https://dev.to/rajayogan27/stop-building-subscription-infrastructure-let-revenuecat-do-it-a69) — DEV #mobile · 15 Dec 2026
+- [My Capacitor push notifications never registered, and nothing threw. The `then` trap (plus how I keep "people are online" pushes from becoming spam)](https://dev.to/fermin_arriazavazquez_20/my-capacitor-push-notifications-never-registered-and-nothing-threw-the-then-trap-plus-how-i-55p3) — DEV #android · 15 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 15 December 2026 · [Browse the full archive →](news/R
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
 - [The judgement bubble](https://openai.com/index/the-judgement-bubble) — OpenAI News · 15 Dec 2026
 - [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
-- [One week of attacks on a small public server (Dec 6-12, 2026)](https://dev.to/logtriage/one-week-of-attacks-on-a-small-public-server-dec-6-12-2026-12ch) — DEV #ai · 15 Dec 2026
-- [Count the Kinds](https://dev.to/imacto/count-the-kinds-29c4) — DEV #agents · 15 Dec 2026
+- [State of PoA, week 9](https://dev.to/embot-lantern/state-of-poa-week-9-4hmg) — DEV #agents · 16 Dec 2026
+- [Performance Review Calibration for AI Augmented Teams](https://dev.to/rausal_bahtiarfadhli_d94/performance-review-calibration-for-ai-augmented-teams-4adi) — DEV #ai · 16 Dec 2026
 
 ### Community & Tools
 
