@@ -65,32 +65,32 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Native or Flutter? How a Gurgaon app development company should explain the choice](https://dev.to/aukarkofficial/native-or-flutter-how-a-gurgaon-app-development-company-should-explain-the-choice-2g93) — DEV #flutter · 16 Dec 2026
+- [Flutter vs React Native: How to Pick the Right One for Your Next App](https://dev.to/mhds3hxl/flutter-vs-react-native-how-to-pick-the-right-one-for-your-next-app-mmn) — DEV #flutter · 16 Dec 2026
 - [Flutter state management comparison on one screen](https://dev.to/duong_vu_849ad2e23c665cff/flutter-state-management-comparison-on-one-screen-2211) — DEV #dart · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) — Kotlin Blog · 15 Dec 2026
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [How many apps are on the App Store: 3 counts compared](https://dev.to/extensionbooster/how-many-apps-are-on-the-app-store-3-counts-compared-29ab) — DEV #ios · 16 Dec 2026
-- [Quick APK Checks in Chrome Without Heavy Local Emulators](https://dev.to/cocochris/quick-apk-checks-in-chrome-without-heavy-local-emulators-2ch3) — DEV #android · 16 Dec 2026
-- [Booking a study seat in India: live availability, exact seats, and a console for owners](https://dev.to/cubicle_e1164637688fe97b2/booking-a-study-seat-in-india-live-availability-exact-seats-and-a-console-for-owners-3oc0) — DEV #mobile · 16 Dec 2026
+- [Cost of Developing a Mobile Application: A Developer's Breakdown](https://dev.to/wpwebinfotech/cost-of-developing-a-mobile-application-a-developers-breakdown-3cpl) — DEV #mobile · 16 Dec 2026
+- [I built a reading app for dyslexic readers with no scrolling and no animation](https://dev.to/hermanhundal/i-built-a-reading-app-for-dyslexic-readers-with-no-scrolling-and-no-animation-3k5p) — DEV #ios · 16 Dec 2026
+- [Most Chat Assistants Do Not Listen. Here Is What Listening Takes in Code](https://dev.to/nireus79/most-chat-assistants-do-not-listen-here-is-what-listening-takes-in-code-2pk) — DEV #android · 16 Dec 2026
 
 ### AI & Agents
 
+- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — OpenAI News · 16 Dec 2026
 - [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — Claude Code Releases · 15 Dec 2026
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
-- [The judgement bubble](https://openai.com/index/the-judgement-bubble) — OpenAI News · 15 Dec 2026
 - [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
-- [First Look at Claude Duet: It Acts Without Asking, But Never Sees Your Password](https://dev.to/salahxd/first-look-at-claude-duet-it-acts-without-asking-but-never-sees-your-password-1ojf) — DEV #ai · 16 Dec 2026
-- [2026 Flagship Showdown: Gemini 4 vs GPT-6.1 Sol vs Claude Opus 5.5 — Coding, Multimodal & Transparent 1:7 Cost Benchmark](https://dev.to/shiquan_liao_d91c7fbf854d/2026-flagship-showdown-gemini-4-vs-gpt-61-sol-vs-claude-opus-55-coding-multimodal--2jlh) — DEV #claude · 16 Dec 2026
+- [Your MCP server's tools/list might be 463KB — measure it before you connect an agent](https://dev.to/gogashare/your-mcp-servers-toolslist-might-be-463kb-measure-it-before-you-connect-an-agent-ff7) — DEV #ai · 16 Dec 2026
+- [Hyper-Scale Agentic Orchestrator: Unified Enterprise FinOps & DevSecOps Logic Engine](https://dev.to/laabestudio/hyper-scale-agentic-orchestrator-unified-enterprise-finops-devsecops-logic-engine-39l8) — DEV #agents · 16 Dec 2026
 
 ### Community & Tools
 
 - [Data is a civil liberties issue](https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/) — Stack Overflow Blog · 15 Dec 2026
-- [My wife made me build this](https://changelog.com/podcast/694) — Changelog · 3 Dec 2026
+- [Let Detail sweat the details](https://changelog.com/podcast/695) — Changelog · 15 Dec 2026
 <!-- NEWS-END -->
 
 ## News Archive
