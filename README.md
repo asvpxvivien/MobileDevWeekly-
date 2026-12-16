@@ -62,10 +62,10 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
-- [3.14.4](https://github.com/dart-lang/sdk/releases/tag/3.14.4) — Dart SDK Releases · 15 Dec 2026
+- [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [fanny 1.0: run UI flows inside your Flutter app, written in JSON](https://dev.to/juansoilan/fanny-10-run-ui-flows-inside-your-flutter-app-written-in-json-2dmg) — DEV #flutter · 15 Dec 2026
+- [Fix Flutter Memory Leaks With DevTools](https://dev.to/uzairxdev/fix-flutter-memory-leaks-with-devtools-43cn) — DEV #flutter · 16 Dec 2026
 - [Flutter Packages You Can Delete Today](https://dev.to/tl77/flutter-packages-you-can-delete-today-43ff) — DEV #dart · 15 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -74,9 +74,9 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
 - [How Kotlin developers are using AI today](https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/) — Kotlin Blog · 15 Dec 2026
 - [Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills](https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling) — Android Developers Blog · 15 Dec 2026
-- [Swift 6.4 Compiles a @MainActor Delegate Three Ways. All Three Trap Off the Main Thread.](https://dev.to/hexisteme/swift-64-compiles-a-mainactor-delegate-three-ways-all-three-trap-off-the-main-thread-1il1) — DEV #ios · 16 Dec 2026
-- [Stop Building Subscription Infrastructure. Let RevenueCat Do It.](https://dev.to/rajayogan27/stop-building-subscription-infrastructure-let-revenuecat-do-it-a69) — DEV #mobile · 15 Dec 2026
-- [My Capacitor push notifications never registered, and nothing threw. The `then` trap (plus how I keep "people are online" pushes from becoming spam)](https://dev.to/fermin_arriazavazquez_20/my-capacitor-push-notifications-never-registered-and-nothing-threw-the-then-trap-plus-how-i-55p3) — DEV #android · 15 Dec 2026
+- [Show DEV: a math practice app for parents, and 5 lessons from shipping it with Expo's bare workflow](https://dev.to/_4cea7df5c59cda00f1b54/show-dev-a-math-practice-app-for-parents-and-5-lessons-from-shipping-it-with-expos-bare-workflow-3faa) — DEV #android · 16 Dec 2026
+- [Converting iPhone HEIC photos to JPG in the browser (and only loading the decoder when you need it)](https://dev.to/freecompressjpg/converting-iphone-heic-photos-to-jpg-in-the-browser-and-only-loading-the-decoder-when-you-need-it-48le) — DEV #ios · 16 Dec 2026
+- [What TikTok, Instagram and X actually send you: an ffprobe look at codecs, bitrates and watermarks](https://dev.to/weixi_li_26a1dc5fa43faecd/what-tiktok-instagram-and-x-actually-send-you-an-ffprobe-look-at-codecs-bitrates-and-watermarks-50pl) — DEV #mobile · 16 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — Hugging Face Blog · 15 Dec 2026
 - [The judgement bubble](https://openai.com/index/the-judgement-bubble) — OpenAI News · 15 Dec 2026
 - [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) — Google AI Blog · 15 Dec 2026
-- [State of PoA, week 9](https://dev.to/embot-lantern/state-of-poa-week-9-4hmg) — DEV #agents · 16 Dec 2026
-- [Performance Review Calibration for AI Augmented Teams](https://dev.to/rausal_bahtiarfadhli_d94/performance-review-calibration-for-ai-augmented-teams-4adi) — DEV #ai · 16 Dec 2026
+- [From Sensors to Physical Action: Understanding the Architecture Behind Industrial Physical AI](https://dev.to/ozioma_preciousezeilo_7a/from-sensors-to-physical-action-understanding-the-architecture-behind-industrial-physical-ai-3ekg) — DEV #ai · 16 Dec 2026
+- [The "Silent Failure" Trap: Why Contextual Table Extraction is Critical for AI Reliability](https://dev.to/abipasundan/the-silent-failure-trap-why-contextual-table-extraction-is-critical-for-ai-reliability-2go4) — DEV #agents · 16 Dec 2026
 
 ### Community & Tools
 
