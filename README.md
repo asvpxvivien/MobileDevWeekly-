@@ -65,18 +65,18 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Flutter Freezed and json_serializable](https://dev.to/uzairxdev/flutter-freezed-and-jsonserializable-1gk7) — DEV #flutter · 17 Dec 2026
+- [What a Mobile App Development Company Should Hand Over at Launch: A Developer's Checklist](https://dev.to/dzimark/what-a-mobile-app-development-company-should-hand-over-at-launch-a-developers-checklist-3d9j) — DEV #flutter · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
-- [More Flutter Widgets That Save Time](https://dev.to/tl77/more-flutter-widgets-that-save-time-3g3j) — DEV #dart · 16 Dec 2026
+- [Flutter paywalls at large text: the footer, the price, the restore path](https://dev.to/stephencolor/flutter-paywalls-at-large-text-the-footer-the-price-the-restore-path-417l) — DEV #dart · 16 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [TSGG: The Touch Screen Gaming Gang and the Community Built by Play](https://dev.to/anime_animeanime_cbaee/tsgg-the-touch-screen-gaming-gang-and-the-community-built-by-play-4e67) — DEV #mobile · 17 Dec 2026
-- [Android TV and Fire TV Maintenance: Cache, Storage, and Permissions](https://dev.to/mtmanagerguide/android-tv-and-fire-tv-maintenance-cache-storage-and-permissions-c8f) — DEV #android · 17 Dec 2026
-- [Nenhum tutorial me preparou para 9 milhões de registros reais](https://dev.to/dairan/nenhum-tutorial-me-preparou-para-9-milhoes-de-registros-reais-2afb) — DEV #ios · 17 Dec 2026
+- [Building a More Flexible AI Recorder Workflow: Local Transcription and BYOK](https://dev.to/nomily/building-a-more-flexible-ai-recorder-workflow-local-transcription-and-byok-2dpd) — DEV #mobile · 17 Dec 2026
+- [Your App Collects No Data. Your Dependencies Didn't Get the Memo.](https://dev.to/russel_dsouza_bd584a3cb2a/your-app-collects-no-data-your-dependencies-didnt-get-the-memo-597j) — DEV #android · 17 Dec 2026
+- [Shipping 87 Mobile Apps and 51 Web Tools as a Solo Indie Developer: How Free Web Utilities Feed Paid Apps](https://dev.to/ootssu/shipping-87-mobile-apps-and-51-web-tools-as-a-solo-indie-developer-how-free-web-utilities-feed-25eg) — DEV #ios · 17 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
 - [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [What Does an AI Agent Bootcamp Cost in the US in 2026?](https://dev.to/monktechnologies/what-does-an-ai-agent-bootcamp-cost-in-the-us-in-2026-270n) — DEV #ai · 17 Dec 2026
-- [Does foreign-trade support need 24-hour staffing? Catch overnight inquiries, hand off in the morning](https://dev.to/chenfeng_ai/does-foreign-trade-support-need-24-hour-staffing-catch-overnight-inquiries-hand-off-in-the-morning-nne) — DEV #agents · 17 Dec 2026
+- [Your agent ignored AGENTS.md? Lint the file before you blame the model](https://dev.to/museagent001/your-agent-ignored-agentsmd-lint-the-file-before-you-blame-the-model-m43) — DEV #agents · 17 Dec 2026
+- [Zero-Leak AI: Deploying a Private Coding Assistant with vLLM and Continue.dev](https://dev.to/bytesrack/zero-leak-ai-deploying-a-private-coding-assistant-with-vllm-and-continuedev-3g39) — DEV #ai · 17 Dec 2026
 
 ### Community & Tools
 
