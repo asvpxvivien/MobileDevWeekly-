@@ -62,30 +62,30 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
-- [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
+- [dartpad-v0.2.2](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.2) — Dart SDK Releases · 17 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Challenge links without a backend: the score lives in the URL](https://dev.to/felix-helleckes/challenge-links-without-a-backend-the-score-lives-in-the-url-1l6n) — DEV #flutter · 17 Dec 2026
+- [Why We Replaced Paid Google Maps with OpenStreetMap + Leaflet by Default in CodiMart](https://dev.to/riaj53/why-we-replaced-paid-google-maps-with-openstreetmap-leaflet-by-default-in-codimart-5fno) — DEV #flutter · 17 Dec 2026
+- [What an offline queue does when the server answers late](https://dev.to/stephencolor/what-an-offline-queue-does-when-the-server-answers-late-25jd) — DEV #dart · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
-- [25 Flutter interview questions that actually come up in 2026 (with short answers)](https://dev.to/serikbay_a/25-flutter-interview-questions-that-actually-come-up-in-2026-with-short-answers-5eo7) — DEV #dart · 16 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Google Play closed testing, end to end: setting up the track, getting 12 testers opted in, and fixing what gets in the way](https://dev.to/testerpass/google-play-closed-testing-end-to-end-setting-up-the-track-getting-12-testers-opted-in-and-13k5) — DEV #android · 17 Dec 2026
-- [Agentic Mobile Testing: AI Agents and MCP for Mobile Apps](https://dev.to/test-squad/agentic-mobile-testing-ai-agents-and-mcp-for-mobile-apps-3oh2) — DEV #mobile · 17 Dec 2026
-- [Why iOS App Limits fail in half a second, and building squad locks on Apple's FamilyControls](https://dev.to/leonvarga/why-ios-app-limits-fail-in-half-a-second-and-building-squad-locks-on-apples-familycontrols-3jgo) — DEV #ios · 17 Dec 2026
+- [How to Save Telegram Stickers to iMessage on iPhone & iPad (2026)](https://dev.to/vaultbeat/how-to-save-telegram-stickers-to-imessage-on-iphone-ipad-2026-2e86) — DEV #ios · 17 Dec 2026
+- [GDPR / DSGVO Privacy by Architecture: Why On-Device Android Audio Beats Cloud Meeting Bots](https://dev.to/tuyen_huynh_f3fae8431c549/gdpr-dsgvo-privacy-by-architecture-why-on-device-android-audio-beats-cloud-meeting-bots-42g) — DEV #android · 17 Dec 2026
+- [What I Would Test When an Agent Moves Onto Your Glasses](https://dev.to/agentobserver/what-i-would-test-when-an-agent-moves-onto-your-glasses-42af) — DEV #mobile · 17 Dec 2026
 
 ### AI & Agents
 
+- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — OpenAI News · 17 Dec 2026
 - [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) — Claude Code Releases · 16 Dec 2026
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
-- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [Separating Verified Precedent from Guesses Using Hindsight](https://dev.to/upputholla_gopi_bba193b7a/separating-verified-precedent-from-guesses-using-hindsight-4bd8) — DEV #agents · 17 Dec 2026
-- [Have you noticed that AI promotions are almost always videos and games? Can it actually demo enterprise applications?](https://dev.to/jbx1279/have-you-noticed-that-ai-promotions-are-almost-always-videos-and-games-can-it-actually-demo-2255) — DEV #ai · 17 Dec 2026
+- [An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It](https://dev.to/swsgbl/an-automated-audit-graded-our-open-source-project-d-and-chatbots-started-quoting-it-46f8) — DEV #ai · 17 Dec 2026
+- [PulseSense AI: Building an Agricultural Price Forecasting Agent That Learns from Experience](https://dev.to/charan_maram_c23a2ae459f9/pulsesense-ai-building-an-agricultural-price-forecasting-agent-that-learns-from-experience-1djf) — DEV #agents · 17 Dec 2026
 
 ### Community & Tools
 
