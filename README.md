@@ -65,18 +65,18 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [What a Mobile App Development Company Should Hand Over at Launch: A Developer's Checklist](https://dev.to/dzimark/what-a-mobile-app-development-company-should-hand-over-at-launch-a-developers-checklist-3d9j) — DEV #flutter · 17 Dec 2026
+- [Challenge links without a backend: the score lives in the URL](https://dev.to/felix-helleckes/challenge-links-without-a-backend-the-score-lives-in-the-url-1l6n) — DEV #flutter · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
-- [Flutter paywalls at large text: the footer, the price, the restore path](https://dev.to/stephencolor/flutter-paywalls-at-large-text-the-footer-the-price-the-restore-path-417l) — DEV #dart · 16 Dec 2026
+- [25 Flutter interview questions that actually come up in 2026 (with short answers)](https://dev.to/serikbay_a/25-flutter-interview-questions-that-actually-come-up-in-2026-with-short-answers-5eo7) — DEV #dart · 16 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Building a More Flexible AI Recorder Workflow: Local Transcription and BYOK](https://dev.to/nomily/building-a-more-flexible-ai-recorder-workflow-local-transcription-and-byok-2dpd) — DEV #mobile · 17 Dec 2026
-- [Your App Collects No Data. Your Dependencies Didn't Get the Memo.](https://dev.to/russel_dsouza_bd584a3cb2a/your-app-collects-no-data-your-dependencies-didnt-get-the-memo-597j) — DEV #android · 17 Dec 2026
-- [Shipping 87 Mobile Apps and 51 Web Tools as a Solo Indie Developer: How Free Web Utilities Feed Paid Apps](https://dev.to/ootssu/shipping-87-mobile-apps-and-51-web-tools-as-a-solo-indie-developer-how-free-web-utilities-feed-25eg) — DEV #ios · 17 Dec 2026
+- [Google Play closed testing, end to end: setting up the track, getting 12 testers opted in, and fixing what gets in the way](https://dev.to/testerpass/google-play-closed-testing-end-to-end-setting-up-the-track-getting-12-testers-opted-in-and-13k5) — DEV #android · 17 Dec 2026
+- [Agentic Mobile Testing: AI Agents and MCP for Mobile Apps](https://dev.to/test-squad/agentic-mobile-testing-ai-agents-and-mcp-for-mobile-apps-3oh2) — DEV #mobile · 17 Dec 2026
+- [Why iOS App Limits fail in half a second, and building squad locks on Apple's FamilyControls](https://dev.to/leonvarga/why-ios-app-limits-fail-in-half-a-second-and-building-squad-locks-on-apples-familycontrols-3jgo) — DEV #ios · 17 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
 - [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [AI Notetaker Without a Bot: How Botless Recording Works](https://dev.to/sarma_bkp_b06a8e69f8c20e5/ai-notetaker-without-a-bot-how-botless-recording-works-2ocj) — DEV #ai · 17 Dec 2026
-- [What Is a Knowledge Graph? How Connected Data Is Transforming Enterprise AI and Business Intelligence](https://dev.to/ezinsightsai/what-is-a-knowledge-graph-how-connected-data-is-transforming-enterprise-ai-and-business-2bnh) — DEV #agents · 17 Dec 2026
+- [Separating Verified Precedent from Guesses Using Hindsight](https://dev.to/upputholla_gopi_bba193b7a/separating-verified-precedent-from-guesses-using-hindsight-4bd8) — DEV #agents · 17 Dec 2026
+- [Have you noticed that AI promotions are almost always videos and games? Can it actually demo enterprise applications?](https://dev.to/jbx1279/have-you-noticed-that-ai-promotions-are-almost-always-videos-and-games-can-it-actually-demo-2255) — DEV #ai · 17 Dec 2026
 
 ### Community & Tools
 
