@@ -74,18 +74,18 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Try Claude Code's Code Mode on a Mobile Repo Without Loosening Your Guardrails](https://dev.to/prikshit/try-claude-codes-code-mode-on-a-mobile-repo-without-loosening-your-guardrails-5929) — DEV #android · 17 Dec 2026
-- [Find what users hate about any iOS app: pull 1-2 star App Store reviews by country with Python](https://dev.to/dealerstealer/find-what-users-hate-about-any-ios-app-pull-1-2-star-app-store-reviews-by-country-with-python-76a) — DEV #ios · 17 Dec 2026
-- [Dual SIM, Wrong Data Card: A Field Checklist for Leaky Roaming and Missing Codes](https://dev.to/zuowangdao-notes/dual-sim-wrong-data-card-a-field-checklist-for-leaky-roaming-and-missing-codes-39ee) — DEV #mobile · 17 Dec 2026
+- [Why your iPhone reminder didn't go off](https://dev.to/considus/why-your-iphone-reminder-didnt-go-off-38ea) — DEV #ios · 17 Dec 2026
+- [When Do the 14 Days of Closed Testing Start on Google Play?](https://dev.to/testersplay/when-do-the-14-days-of-closed-testing-start-on-google-play-4262) — DEV #android · 17 Dec 2026
+- [Large-Scale App Store & Google Play Review Mining for Product Teams ($0.12 / 1K Reviews)](https://dev.to/jistudiodev/large-scale-app-store-google-play-review-mining-for-product-teams-012-1k-reviews-2phk) — DEV #mobile · 17 Dec 2026
 
 ### AI & Agents
 
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) — Hugging Face Blog · 17 Dec 2026
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — Hugging Face Blog · 17 Dec 2026
+- [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
 - [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) — Google AI Blog · 17 Dec 2026
-- [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) — Claude Code Releases · 16 Dec 2026
-- [Let AI into your databases, on your terms](https://dev.to/offeconsulting/let-ai-into-your-databases-on-your-terms-1fh) — DEV #ai · 17 Dec 2026
-- [I asked DeepSeek Harness to find a trip in my photo library and write a private blog post](https://dev.to/jaevisbuildlog/i-asked-deepseek-harness-to-find-a-trip-in-my-photo-library-and-write-a-private-blog-post-n0f) — DEV #agents · 17 Dec 2026
+- [FixBugs is not a GitHub bot](https://dev.to/kirtivr/fixbugs-is-not-a-github-bot-4k4a) — DEV #agents · 17 Dec 2026
+- [Building an Open-Source LLM Inference Engine on a Laptop with 4 GB of VRAM](https://dev.to/zwannfrederick/building-an-open-source-llm-inference-engine-on-a-laptop-with-4-gb-of-vram-4fbn) — DEV #ai · 17 Dec 2026
 
 ### Community & Tools
 
