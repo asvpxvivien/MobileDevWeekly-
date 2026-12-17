@@ -71,12 +71,12 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 
 ### Mobile (Android & iOS)
 
+- [How it works: time-based garbage collection triggering](https://developer.android.com/blog/posts/time-based-garbage-collection-triggering) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
-- [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Why your iPhone reminder didn't go off](https://dev.to/considus/why-your-iphone-reminder-didnt-go-off-38ea) — DEV #ios · 17 Dec 2026
-- [When Do the 14 Days of Closed Testing Start on Google Play?](https://dev.to/testersplay/when-do-the-14-days-of-closed-testing-start-on-google-play-4262) — DEV #android · 17 Dec 2026
-- [Large-Scale App Store & Google Play Review Mining for Product Teams ($0.12 / 1K Reviews)](https://dev.to/jistudiodev/large-scale-app-store-google-play-review-mining-for-product-teams-012-1k-reviews-2phk) — DEV #mobile · 17 Dec 2026
+- [Add a Chats tab to an existing SwiftUI app with Ethora](https://dev.to/ethora/add-a-chats-tab-to-an-existing-swiftui-app-with-ethora-3kfg) — DEV #ios · 17 Dec 2026
+- [Google lança ML Kit Decisions API para decisões locais no Android](https://dev.to/guiadeti/google-lanca-ml-kit-decisions-api-para-decisoes-locais-no-android-12ga) — DEV #android · 17 Dec 2026
+- [Indie App Growth Notes: App Store and Google Play rejections that have nothing to do with your code: six checks before you submit](https://dev.to/ardhixintelligence/indie-app-growth-notes-app-store-and-google-play-rejections-that-have-nothing-to-do-with-your-329j) — DEV #mobile · 17 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
 - [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) — Google AI Blog · 17 Dec 2026
-- [FixBugs is not a GitHub bot](https://dev.to/kirtivr/fixbugs-is-not-a-github-bot-4k4a) — DEV #agents · 17 Dec 2026
-- [Building an Open-Source LLM Inference Engine on a Laptop with 4 GB of VRAM](https://dev.to/zwannfrederick/building-an-open-source-llm-inference-engine-on-a-laptop-with-4-gb-of-vram-4fbn) — DEV #ai · 17 Dec 2026
+- [A New Member, an Existing Model Grant: Check Group Membership First](https://dev.to/jiwookumar121/a-new-member-an-existing-model-grant-check-group-membership-first-23cj) — DEV #ai · 17 Dec 2026
+- [Intensivão de Claude gratuito: automação, Skills e agentes](https://dev.to/guiadeti/intensivao-de-claude-gratuito-automacao-skills-e-agentes-2oji) — DEV #claude · 17 Dec 2026
 
 ### Community & Tools
 
