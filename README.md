@@ -65,7 +65,7 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [dartpad-v0.2.2](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.2) — Dart SDK Releases · 17 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Why We Replaced Paid Google Maps with OpenStreetMap + Leaflet by Default in CodiMart](https://dev.to/riaj53/why-we-replaced-paid-google-maps-with-openstreetmap-leaflet-by-default-in-codimart-5fno) — DEV #flutter · 17 Dec 2026
+- [One recovery app for any addiction: the data model behind more than 40 habits](https://dev.to/ashley_nethercott_c98f511/one-recovery-app-for-any-addiction-the-data-model-behind-more-than-40-habits-4n79) — DEV #flutter · 17 Dec 2026
 - [What an offline queue does when the server answers late](https://dev.to/stephencolor/what-an-offline-queue-does-when-the-server-answers-late-25jd) — DEV #dart · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -74,18 +74,18 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Running ios-agent-kit with Claude Code on a Hosted Mac: Build, Test, and Screenshot Loop](https://dev.to/macswarm/running-ios-agent-kit-with-claude-code-on-a-hosted-mac-build-test-and-screenshot-loop-3pm2) — DEV #ios · 17 Dec 2026
-- [मैं तो बस Kotlin में अपना MVI reducer थोड़ा सुधारना चाहता था। अब मेरे पास टाइम मशीन है](https://dev.to/roman_yarullin/main-to-bs-kotlin-men-apnaa-mvi-reducer-thoddaa-sudhaarnaa-caahtaa-thaa-ab-mere-paas-ttaaim-mshiin-hai-21f8) — DEV #android · 17 Dec 2026
-- [What I Would Test When an Agent Moves Onto Your Glasses](https://dev.to/agentobserver/what-i-would-test-when-an-agent-moves-onto-your-glasses-42af) — DEV #mobile · 17 Dec 2026
+- [Benchmarking Android Frame Pacing in 3D and Indie Mobile Games](https://dev.to/omgmods/benchmarking-android-frame-pacing-in-3d-and-indie-mobile-games-5e6n) — DEV #android · 17 Dec 2026
+- [Apple security CVE-2026-86990: how an iOS app bypassed Don't Allow](https://dev.to/axrisi/apple-security-cve-2026-86990-how-an-ios-app-bypassed-dont-allow-3fjg) — DEV #ios · 17 Dec 2026
+- [Junior Android resumes work better when they talk shipping first](https://dev.to/sarah_m/junior-android-resumes-work-better-when-they-talk-shipping-first-3b5p) — DEV #mobile · 17 Dec 2026
 
 ### AI & Agents
 
+- [What artists taught us about creative tools in 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/) — Google AI Blog · 17 Dec 2026
 - [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — OpenAI News · 17 Dec 2026
 - [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) — Claude Code Releases · 16 Dec 2026
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
-- [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
-- [How Hindsight Connects Incident History to Runtime Decisions](https://dev.to/saketh_bhargav_ab22c43223/how-hindsight-connects-incident-history-to-runtime-decisions-4f14) — DEV #agents · 17 Dec 2026
-- [Vibe Coding: Are Hackers Having Their Best Era Yet?(What the Research Found)](https://dev.to/itshayder/vibe-coding-are-hackers-having-their-best-era-yetwhat-the-research-found-2fe1) — DEV #ai · 17 Dec 2026
+- [How I built an n8n workflow that turns YouTube videos into drafts I approve first](https://dev.to/davonships/how-i-built-an-n8n-workflow-that-turns-youtube-videos-into-drafts-i-approve-first-pa0) — DEV #ai · 17 Dec 2026
+- [AI Safety Lawsuit: High-Risk Model Requirements for Technical Teams](https://dev.to/claudecraftai/ai-safety-lawsuit-high-risk-model-requirements-for-technical-teams-pi5) — DEV #agents · 17 Dec 2026
 
 ### Community & Tools
 
