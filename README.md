@@ -58,15 +58,15 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 16 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 17 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
+- [Google Play 12-Tester Closed Testing Rejection Fix: The 2026 Production Access Blueprint](https://dev.to/riaj53/google-play-12-tester-closed-testing-rejection-fix-the-2026-production-access-blueprint-4n7b) — DEV #flutter · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
-- [A keyboard focus ring that travels between Flutter chat bubbles](https://dev.to/frankmilvus/a-keyboard-focus-ring-that-travels-between-flutter-chat-bubbles-1c7n) — DEV #flutter · 16 Dec 2026
 - [Shipping v1.6.2 of a Flutter IMAP Email Archiver Across 5 Platforms (iOS, iPadOS, macOS, Android & Windows MSIX)](https://dev.to/maurizio_pizzolante_54c8b/shipping-v162-of-a-flutter-imap-email-archiver-across-5-platforms-ios-ipados-macos-android--4125) — DEV #dart · 16 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,18 +74,18 @@ _Last automatic update: 16 December 2026 · [Browse the full archive →](news/R
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Deadbolt: an app that locks your devices until the work is actually done](https://dev.to/aaravghub/deadbolt-an-app-that-locks-your-devices-until-the-work-is-actually-done-52jo) — DEV #android · 16 Dec 2026
+- [Use by vs best before: what the dates mean](https://dev.to/pantrypilot/use-by-vs-best-before-what-the-dates-mean-3p5l) — DEV #android · 16 Dec 2026
 - [How I turned 33 feelings into little 3D characters for an iPhone app](https://dev.to/artashoja/how-i-turned-33-feelings-into-little-3d-characters-for-an-iphone-app-3923) — DEV #ios · 16 Dec 2026
 - [Six things to check on an iPhone Safari landing page before you spend on ads](https://dev.to/driftstack/six-things-to-check-on-an-iphone-safari-landing-page-before-you-spend-on-ads-2g0f) — DEV #mobile · 16 Dec 2026
 
 ### AI & Agents
 
-- [v2.1.350](https://github.com/anthropics/claude-code/releases/tag/v2.1.350) — Claude Code Releases · 16 Dec 2026
+- [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) — Claude Code Releases · 16 Dec 2026
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
 - [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [I built a macOS menu bar app that shows my Claude Code and ChatGPT limits](https://dev.to/seref_kaynak_becd40133eeb/i-built-a-macos-menu-bar-app-that-shows-my-claude-code-and-chatgpt-limits-126e) — DEV #ai · 16 Dec 2026
-- [Harbor：如何评测能操作终端的 AI 智能体](https://dev.to/arthur1988/harborru-he-ping-ce-neng-cao-zuo-zhong-duan-de-ai-zhi-neng-ti-42) — DEV #agents · 16 Dec 2026
+- [H100 SXM vs PCIe: which is better for training and inference?](https://dev.to/viswaretas_kotra/h100-sxm-vs-pcie-which-is-better-for-training-and-inference-590h) — DEV #ai · 17 Dec 2026
+- [I stopped letting one model write, test, and grade the same code](https://dev.to/cryptopunk_dz2_bd054446a6/i-stopped-letting-one-model-write-test-and-grade-the-same-code-5gj3) — DEV #agents · 17 Dec 2026
 
 ### Community & Tools
 
