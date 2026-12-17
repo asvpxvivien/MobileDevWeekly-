@@ -74,8 +74,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [How to Save Telegram Stickers to iMessage on iPhone & iPad (2026)](https://dev.to/vaultbeat/how-to-save-telegram-stickers-to-imessage-on-iphone-ipad-2026-2e86) — DEV #ios · 17 Dec 2026
-- [GDPR / DSGVO Privacy by Architecture: Why On-Device Android Audio Beats Cloud Meeting Bots](https://dev.to/tuyen_huynh_f3fae8431c549/gdpr-dsgvo-privacy-by-architecture-why-on-device-android-audio-beats-cloud-meeting-bots-42g) — DEV #android · 17 Dec 2026
+- [Running ios-agent-kit with Claude Code on a Hosted Mac: Build, Test, and Screenshot Loop](https://dev.to/macswarm/running-ios-agent-kit-with-claude-code-on-a-hosted-mac-build-test-and-screenshot-loop-3pm2) — DEV #ios · 17 Dec 2026
+- [मैं तो बस Kotlin में अपना MVI reducer थोड़ा सुधारना चाहता था। अब मेरे पास टाइम मशीन है](https://dev.to/roman_yarullin/main-to-bs-kotlin-men-apnaa-mvi-reducer-thoddaa-sudhaarnaa-caahtaa-thaa-ab-mere-paas-ttaaim-mshiin-hai-21f8) — DEV #android · 17 Dec 2026
 - [What I Would Test When an Agent Moves Onto Your Glasses](https://dev.to/agentobserver/what-i-would-test-when-an-agent-moves-onto-your-glasses-42af) — DEV #mobile · 17 Dec 2026
 
 ### AI & Agents
@@ -84,8 +84,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) — Claude Code Releases · 16 Dec 2026
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
-- [An Automated Audit Graded Our Open-Source Project 'D' — and Chatbots Started Quoting It](https://dev.to/swsgbl/an-automated-audit-graded-our-open-source-project-d-and-chatbots-started-quoting-it-46f8) — DEV #ai · 17 Dec 2026
-- [PulseSense AI: Building an Agricultural Price Forecasting Agent That Learns from Experience](https://dev.to/charan_maram_c23a2ae459f9/pulsesense-ai-building-an-agricultural-price-forecasting-agent-that-learns-from-experience-1djf) — DEV #agents · 17 Dec 2026
+- [How Hindsight Connects Incident History to Runtime Decisions](https://dev.to/saketh_bhargav_ab22c43223/how-hindsight-connects-incident-history-to-runtime-decisions-4f14) — DEV #agents · 17 Dec 2026
+- [Vibe Coding: Are Hackers Having Their Best Era Yet?(What the Research Found)](https://dev.to/itshayder/vibe-coding-are-hackers-having-their-best-era-yetwhat-the-research-found-2fe1) — DEV #ai · 17 Dec 2026
 
 ### Community & Tools
 
