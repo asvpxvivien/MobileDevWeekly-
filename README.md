@@ -84,8 +84,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
 - [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [Your agent ignored AGENTS.md? Lint the file before you blame the model](https://dev.to/museagent001/your-agent-ignored-agentsmd-lint-the-file-before-you-blame-the-model-m43) — DEV #agents · 17 Dec 2026
-- [Zero-Leak AI: Deploying a Private Coding Assistant with vLLM and Continue.dev](https://dev.to/bytesrack/zero-leak-ai-deploying-a-private-coding-assistant-with-vllm-and-continuedev-3g39) — DEV #ai · 17 Dec 2026
+- [AI Notetaker Without a Bot: How Botless Recording Works](https://dev.to/sarma_bkp_b06a8e69f8c20e5/ai-notetaker-without-a-bot-how-botless-recording-works-2ocj) — DEV #ai · 17 Dec 2026
+- [What Is a Knowledge Graph? How Connected Data Is Transforming Enterprise AI and Business Intelligence](https://dev.to/ezinsightsai/what-is-a-knowledge-graph-how-connected-data-is-transforming-enterprise-ai-and-business-2bnh) — DEV #agents · 17 Dec 2026
 
 ### Community & Tools
 
