@@ -65,18 +65,18 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [_fe_analyzer_shared-v112.0.0](https://github.com/dart-lang/sdk/releases/tag/_fe_analyzer_shared-v112.0.0) — Dart SDK Releases · 16 Dec 2026
 - [Flutter Wrapped 2026](https://flutter.dev/blog/flutter-wrapped-2026) — Flutter Blog · 15 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Google Play 12-Tester Closed Testing Rejection Fix: The 2026 Production Access Blueprint](https://dev.to/riaj53/google-play-12-tester-closed-testing-rejection-fix-the-2026-production-access-blueprint-4n7b) — DEV #flutter · 17 Dec 2026
+- [Flutter Freezed and json_serializable](https://dev.to/uzairxdev/flutter-freezed-and-jsonserializable-1gk7) — DEV #flutter · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
-- [Shipping v1.6.2 of a Flutter IMAP Email Archiver Across 5 Platforms (iOS, iPadOS, macOS, Android & Windows MSIX)](https://dev.to/maurizio_pizzolante_54c8b/shipping-v162-of-a-flutter-imap-email-archiver-across-5-platforms-ios-ipados-macos-android--4125) — DEV #dart · 16 Dec 2026
+- [More Flutter Widgets That Save Time](https://dev.to/tl77/more-flutter-widgets-that-save-time-3g3j) — DEV #dart · 16 Dec 2026
 
 ### Mobile (Android & iOS)
 
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Notes from Google Play 2026: Broader reach, smarter tools, lasting growth](https://developer.android.com/blog/posts/notes-from-google-play-2026) — Android Developers Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Use by vs best before: what the dates mean](https://dev.to/pantrypilot/use-by-vs-best-before-what-the-dates-mean-3p5l) — DEV #android · 16 Dec 2026
-- [How I turned 33 feelings into little 3D characters for an iPhone app](https://dev.to/artashoja/how-i-turned-33-feelings-into-little-3d-characters-for-an-iphone-app-3923) — DEV #ios · 16 Dec 2026
-- [Six things to check on an iPhone Safari landing page before you spend on ads](https://dev.to/driftstack/six-things-to-check-on-an-iphone-safari-landing-page-before-you-spend-on-ads-2g0f) — DEV #mobile · 16 Dec 2026
+- [TSGG: The Touch Screen Gaming Gang and the Community Built by Play](https://dev.to/anime_animeanime_cbaee/tsgg-the-touch-screen-gaming-gang-and-the-community-built-by-play-4e67) — DEV #mobile · 17 Dec 2026
+- [Android TV and Fire TV Maintenance: Cache, Storage, and Permissions](https://dev.to/mtmanagerguide/android-tv-and-fire-tv-maintenance-cache-storage-and-permissions-c8f) — DEV #android · 17 Dec 2026
+- [Nenhum tutorial me preparou para 9 milhões de registros reais](https://dev.to/dairan/nenhum-tutorial-me-preparou-para-9-milhoes-de-registros-reais-2afb) — DEV #ios · 17 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 - [How to use evals to make GitHub Copilot more effective](https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/) — GitHub Blog — AI & ML · 16 Dec 2026
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) — Google AI Blog · 16 Dec 2026
 - [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — Hugging Face Blog · 16 Dec 2026
-- [H100 SXM vs PCIe: which is better for training and inference?](https://dev.to/viswaretas_kotra/h100-sxm-vs-pcie-which-is-better-for-training-and-inference-590h) — DEV #ai · 17 Dec 2026
-- [I stopped letting one model write, test, and grade the same code](https://dev.to/cryptopunk_dz2_bd054446a6/i-stopped-letting-one-model-write-test-and-grade-the-same-code-5gj3) — DEV #agents · 17 Dec 2026
+- [What Does an AI Agent Bootcamp Cost in the US in 2026?](https://dev.to/monktechnologies/what-does-an-ai-agent-bootcamp-cost-in-the-us-in-2026-270n) — DEV #ai · 17 Dec 2026
+- [Does foreign-trade support need 24-hour staffing? Catch overnight inquiries, hand off in the morning](https://dev.to/chenfeng_ai/does-foreign-trade-support-need-24-hour-staffing-catch-overnight-inquiries-hand-off-in-the-morning-nne) — DEV #agents · 17 Dec 2026
 
 ### Community & Tools
 
