@@ -64,7 +64,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [If a voice agent remembers your customer, give them a Flutter screen to see those memories and ask for a correction](https://dev.to/hasnan_khan_dev_0/if-a-voice-agent-remembers-your-customer-give-them-a-flutter-screen-to-see-those-memories-and-ask-37al) — DEV #flutter · 18 Dec 2026
+- [50% of what, 70% of what? Reading CodeCanyon and Codester terms before you sell or buy](https://dev.to/stacklyn_labs/50-of-what-70-of-what-reading-codecanyon-and-codester-terms-before-you-sell-or-buy-2iob) — DEV #flutter · 18 Dec 2026
 - [Aadhaar Number Validation Explained: Verhoeff vs Luhn](https://dev.to/hiteshpatel/aadhaar-number-validation-explained-verhoeff-vs-luhn-4205) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [MP4, WEBM or MKV: Which Video Format Should You Download on Android?](https://dev.to/malik_hafeez_1c75f8f2f5e2/mp4-webm-or-mkv-which-video-format-should-you-download-on-android-58n8) — DEV #android · 18 Dec 2026
-- [How to Run Antigravity CLI (agy) from Your Phone: SSH, Chat View & Usage](https://dev.to/onecookie/how-to-run-antigravity-cli-agy-from-your-phone-ssh-chat-view-usage-12l5) — DEV #mobile · 18 Dec 2026
+- [Building an offline AI voice tutor in Kotlin Multiplatform](https://dev.to/aljokarm1998/building-an-offline-ai-voice-tutor-in-kotlin-multiplatform-5efj) — DEV #android · 18 Dec 2026
+- [WE HAVE NEVER BEEN MORE CONNECTED, AND SOMEHOW WE’VE NEVER BEEN THIS FUCKING DISTRACTED](https://dev.to/juzo/we-have-never-been-more-connected-and-somehow-weve-never-been-this-fucking-distracted-4n21) — DEV #mobile · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) — GitHub Blog — AI & ML · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [How to Get Your Product Recommended in Claude's Answers](https://dev.to/alichherawalla/how-to-get-your-product-recommended-in-claudes-answers-20dm) — DEV #claude · 18 Dec 2026
-- [My Parents Kept Asking "Is This a Scam?" So I Built ScamShell with OpenClaw](https://dev.to/acoder123/my-parents-kept-asking-is-this-a-scam-so-i-built-scamshell-with-openclaw-2f3i) — DEV #ai · 18 Dec 2026
+- [Best temporal knowledge graph libraries in 2026: 7 options compared](https://dev.to/kapilanspec/best-temporal-knowledge-graph-libraries-in-2026-7-options-compared-3hmb) — DEV #agents · 18 Dec 2026
+- [AI Agents Are Calling Businesses, and Calls Are Up 158%](https://dev.to/yousif_alias_c623bba6573f/ai-agents-are-calling-businesses-and-calls-are-up-158-2baf) — DEV #ai · 18 Dec 2026
 
 ### Community & Tools
 
