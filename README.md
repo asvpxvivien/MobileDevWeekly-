@@ -65,8 +65,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [dartpad-v0.2.2](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.2) — Dart SDK Releases · 17 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [An AI agent behind a Flutter app, in Dart end to end](https://dev.to/john_doe_1d1caee4c77f76a0/an-ai-agent-behind-a-flutter-app-in-dart-end-to-end-57k8) — DEV #flutter · 18 Dec 2026
-- [Enterprise Flutter Clean Architecture: Offline-First Sync and 60FPS Rendering](https://dev.to/saeidparvizi/enterprise-flutter-clean-architecture-offline-first-sync-and-60fps-rendering-3m74) — DEV #dart · 17 Dec 2026
+- [Prayer times in Flutter, offline, in under 200 lines](https://dev.to/rizukirr/prayer-times-in-flutter-offline-in-under-200-lines-414l) — DEV #flutter · 18 Dec 2026
+- [Dart Null Safety: Rules That Matter](https://dev.to/uzairxdev/dart-null-safety-rules-that-matter-24lc) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Integrating Raast Payments into Pakistani Websites and Mobile Apps: A Developer's Checklist](https://dev.to/farhan_kd/integrating-raast-payments-into-pakistani-websites-and-mobile-apps-a-developers-checklist-kd5) — DEV #mobile · 18 Dec 2026
-- [OTA updates in a native app: what you can ship without the App Store, and what you can't](https://dev.to/famitha_ma_b9c13ab1d324e/ota-updates-in-a-native-app-what-you-can-ship-without-the-app-store-and-what-you-cant-3aco) — DEV #ios · 18 Dec 2026
+- [The three-minute handover: True Tone, battery history and Face ID before you pay for a used iPhone](https://dev.to/gomgomhi/the-three-minute-handover-true-tone-battery-history-and-face-id-before-you-pay-for-a-used-iphone-5fm2) — DEV #mobile · 18 Dec 2026
+- [We built a camera that puts a price tag on everything in your photo](https://dev.to/pricam_team/we-built-a-camera-that-puts-a-price-tag-on-everything-in-your-photo-32fl) — DEV #android · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) — GitHub Blog — AI & ML · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [An MCP server with no instructions was skipped 20 of 20 as team-memory. Renamed health-check-rules, it was searched 20 of 20.](https://dev.to/joshinamsterdamai/an-mcp-server-with-no-instructions-was-skipped-20-of-20-as-team-memory-renamed-health-check-rules-ikb) — DEV #ai · 18 Dec 2026
-- [Text diff, JSON validation, markdown-to-HTML and cron expressions for agents: $0.001 per call in USDC (x402, no API keys) — catalog now 74](https://dev.to/alkeke45cpu/text-diff-json-validation-markdown-to-html-and-cron-expressions-for-agents-0001-per-call-in-13oo) — DEV #agents · 18 Dec 2026
+- [A harness leaderboard can't see what breaks coding agents in production](https://dev.to/dm_maslennikov/a-harness-leaderboard-cant-see-what-breaks-coding-agents-in-production-om5) — DEV #agents · 18 Dec 2026
+- [I described a seat-ticketing app in plain words, then made two people book the same seat](https://dev.to/trynocoder/i-described-a-seat-ticketing-app-in-plain-words-then-made-two-people-book-the-same-seat-4jcb) — DEV #ai · 18 Dec 2026
 
 ### Community & Tools
 
-- [Data is a civil liberties issue](https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/) — Stack Overflow Blog · 15 Dec 2026
+- [Harnessing the cache to make your favorite AI faster](https://stackoverflow.blog/2026/12/18/harnessing-the-cache/) — Stack Overflow Blog · 18 Dec 2026
 - [Let Detail sweat the details](https://changelog.com/podcast/695) — Changelog · 15 Dec 2026
 <!-- NEWS-END -->
 
