@@ -65,7 +65,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [dartpad-v0.2.2](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.2) — Dart SDK Releases · 17 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Enterprise Flutter Clean Architecture: Offline-First Sync and 60FPS Rendering](https://dev.to/saeidparvizi/enterprise-flutter-clean-architecture-offline-first-sync-and-60fps-rendering-3m74) — DEV #flutter · 17 Dec 2026
+- [Dart Null Safety: Rules That Matter](https://dev.to/uzairxdev/dart-null-safety-rules-that-matter-24lc) — DEV #flutter · 18 Dec 2026
 - [IA Local na Prática com Dart, Ollama e Gemma 4: Microsserviço e Roteamento de borda](https://dev.to/yagoliveira92/ia-local-na-pratica-com-dart-ollama-e-gemma-4-microsservico-e-roteamento-de-borda-2p8a) — DEV #dart · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [7 lessons from building an app for the moment the internet disappears](https://dev.to/chalidade/7-lessons-from-building-an-app-for-the-moment-the-internet-disappears-1i7d) — DEV #android · 18 Dec 2026
-- [Hands-On Teardown of GlowTree: How a Native SwiftUI, StoreKit iPhone Tool Nails Native On-Device iOS Utility](https://dev.to/leotechstack/hands-on-teardown-of-glowtree-how-a-native-swiftui-storekit-iphone-tool-nails-native-on-device-2ip) — DEV #ios · 17 Dec 2026
+- [Shipping v1.2.6 Across 10 App Store Locales: Offline Dual-Coding + FSRS-6 for Europe, Australia & UK Academic English](https://dev.to/ciguang_app/shipping-v126-across-10-app-store-locales-offline-dual-coding-fsrs-6-for-europe-australia--5b8i) — DEV #ios · 18 Dec 2026
+- [Use Claude Code from your phone and resume Claude Code sessions with TaroBird, an open-source self-hosted ADE](https://dev.to/hugo-lange/use-claude-code-from-your-phone-and-resume-claude-code-sessions-with-tarobird-an-open-source-2kbl) — DEV #mobile · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) — Hugging Face Blog · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [I traced 146 AI agent failures. A better model would have fixed 10.](https://dev.to/brian_busco/i-traced-146-ai-agent-failures-a-better-model-would-have-fixed-10-2mli) — DEV #ai · 18 Dec 2026
-- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) — Simon Willison · 18 Dec 2026
+- [Mistral 5 Drops With NVIDIA, Pharma Runs 90% Fewer Assays & Top New MCP Servers of 2026](https://dev.to/jhparmar/mistral-5-drops-with-nvidia-pharma-runs-90-fewer-assays-top-new-mcp-servers-of-2026-55nl) — DEV #ai · 18 Dec 2026
+- [TaroBird redesigned desktop: a collapsible navigation rail and pinned Bot avatars in a self-hosted Claude Code GUI](https://dev.to/hugo-lange/tarobird-redesigned-desktop-a-collapsible-navigation-rail-and-pinned-bot-avatars-in-a-self-hosted-303a) — DEV #agents · 18 Dec 2026
 
 ### Community & Tools
 
