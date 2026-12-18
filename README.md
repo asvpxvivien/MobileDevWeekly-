@@ -64,8 +64,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [I moved my Dart database off Hive without a data migration. The test that proved it.](https://dev.to/dizitart/i-moved-my-dart-database-off-hive-without-a-data-migration-the-test-that-proved-it-1k76) — DEV #flutter · 18 Dec 2026
-- [Aadhaar Number Validation Explained: Verhoeff vs Luhn](https://dev.to/hiteshpatel/aadhaar-number-validation-explained-verhoeff-vs-luhn-4205) — DEV #dart · 18 Dec 2026
+- [Flutter Arabic RTL Checklist: The Cost Decisions Hidden in Direction](https://dev.to/roeiaapps/flutter-arabic-rtl-checklist-the-cost-decisions-hidden-in-direction-4kfl) — DEV #flutter · 18 Dec 2026
+- [An AI agent behind a Flutter app, in Dart end to end](https://dev.to/john_doe_1d1caee4c77f76a0/an-ai-agent-behind-a-flutter-app-in-dart-end-to-end-57k8) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [The Official Swift SDK for MCP Reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/) — Swift.org · 17 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Your iPhone can run local LLMs. I built an open-source app to prove it](https://dev.to/swarajkhan/your-iphone-can-run-local-llms-i-built-an-open-source-app-to-prove-it-jaj) — DEV #ios · 18 Dec 2026
-- [Travel Data Caps and Expiry Dates: A Field Checklist for eSIM, Roaming, and Dual-SIM Trips](https://dev.to/zuowangdao-notes/travel-data-caps-and-expiry-dates-a-field-checklist-for-esim-roaming-and-dual-sim-trips-514p) — DEV #mobile · 18 Dec 2026
+- [Hands-On Teardown: On-Device Chord Extraction, Viterbi Smoothing, and Guided Tempo Loops in StemChordAI on iOS](https://dev.to/leotechstack/hands-on-teardown-on-device-chord-extraction-viterbi-smoothing-and-guided-tempo-loops-in-5028) — DEV #ios · 18 Dec 2026
+- [Falhas no WeChat para Android permitiam execução remota após pedido de amizade](https://dev.to/guiadeti/falhas-no-wechat-para-android-permitiam-execucao-remota-apos-pedido-de-amizade-3le3) — DEV #android · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [I Sent ChatGPT on a Mock Skydive Into My Mac - Here Is Why It Landed on osascript](https://dev.to/hrlpavan/i-sent-chatgpt-on-a-mock-skydive-into-my-mac-here-is-why-it-landed-on-osascript-36l2) — DEV #ai · 18 Dec 2026
-- [How to Fix "spawn npx ENOENT" & Error -32000 in Claude Desktop and Cursor MCP Servers](https://dev.to/abhinavm945/how-to-fix-spawn-npx-enoent-error-32000-in-claude-desktop-and-cursor-mcp-servers-54nj) — DEV #claude · 18 Dec 2026
+- [Your AI agent can pay for API calls by itself. Here is how to wire it up with MCP + x402.](https://dev.to/maryan_k_bef6cf83fa64e809/your-ai-agent-can-pay-for-api-calls-by-itself-here-is-how-to-wire-it-up-with-mcp-x402-1611) — DEV #ai · 18 Dec 2026
+- [Claude Code: Anthropic Says Delete Your Prompt Rules. Here's Where We Moved Them.](https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i) — DEV #claude · 18 Dec 2026
 
 ### Community & Tools
 
