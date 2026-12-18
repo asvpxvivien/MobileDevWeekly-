@@ -75,8 +75,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [The Official Swift SDK for MCP Reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/) — Swift.org · 17 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Should You Tell a Subscriber Who Pays but Never Opens Your App?](https://dev.to/vidur_saini/should-you-tell-a-subscriber-who-pays-but-never-opens-your-app-3m9m) — DEV #android · 18 Dec 2026
-- [How to get your first 100 app users from TikTok (no ads)](https://dev.to/vidur_saini/how-to-get-your-first-100-app-users-from-tiktok-no-ads-1g7j) — DEV #mobile · 18 Dec 2026
+- [Fix React Native Android 15 Edge-to-Edge Keyboard Bugs](https://dev.to/keshrisuman24/fix-react-native-android-15-edge-to-edge-keyboard-bugs-4m37) — DEV #mobile · 18 Dec 2026
+- [Samsung Galaxy A38 Rumors & Specs: Best Budget 5G Phone Under $500?](https://dev.to/peteramosdev5/samsung-galaxy-a38-rumors-specs-best-budget-5g-phone-under-500-4n74) — DEV #android · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — OpenAI News · 18 Dec 2026
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — Hugging Face Blog · 18 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
-- [Je présente Snatch & Hatch Brainrots!, mon jeu Roblox 16+ en développement](https://dev.to/cyrilrhanouna/je-presente-snatch-hatch-brainrots-mon-jeu-roblox-16-en-developpement-2m00) — DEV #ai · 18 Dec 2026
-- [AI sales agent contention: simulating a shared CRM rate limit with Claude](https://dev.to/kimolsen/ai-sales-agent-contention-simulating-a-shared-crm-rate-limit-with-claude-3nod) — DEV #agents · 18 Dec 2026
+- [From pack-out to dock: wiring a freight buyer agent into your ERP or WMS](https://dev.to/nettrux/from-pack-out-to-dock-wiring-a-freight-buyer-agent-into-your-erp-or-wms-4pfd) — DEV #agents · 18 Dec 2026
+- [AI free trials: length, card, and renewal for 15 tools (Dec 2026)](https://dev.to/rankedbytask/ai-free-trials-length-card-and-renewal-for-15-tools-dec-2026-5f99) — DEV #ai · 18 Dec 2026
 
 ### Community & Tools
 
