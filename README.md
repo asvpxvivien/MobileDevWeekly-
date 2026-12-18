@@ -64,32 +64,32 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [50% of what, 70% of what? Reading CodeCanyon and Codester terms before you sell or buy](https://dev.to/stacklyn_labs/50-of-what-70-of-what-reading-codecanyon-and-codester-terms-before-you-sell-or-buy-2iob) — DEV #flutter · 18 Dec 2026
+- [I moved my Dart database off Hive without a data migration. The test that proved it.](https://dev.to/dizitart/i-moved-my-dart-database-off-hive-without-a-data-migration-the-test-that-proved-it-1k76) — DEV #flutter · 18 Dec 2026
 - [Aadhaar Number Validation Explained: Verhoeff vs Luhn](https://dev.to/hiteshpatel/aadhaar-number-validation-explained-verhoeff-vs-luhn-4205) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [The Official Swift SDK for MCP Reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/) — Swift.org · 17 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Building an offline AI voice tutor in Kotlin Multiplatform](https://dev.to/aljokarm1998/building-an-offline-ai-voice-tutor-in-kotlin-multiplatform-5efj) — DEV #android · 18 Dec 2026
-- [WE HAVE NEVER BEEN MORE CONNECTED, AND SOMEHOW WE’VE NEVER BEEN THIS FUCKING DISTRACTED](https://dev.to/juzo/we-have-never-been-more-connected-and-somehow-weve-never-been-this-fucking-distracted-4n21) — DEV #mobile · 18 Dec 2026
+- [Should You Tell a Subscriber Who Pays but Never Opens Your App?](https://dev.to/vidur_saini/should-you-tell-a-subscriber-who-pays-but-never-opens-your-app-3m9m) — DEV #android · 18 Dec 2026
+- [How to get your first 100 app users from TikTok (no ads)](https://dev.to/vidur_saini/how-to-get-your-first-100-app-users-from-tiktok-no-ads-1g7j) — DEV #mobile · 18 Dec 2026
 
 ### AI & Agents
 
+- [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — OpenAI News · 18 Dec 2026
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — Hugging Face Blog · 18 Dec 2026
-- [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) — GitHub Blog — AI & ML · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
-- [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [Best temporal knowledge graph libraries in 2026: 7 options compared](https://dev.to/kapilanspec/best-temporal-knowledge-graph-libraries-in-2026-7-options-compared-3hmb) — DEV #agents · 18 Dec 2026
-- [AI Agents Are Calling Businesses, and Calls Are Up 158%](https://dev.to/yousif_alias_c623bba6573f/ai-agents-are-calling-businesses-and-calls-are-up-158-2baf) — DEV #ai · 18 Dec 2026
+- [Je présente Snatch & Hatch Brainrots!, mon jeu Roblox 16+ en développement](https://dev.to/cyrilrhanouna/je-presente-snatch-hatch-brainrots-mon-jeu-roblox-16-en-developpement-2m00) — DEV #ai · 18 Dec 2026
+- [AI sales agent contention: simulating a shared CRM rate limit with Claude](https://dev.to/kimolsen/ai-sales-agent-contention-simulating-a-shared-crm-rate-limit-with-claude-3nod) — DEV #agents · 18 Dec 2026
 
 ### Community & Tools
 
-- [Harnessing the cache to make your favorite AI faster](https://stackoverflow.blog/2026/12/18/harnessing-the-cache/) — Stack Overflow Blog · 18 Dec 2026
+- [Understanding evals, Part 1: Machine learning evaluation](https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/) — Stack Overflow Blog · 18 Dec 2026
 - [Let Detail sweat the details](https://changelog.com/podcast/695) — Changelog · 15 Dec 2026
 <!-- NEWS-END -->
 
