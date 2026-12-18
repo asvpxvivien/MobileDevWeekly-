@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 17 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 18 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -71,21 +71,21 @@ _Last automatic update: 17 December 2026 · [Browse the full archive →](news/R
 
 ### Mobile (Android & iOS)
 
-- [How it works: time-based garbage collection triggering](https://developer.android.com/blog/posts/time-based-garbage-collection-triggering) — Android Developers Blog · 17 Dec 2026
+- [The Official Swift SDK for MCP Reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/) — Swift.org · 17 Dec 2026
+- [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Add a Chats tab to an existing SwiftUI app with Ethora](https://dev.to/ethora/add-a-chats-tab-to-an-existing-swiftui-app-with-ethora-3kfg) — DEV #ios · 17 Dec 2026
-- [Google lança ML Kit Decisions API para decisões locais no Android](https://dev.to/guiadeti/google-lanca-ml-kit-decisions-api-para-decisoes-locais-no-android-12ga) — DEV #android · 17 Dec 2026
-- [Indie App Growth Notes: App Store and Google Play rejections that have nothing to do with your code: six checks before you submit](https://dev.to/ardhixintelligence/indie-app-growth-notes-app-store-and-google-play-rejections-that-have-nothing-to-do-with-your-329j) — DEV #mobile · 17 Dec 2026
+- [116 programas de segurança no Android Studio: fechei os 12 lotes 📱🛡️](https://dev.to/luciano47/116-programas-de-seguranca-no-android-studio-fechei-os-12-lotes-30ga) — DEV #android · 18 Dec 2026
+- [Hands-On Teardown of GlowTree: How a Native SwiftUI, StoreKit iPhone Tool Nails Native On-Device iOS Utility](https://dev.to/leotechstack/hands-on-teardown-of-glowtree-how-a-native-swiftui-storekit-iphone-tool-nails-native-on-device-2ip) — DEV #ios · 17 Dec 2026
 
 ### AI & Agents
 
-- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — Hugging Face Blog · 17 Dec 2026
+- [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) — GitHub Blog — AI & ML · 17 Dec 2026
+- [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) — Hugging Face Blog · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) — Google AI Blog · 17 Dec 2026
-- [A New Member, an Existing Model Grant: Check Group Membership First](https://dev.to/jiwookumar121/a-new-member-an-existing-model-grant-check-group-membership-first-23cj) — DEV #ai · 17 Dec 2026
-- [Intensivão de Claude gratuito: automação, Skills e agentes](https://dev.to/guiadeti/intensivao-de-claude-gratuito-automacao-skills-e-agentes-2oji) — DEV #claude · 17 Dec 2026
+- [TrialCopilot's Agentic Pipeline: How Multi-Agent Orchestration Turns a Clinical Question Into a Rigorous Real-World Study](https://dev.to/mech_app_ai/trialcopilots-agentic-pipeline-how-multi-agent-orchestration-turns-a-clinical-question-into-a-31ld) — DEV #agents · 18 Dec 2026
+- [Stop Copying Data By Hand: WordPress Automation with Zaplane](https://dev.to/rofiqulislamrimon/stop-copying-data-by-hand-wordpress-automation-with-zaplane-1oo0) — DEV #ai · 18 Dec 2026
 
 ### Community & Tools
 
