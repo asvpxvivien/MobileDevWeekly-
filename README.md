@@ -65,8 +65,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [dartpad-v0.2.2](https://github.com/dart-lang/sdk/releases/tag/dartpad-v0.2.2) — Dart SDK Releases · 17 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [From a Simple Flutter Task to My First Open Source Sponsorship: Crisp Chat Journey](https://dev.to/alaminkarno/from-a-simple-flutter-task-to-my-first-open-source-sponsorship-crisp-chat-journey-5d2p) — DEV #flutter · 18 Dec 2026
-- [IA Local na Prática com Dart, Ollama e Gemma 4: Microsserviço e Roteamento de borda](https://dev.to/yagoliveira92/ia-local-na-pratica-com-dart-ollama-e-gemma-4-microsservico-e-roteamento-de-borda-2p8a) — DEV #dart · 17 Dec 2026
+- [An AI agent behind a Flutter app, in Dart end to end](https://dev.to/john_doe_1d1caee4c77f76a0/an-ai-agent-behind-a-flutter-app-in-dart-end-to-end-57k8) — DEV #flutter · 18 Dec 2026
+- [Enterprise Flutter Clean Architecture: Offline-First Sync and 60FPS Rendering](https://dev.to/saeidparvizi/enterprise-flutter-clean-architecture-offline-first-sync-and-60fps-rendering-3m74) — DEV #dart · 17 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Why a three-point angle in a CAD drawing can read 90 or 270](https://dev.to/evancarter_dev/why-a-three-point-angle-in-a-cad-drawing-can-read-90-or-270-3m5a) — DEV #ios · 18 Dec 2026
-- [How 0.6 seconds of stereo footage fooled our VR video player](https://dev.to/forrestzhu/how-06-seconds-of-stereo-footage-fooled-our-vr-video-player-4ip5) — DEV #android · 18 Dec 2026
+- [Integrating Raast Payments into Pakistani Websites and Mobile Apps: A Developer's Checklist](https://dev.to/farhan_kd/integrating-raast-payments-into-pakistani-websites-and-mobile-apps-a-developers-checklist-kd5) — DEV #mobile · 18 Dec 2026
+- [OTA updates in a native app: what you can ship without the App Store, and what you can't](https://dev.to/famitha_ma_b9c13ab1d324e/ota-updates-in-a-native-app-what-you-can-ship-without-the-app-store-and-what-you-cant-3aco) — DEV #ios · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/) — GitHub Blog — AI & ML · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [\[Boost\]](https://dev.to/notclyv/-2c4d) — DEV #ai · 18 Dec 2026
-- [Paper value is not exit value: building a treasury agent for Solana multisigs with the CoinGecko AP](https://dev.to/rijyel/paper-value-is-not-exit-value-building-a-treasury-agent-for-solana-multisigs-with-the-coingecko-ap-eco) — DEV #agents · 18 Dec 2026
+- [An MCP server with no instructions was skipped 20 of 20 as team-memory. Renamed health-check-rules, it was searched 20 of 20.](https://dev.to/joshinamsterdamai/an-mcp-server-with-no-instructions-was-skipped-20-of-20-as-team-memory-renamed-health-check-rules-ikb) — DEV #ai · 18 Dec 2026
+- [Text diff, JSON validation, markdown-to-HTML and cron expressions for agents: $0.001 per call in USDC (x402, no API keys) — catalog now 74](https://dev.to/alkeke45cpu/text-diff-json-validation-markdown-to-html-and-cron-expressions-for-agents-0001-per-call-in-13oo) — DEV #agents · 18 Dec 2026
 
 ### Community & Tools
 
