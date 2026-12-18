@@ -75,7 +75,7 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
 - [Introducing Kotlin Long-Term Security Support](https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/) — Kotlin Blog · 16 Dec 2026
 - [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [116 programas de segurança no Android Studio: fechei os 12 lotes 📱🛡️](https://dev.to/luciano47/116-programas-de-seguranca-no-android-studio-fechei-os-12-lotes-30ga) — DEV #android · 18 Dec 2026
+- [7 lessons from building an app for the moment the internet disappears](https://dev.to/chalidade/7-lessons-from-building-an-app-for-the-moment-the-internet-disappears-1i7d) — DEV #android · 18 Dec 2026
 - [Hands-On Teardown of GlowTree: How a Native SwiftUI, StoreKit iPhone Tool Nails Native On-Device iOS Utility](https://dev.to/leotechstack/hands-on-teardown-of-glowtree-how-a-native-swiftui-storekit-iphone-tool-nails-native-on-device-2ip) — DEV #ios · 17 Dec 2026
 
 ### AI & Agents
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) — Hugging Face Blog · 17 Dec 2026
 - [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI News · 17 Dec 2026
-- [TrialCopilot's Agentic Pipeline: How Multi-Agent Orchestration Turns a Clinical Question Into a Rigorous Real-World Study](https://dev.to/mech_app_ai/trialcopilots-agentic-pipeline-how-multi-agent-orchestration-turns-a-clinical-question-into-a-31ld) — DEV #agents · 18 Dec 2026
-- [Stop Copying Data By Hand: WordPress Automation with Zaplane](https://dev.to/rofiqulislamrimon/stop-copying-data-by-hand-wordpress-automation-with-zaplane-1oo0) — DEV #ai · 18 Dec 2026
+- [I traced 146 AI agent failures. A better model would have fixed 10.](https://dev.to/brian_busco/i-traced-146-ai-agent-failures-a-better-model-would-have-fixed-10-2mli) — DEV #ai · 18 Dec 2026
+- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) — Simon Willison · 18 Dec 2026
 
 ### Community & Tools
 
