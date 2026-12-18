@@ -71,26 +71,26 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 ### Mobile (Android & iOS)
 
+- [Dive into agentic coding](https://developer.apple.com/news/?id=35iax50x) — Apple Developer News · 18 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [The Official Swift SDK for MCP Reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/) — Swift.org · 17 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Get ready with the latest beta releases](https://developer.apple.com/news/get-ready-with-latest-beta-27-4) — Apple Developer News · 15 Dec 2026
-- [Fix React Native Android 15 Edge-to-Edge Keyboard Bugs](https://dev.to/keshrisuman24/fix-react-native-android-15-edge-to-edge-keyboard-bugs-4m37) — DEV #mobile · 18 Dec 2026
-- [Samsung Galaxy A38 Rumors & Specs: Best Budget 5G Phone Under $500?](https://dev.to/peteramosdev5/samsung-galaxy-a38-rumors-specs-best-budget-5g-phone-under-500-4n74) — DEV #android · 18 Dec 2026
+- [Your iPhone can run local LLMs. I built an open-source app to prove it](https://dev.to/swarajkhan/your-iphone-can-run-local-llms-i-built-an-open-source-app-to-prove-it-jaj) — DEV #ios · 18 Dec 2026
+- [Travel Data Caps and Expiry Dates: A Field Checklist for eSIM, Roaming, and Dual-SIM Trips](https://dev.to/zuowangdao-notes/travel-data-caps-and-expiry-dates-a-field-checklist-for-esim-roaming-and-dual-sim-trips-514p) — DEV #mobile · 18 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — Claude Code Releases · 18 Dec 2026
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
-- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — OpenAI News · 18 Dec 2026
-- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — Hugging Face Blog · 18 Dec 2026
-- [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) — Claude Code Releases · 17 Dec 2026
-- [From pack-out to dock: wiring a freight buyer agent into your ERP or WMS](https://dev.to/nettrux/from-pack-out-to-dock-wiring-a-freight-buyer-agent-into-your-erp-or-wms-4pfd) — DEV #agents · 18 Dec 2026
-- [AI free trials: length, card, and renewal for 15 tools (Dec 2026)](https://dev.to/rankedbytask/ai-free-trials-length-card-and-renewal-for-15-tools-dec-2026-5f99) — DEV #ai · 18 Dec 2026
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
+- [I Sent ChatGPT on a Mock Skydive Into My Mac - Here Is Why It Landed on osascript](https://dev.to/hrlpavan/i-sent-chatgpt-on-a-mock-skydive-into-my-mac-here-is-why-it-landed-on-osascript-36l2) — DEV #ai · 18 Dec 2026
+- [How to Fix "spawn npx ENOENT" & Error -32000 in Claude Desktop and Cursor MCP Servers](https://dev.to/abhinavm945/how-to-fix-spawn-npx-enoent-error-32000-in-claude-desktop-and-cursor-mcp-servers-54nj) — DEV #claude · 18 Dec 2026
 
 ### Community & Tools
 
-- [Understanding evals, Part 1: Machine learning evaluation](https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/) — Stack Overflow Blog · 18 Dec 2026
-- [Let Detail sweat the details](https://changelog.com/podcast/695) — Changelog · 15 Dec 2026
+- [Prompts aren't guardrails: securing AI agents at the API layer](https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/) — Stack Overflow Blog · 18 Dec 2026
+- [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
 ## News Archive
