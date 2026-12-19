@@ -64,7 +64,7 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [How to Build an Interactive App Mascot with Rive in 2027: A Developer's Guide](https://dev.to/uianimation/how-to-build-an-interactive-app-mascot-with-rive-in-2027-a-developers-guide-245p) — DEV #flutter · 19 Dec 2026
+- [LexDrill: a Windows app that shows how you searched, not just how many words you found](https://dev.to/wrenlexdrill/lexdrill-a-windows-app-that-shows-how-you-searched-not-just-how-many-words-you-found-9nc) — DEV #flutter · 19 Dec 2026
 - [Flutter Arabic RTL Checklist: The Cost Decisions Hidden in Direction](https://dev.to/roeiaapps/flutter-arabic-rtl-checklist-the-cost-decisions-hidden-in-direction-4kfl) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Claude Code push notifications don't work for many Android users. Here's what actually works.](https://dev.to/cosmovex_72/claude-code-push-notifications-dont-work-for-many-android-users-heres-what-actually-works-452c) — DEV #android · 19 Dec 2026
-- [Full closets, nothing to wear: how I built ShuStyle on my own](https://dev.to/shu_style/full-closets-nothing-to-wear-how-i-built-shustyle-on-my-own-4m09) — DEV #mobile · 19 Dec 2026
+- [Inspect Android App HTTP/HTTPS Traffic in the Cloud with Reqable + Phonebox](https://dev.to/phonebox/inspect-android-app-httphttps-traffic-in-the-cloud-with-reqable-phonebox-4nil) — DEV #android · 19 Dec 2026
+- [Hands-On Teardown: How LashLens Runs Apple Vision Calipers, Tapered Bezier Lashes, and Zero-Leak Iris Buffers on iOS](https://dev.to/leotechstack/hands-on-teardown-how-lashlens-runs-apple-vision-calipers-tapered-bezier-lashes-and-zero-leak-291b) — DEV #ios · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [36 Projects from ML to Advanced AI: How I Structured the Portfolio (and What Each Phase Teaches)](https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18) — DEV #ai · 19 Dec 2026
-- [I gave Google's Gemini agent one errand. It never asked first.](https://dev.to/dukeonai/i-gave-googles-gemini-agent-one-errand-it-never-asked-first-5e4p) — DEV #agents · 19 Dec 2026
+- [Intel Core Ultra Series 4: What's Confirmed for Nova Lake, What's Leaked, and What to Budget](https://dev.to/louhmi_was_lost/intel-core-ultra-series-4-whats-confirmed-for-nova-lake-whats-leaked-and-what-to-budget-2l7k) — DEV #ai · 19 Dec 2026
+- [Classify multi-agent failures and keep the traces](https://dev.to/conorbronsdon/classify-multi-agent-failures-and-keep-the-traces-2m1n) — DEV #agents · 19 Dec 2026
 
 ### Community & Tools
 
