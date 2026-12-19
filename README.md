@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Why Mobile VPNs Silently Die in the Background: iOS 50 MB Jetsam, Android OEM Killers, and NAT Timeouts](https://dev.to/drumvpn/why-mobile-vpns-silently-die-in-the-background-ios-50-mb-jetsam-android-oem-killers-and-nat-2p4m) — DEV #android · 19 Dec 2026
-- [Aspiring Software Engineer | AI & ML Enthusiast 🤖](https://dev.to/jahnavi_kareti/aspiring-software-engineer-ai-ml-enthusiast-1d89) — DEV #mobile · 19 Dec 2026
+- [Claude Code push notifications don't work for many Android users. Here's what actually works.](https://dev.to/cosmovex_72/claude-code-push-notifications-dont-work-for-many-android-users-heres-what-actually-works-452c) — DEV #android · 19 Dec 2026
+- [Full closets, nothing to wear: how I built ShuStyle on my own](https://dev.to/shu_style/full-closets-nothing-to-wear-how-i-built-shustyle-on-my-own-4m09) — DEV #mobile · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [OpenAI's GPT-5.6 in Kiro Cuts Token Cost — It Doesn't Cut the Review Work](https://dev.to/neticslabs/openais-gpt-56-in-kiro-cuts-token-cost-it-doesnt-cut-the-review-work-1lm2) — DEV #ai · 19 Dec 2026
-- [Quantum Machines AI Agent: Automating QPU Calibration at Scale](https://dev.to/claudecraftai/quantum-machines-ai-agent-automating-qpu-calibration-at-scale-7a0) — DEV #agents · 19 Dec 2026
+- [36 Projects from ML to Advanced AI: How I Structured the Portfolio (and What Each Phase Teaches)](https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18) — DEV #ai · 19 Dec 2026
+- [I gave Google's Gemini agent one errand. It never asked first.](https://dev.to/dukeonai/i-gave-googles-gemini-agent-one-errand-it-never-asked-first-5e4p) — DEV #agents · 19 Dec 2026
 
 ### Community & Tools
 
