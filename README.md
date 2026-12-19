@@ -64,8 +64,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Three rewrites, one app: lessons from React-NodeGUI, Flutter and Compose](https://dev.to/team-spotube/three-rewrites-one-app-lessons-from-react-nodegui-flutter-and-compose-3ppn) — DEV #flutter · 19 Dec 2026
-- [I moved my Dart database off Hive without a data migration. The test that proved it.](https://dev.to/dizitart/i-moved-my-dart-database-off-hive-without-a-data-migration-the-test-that-proved-it-1k76) — DEV #dart · 18 Dec 2026
+- [How to Build an Interactive App Mascot with Rive in 2027: A Developer's Guide](https://dev.to/uianimation/how-to-build-an-interactive-app-mascot-with-rive-in-2027-a-developers-guide-245p) — DEV #flutter · 19 Dec 2026
+- [Flutter Arabic RTL Checklist: The Cost Decisions Hidden in Direction](https://dev.to/roeiaapps/flutter-arabic-rtl-checklist-the-cost-decisions-hidden-in-direction-4kfl) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [What's new in Map Tools 3.2](https://dev.to/luraventis/whats-new-in-map-tools-32-47m0) — DEV #android · 19 Dec 2026
-- [Passkeys on iPhone Safari: what breaks between the demo and production](https://dev.to/driftstack/passkeys-on-iphone-safari-what-breaks-between-the-demo-and-production-57id) — DEV #ios · 19 Dec 2026
+- [Why Mobile VPNs Silently Die in the Background: iOS 50 MB Jetsam, Android OEM Killers, and NAT Timeouts](https://dev.to/drumvpn/why-mobile-vpns-silently-die-in-the-background-ios-50-mb-jetsam-android-oem-killers-and-nat-2p4m) — DEV #android · 19 Dec 2026
+- [Aspiring Software Engineer | AI & ML Enthusiast 🤖](https://dev.to/jahnavi_kareti/aspiring-software-engineer-ai-ml-enthusiast-1d89) — DEV #mobile · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [BloomClock](https://dev.to/sai_chaitanya/bloomclock-5b2i) — DEV #ai · 19 Dec 2026
-- [The Model Becomes a Setting: Perplexity's Coding Agent](https://dev.to/dishant0406/the-model-becomes-a-setting-perplexitys-coding-agent-57pf) — DEV #agents · 19 Dec 2026
+- [OpenAI's GPT-5.6 in Kiro Cuts Token Cost — It Doesn't Cut the Review Work](https://dev.to/neticslabs/openais-gpt-56-in-kiro-cuts-token-cost-it-doesnt-cut-the-review-work-1lm2) — DEV #ai · 19 Dec 2026
+- [Quantum Machines AI Agent: Automating QPU Calibration at Scale](https://dev.to/claudecraftai/quantum-machines-ai-agent-automating-qpu-calibration-at-scale-7a0) — DEV #agents · 19 Dec 2026
 
 ### Community & Tools
 
