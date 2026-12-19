@@ -64,8 +64,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [When a Flutter AI stream stops mid code, four states still have to settle](https://dev.to/stephencolor/when-a-flutter-ai-stream-stops-mid-code-four-states-still-have-to-settle-1p82) — DEV #flutter · 19 Dec 2026
-- [Prayer times in Flutter, offline, in under 200 lines](https://dev.to/rizukirr/prayer-times-in-flutter-offline-in-under-200-lines-414l) — DEV #dart · 18 Dec 2026
+- [Looping video in Flutter with video_player: lists, preloading and dispose](https://dev.to/guy_eshel/looping-video-in-flutter-with-videoplayer-lists-preloading-and-dispose-5gka) — DEV #dart · 19 Dec 2026
+- [Why I Built a 100% On-Device Location Reminder + Shift Calendar App for Android (No Account, No Server)](https://dev.to/placealert/why-i-built-a-100-on-device-location-reminder-shift-calendar-app-for-android-no-account-no-594i) — DEV #flutter · 19 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Android 加固平台全面对比：360、腾讯乐固、爱加密、梆梆与 XopProtector，谁更值得选择？](https://dev.to/like/android-jia-gu-ping-tai-quan-mian-dui-bi-360-teng-xun-le-gu-ai-jia-mi-bang-bang-yu-xopprotectorshui-geng-zhi-de-xuan-ze--1oae) — DEV #android · 19 Dec 2026
-- [Website Speed in Delhi: Why Mobile Performance Shapes SEO](https://dev.to/designdreamers/website-speed-in-delhi-why-mobile-performance-shapes-seo-15d4) — DEV #mobile · 19 Dec 2026
+- [How to Start Shizuku with Wireless Debugging: A Complete Android Guide Without Root or a Computer](https://dev.to/danishali92/how-to-start-shizuku-with-wireless-debugging-a-complete-android-guide-without-root-or-a-computer-2oi5) — DEV #android · 19 Dec 2026
+- [We Price the One-Time Purchase at 1.2 to 2.5 Times the Annual Subscription](https://dev.to/sidegiants/we-price-the-one-time-purchase-at-12-to-25-times-the-annual-subscription-57ok) — DEV #ios · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [Hashing, CSV/YAML conversion and IBAN validation for agents: $0.001 per call in USDC (x402, no API keys) — catalog now 78](https://dev.to/alkeke45cpu/hashing-csvyaml-conversion-and-iban-validation-for-agents-0001-per-call-in-usdc-x402-no-api-5agd) — DEV #ai · 19 Dec 2026
-- [How many retries make the cheaper coding model the expensive one](https://dev.to/donk8r/how-many-retries-make-the-cheaper-coding-model-the-expensive-one-3b7p) — DEV #agents · 19 Dec 2026
+- [Can Your GPU Run Qwen4-35B-A3B or DeepSeek V4.1 Flash? Exact GQA/MoE KV-Cache VRAM & Cloud Math (2026)](https://dev.to/v_bi_591870ce2d332ef4f9/can-your-gpu-run-qwen4-35b-a3b-or-deepseek-v41-flash-exact-gqamoe-kv-cache-vram-cloud-math-2nb2) — DEV #ai · 19 Dec 2026
+- [Testing a shared memory store against Claude Code's built-in memory](https://dev.to/olshen/testing-a-shared-memory-store-against-claude-codes-built-in-memory-4cdi) — DEV #claude · 19 Dec 2026
 
 ### Community & Tools
 
