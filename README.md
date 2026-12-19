@@ -64,8 +64,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Your Flutter reminder fires on the emulator and never on Android 14. Here is why](https://dev.to/stacklyn_labs/your-flutter-reminder-fires-on-the-emulator-and-never-on-android-14-here-is-why-h2m) — DEV #flutter · 19 Dec 2026
-- [Why Streaming AI Chat Breaks Flutter Markdown — and How We Built markdown_kit](https://dev.to/k9i/why-streaming-ai-chat-breaks-flutter-markdown-and-how-we-built-markdownkit-3i10) — DEV #dart · 18 Dec 2026
+- [Three rewrites, one app: lessons from React-NodeGUI, Flutter and Compose](https://dev.to/team-spotube/three-rewrites-one-app-lessons-from-react-nodegui-flutter-and-compose-3ppn) — DEV #flutter · 19 Dec 2026
+- [I moved my Dart database off Hive without a data migration. The test that proved it.](https://dev.to/dizitart/i-moved-my-dart-database-off-hive-without-a-data-migration-the-test-that-proved-it-1k76) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Push notifications on iOS and Android: my setup checklist](https://dev.to/manthanbhatt/push-notifications-on-ios-and-android-my-setup-checklist-cab) — DEV #mobile · 19 Dec 2026
-- [Building an iOS Engineering App From Real Industrial Refrigeration Experience](https://dev.to/sametnail/building-an-ios-engineering-app-from-real-industrial-refrigeration-experience-3opm) — DEV #ios · 19 Dec 2026
+- [What's new in Map Tools 3.2](https://dev.to/luraventis/whats-new-in-map-tools-32-47m0) — DEV #android · 19 Dec 2026
+- [Passkeys on iPhone Safari: what breaks between the demo and production](https://dev.to/driftstack/passkeys-on-iphone-safari-what-breaks-between-the-demo-and-production-57id) — DEV #ios · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [AI agent permission scopes: Deny what is not granted](https://dev.to/grahamroger/ai-agent-permission-scopes-deny-what-is-not-granted-4fjk) — DEV #agents · 19 Dec 2026
-- [AI-First Buyers Pick on Price Far Less, Clutch Survey Finds](https://dev.to/yousif_alias_c623bba6573f/ai-first-buyers-pick-on-price-far-less-clutch-survey-finds-1o87) — DEV #ai · 19 Dec 2026
+- [BloomClock](https://dev.to/sai_chaitanya/bloomclock-5b2i) — DEV #ai · 19 Dec 2026
+- [The Model Becomes a Setting: Perplexity's Coding Agent](https://dev.to/dishant0406/the-model-becomes-a-setting-perplexitys-coding-agent-57pf) — DEV #agents · 19 Dec 2026
 
 ### Community & Tools
 
