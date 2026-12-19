@@ -64,7 +64,7 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [I shipped ByteBots: a free Android color-sort puzzle that clears pixel art](https://dev.to/faizan_elahi_097501b46047/i-shipped-bytebots-a-free-android-color-sort-puzzle-that-clears-pixel-art-2lmg) — DEV #flutter · 19 Dec 2026
+- [When a Flutter AI stream stops mid code, four states still have to settle](https://dev.to/stephencolor/when-a-flutter-ai-stream-stops-mid-code-four-states-still-have-to-settle-1p82) — DEV #flutter · 19 Dec 2026
 - [Prayer times in Flutter, offline, in under 200 lines](https://dev.to/rizukirr/prayer-times-in-flutter-offline-in-under-200-lines-414l) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Why a Delhi Business Website Feels Slow on Mobile: A Speed, SEO and Debugging Guide](https://dev.to/designdreamers/why-a-delhi-business-website-feels-slow-on-mobile-a-speed-seo-and-debugging-guide-20el) — DEV #mobile · 19 Dec 2026
-- [A squircle is not a rounded rectangle: what iOS actually masks](https://dev.to/daolong_xu_c58fbaa01ea4ea/a-squircle-is-not-a-rounded-rectangle-what-ios-actually-masks-f18) — DEV #ios · 19 Dec 2026
+- [Android 加固平台全面对比：360、腾讯乐固、爱加密、梆梆与 XopProtector，谁更值得选择？](https://dev.to/like/android-jia-gu-ping-tai-quan-mian-dui-bi-360-teng-xun-le-gu-ai-jia-mi-bang-bang-yu-xopprotectorshui-geng-zhi-de-xuan-ze--1oae) — DEV #android · 19 Dec 2026
+- [Website Speed in Delhi: Why Mobile Performance Shapes SEO](https://dev.to/designdreamers/website-speed-in-delhi-why-mobile-performance-shapes-seo-15d4) — DEV #mobile · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [Five Apify Actors that turn Korean public data into English JSON (no Korean API keys)](https://dev.to/rosybloomstudio/five-apify-actors-that-turn-korean-public-data-into-english-json-no-korean-api-keys-32ja) — DEV #ai · 19 Dec 2026
-- [Explora el perfil de jugador y partidas en vivo de tu ot en Byte 🕹️](https://dev.to/sofiaforcastdistribucion/explora-el-perfil-de-jugador-y-partidas-en-vivo-de-tu-ot-en-byte-36l0) — DEV #agents · 19 Dec 2026
+- [Hashing, CSV/YAML conversion and IBAN validation for agents: $0.001 per call in USDC (x402, no API keys) — catalog now 78](https://dev.to/alkeke45cpu/hashing-csvyaml-conversion-and-iban-validation-for-agents-0001-per-call-in-usdc-x402-no-api-5agd) — DEV #ai · 19 Dec 2026
+- [How many retries make the cheaper coding model the expensive one](https://dev.to/donk8r/how-many-retries-make-the-cheaper-coding-model-the-expensive-one-3b7p) — DEV #agents · 19 Dec 2026
 
 ### Community & Tools
 
