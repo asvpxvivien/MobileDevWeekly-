@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 18 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 19 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -73,10 +73,10 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 
 - [Dive into agentic coding](https://developer.apple.com/news/?id=35iax50x) — Apple Developer News · 18 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
-- [The Official Swift SDK for MCP Reaches 1.0](https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/) — Swift.org · 17 Dec 2026
+- [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Hands-On Teardown: On-Device Chord Extraction, Viterbi Smoothing, and Guided Tempo Loops in StemChordAI on iOS](https://dev.to/leotechstack/hands-on-teardown-on-device-chord-extraction-viterbi-smoothing-and-guided-tempo-loops-in-5028) — DEV #ios · 18 Dec 2026
-- [Falhas no WeChat para Android permitiam execução remota após pedido de amizade](https://dev.to/guiadeti/falhas-no-wechat-para-android-permitiam-execucao-remota-apos-pedido-de-amizade-3le3) — DEV #android · 18 Dec 2026
+- [Avis sur SocialLite : est-ce que l'app vaut le coup ? Prix, limites et alternatives (iPhone, 2026)](https://dev.to/ayumu_kitabayashi_8e0de96/avis-sur-sociallite-est-ce-que-lapp-vaut-le-coup-prix-limites-et-alternatives-iphone-2026-1b3g) — DEV #ios · 19 Dec 2026
+- [Android 12 TTS goes quiet offline? Trace four failures from the first callback to the speaker](https://dev.to/aidcgo/android-12-tts-goes-quiet-offline-trace-four-failures-from-the-first-callback-to-the-speaker-j14) — DEV #android · 18 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 18 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [Your AI agent can pay for API calls by itself. Here is how to wire it up with MCP + x402.](https://dev.to/maryan_k_bef6cf83fa64e809/your-ai-agent-can-pay-for-api-calls-by-itself-here-is-how-to-wire-it-up-with-mcp-x402-1611) — DEV #ai · 18 Dec 2026
-- [Claude Code: Anthropic Says Delete Your Prompt Rules. Here's Where We Moved Them.](https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i) — DEV #claude · 18 Dec 2026
+- [Notas de Chamadas de Vendas: Armazene e Recupere Fatos de Contas com Datas](https://dev.to/union_mate/notas-de-chamadas-de-vendas-armazene-e-recupere-fatos-de-contas-com-datas-5g73) — DEV #ai · 19 Dec 2026
+- [I Cut My Agent's Estimated Token Usage by 99.6% With One Tool — Traced in Sentry](https://dev.to/skydrop_d1e97707c87135345/i-cut-my-agents-estimated-token-usage-by-996-with-one-tool-traced-in-sentry-396g) — DEV #agents · 18 Dec 2026
 
 ### Community & Tools
 
