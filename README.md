@@ -64,7 +64,7 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Flutter CI/CD With GitHub Actions](https://dev.to/uzairxdev/flutter-cicd-with-github-actions-314c) — DEV #flutter · 19 Dec 2026
+- [Firebase Dynamic Links shutdown 11 January 2027: fix it](https://dev.to/israr-kundi/firebase-dynamic-links-shutdown-11-january-2027-fix-it-2d35) — DEV #flutter · 19 Dec 2026
 - [Prayer times in Flutter, offline, in under 200 lines](https://dev.to/rizukirr/prayer-times-in-flutter-offline-in-under-200-lines-414l) — DEV #dart · 18 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [¿Qué IA tienen apps móviles oficiales? (dic 2026)](https://dev.to/rankedbytask/que-ia-tienen-apps-moviles-oficiales-dic-2026-cfg) — DEV #ios · 19 Dec 2026
-- [Which AI tools have official mobile apps? (Dec 2026)](https://dev.to/rankedbytask/which-ai-tools-have-official-mobile-apps-dec-2026-2p1o) — DEV #android · 19 Dec 2026
+- [Before Flashing Firmware: A Technician's Pre-Flight Safety Checklist](https://dev.to/sonunishad/before-flashing-firmware-a-technicians-pre-flight-safety-checklist-4ajn) — DEV #android · 19 Dec 2026
+- [AirPods Pro 3 vs AirPods 5 for Creators: Editing, Calls, and Battery Trade-Offs](https://dev.to/thecreatorshelf/airpods-pro-3-vs-airpods-5-for-creators-editing-calls-and-battery-trade-offs-2o1o) — DEV #ios · 19 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 19 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [I scanned 71 public Lovable and Bolt repos. 13 had serious security problems](https://dev.to/beingrealfrank/i-scanned-71-public-lovable-and-bolt-repos-13-had-serious-security-problems-3agg) — DEV #ai · 19 Dec 2026
-- [CLAUDE.md Mistakes: Why Claude Code Ignores Your Rules (and How to Lay Out Subdirectories)](https://dev.to/_gary_f8a5c9d66a48f501/claudemd-mistakes-why-claude-code-ignores-your-rules-and-how-to-lay-out-subdirectories-94j) — DEV #claude · 19 Dec 2026
+- [How to Resize Segmentation Masks Without Adding Class IDs](https://dev.to/jackm-singularity/how-to-resize-segmentation-masks-without-adding-class-ids-1i28) — DEV #ai · 19 Dec 2026
+- [Symbol-Indexed Navigation: How Coding Agents Can Stop Burning Tokens on Grep-and-Scroll Repository Exploration](https://dev.to/mech_app_ai/symbol-indexed-navigation-how-coding-agents-can-stop-burning-tokens-on-grep-and-scroll-repository-1hi) — DEV #agents · 19 Dec 2026
 
 ### Community & Tools
 
