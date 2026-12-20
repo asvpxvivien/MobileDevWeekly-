@@ -64,7 +64,7 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Why the same Flutter™ form can look different after an import](https://dev.to/vbcsoftsuite/why-the-same-flutter-form-can-look-different-after-an-import-1m6b) — DEV #flutter · 20 Dec 2026
+- [Buy a template or build from scratch? Find the layer where your app is actually different](https://dev.to/stacklyn_labs/buy-a-template-or-build-from-scratch-find-the-layer-where-your-app-is-actually-different-28c0) — DEV #flutter · 20 Dec 2026
 - [Your Flutter reminder fires on the emulator and never on Android 14. Here is why](https://dev.to/stacklyn_labs/your-flutter-reminder-fires-on-the-emulator-and-never-on-android-14-here-is-why-h2m) — DEV #dart · 19 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Resumo da semana: Mosca em 141/141, 116 programas Android e lojas no ar](https://dev.to/luciano47/resumo-da-semana-mosca-em-141141-116-programas-android-e-lojas-no-ar-1j8i) — DEV #android · 20 Dec 2026
-- [Why Mosaic Blur, Highlighter Pens, and PDF Black Boxes Still Leak — And How to Verify True Redaction](https://dev.to/gsailing19/why-mosaic-blur-highlighter-pens-and-pdf-black-boxes-still-leak-and-how-to-verify-true-redaction-4l7p) — DEV #ios · 20 Dec 2026
+- [How to set up Google Play RTDN with a Node.js backend](https://dev.to/appsupa/how-to-set-up-google-play-rtdn-with-a-nodejs-backend-d6m) — DEV #android · 20 Dec 2026
+- [Building a Display Compatibility Database: Lessons from 5,140 Phone Models](https://dev.to/alghanimobileparts/building-a-display-compatibility-database-lessons-from-5140-phone-models-nke) — DEV #mobile · 20 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [US Data Center Electricity in Python: Why Mixing Report Editions Gives the Wrong Growth Rate](https://dev.to/choruswire/us-data-center-electricity-in-python-why-mixing-report-editions-gives-the-wrong-growth-rate-2fhl) — DEV #ai · 20 Dec 2026
-- [How to Benchmark a Coding Agent on Your Own Codebase](https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c) — DEV #agents · 20 Dec 2026
+- [Weekly #52-2026: PHP Security Updates, Go in Web Frameworks, Anthropic’s Agents, Developer Hiring, and TikTok](https://dev.to/weekly/weekly-52-2026-php-security-updates-go-in-web-frameworks-anthropics-agents-developer-hiring-hj7) — DEV #ai · 20 Dec 2026
+- [AI in Space, 85% HealthTech Budgets & the End of Synthetic Hype](https://dev.to/jhparmar/ai-in-space-85-healthtech-budgets-the-end-of-synthetic-hype-db8) — DEV #agents · 20 Dec 2026
 
 ### Community & Tools
 
