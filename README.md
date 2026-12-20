@@ -64,7 +64,7 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [I built a privacy-first fitness tracker, and it's now live on Google Play](https://dev.to/warriorking28/i-built-a-privacy-first-fitness-tracker-and-its-now-live-on-google-play-ne3) — DEV #flutter · 20 Dec 2026
+- [I built an open-source voice assistant for developers that runs on the AI you choose](https://dev.to/devcatropa/i-built-an-open-source-voice-assistant-for-developers-that-runs-on-the-ai-you-choose-2hb2) — DEV #flutter · 20 Dec 2026
 - [Your Flutter reminder fires on the emulator and never on Android 14. Here is why](https://dev.to/stacklyn_labs/your-flutter-reminder-fires-on-the-emulator-and-never-on-android-14-here-is-why-h2m) — DEV #dart · 19 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Holiday flight delays and last-minute New Year's Eve in Europe: how to rescue a disrupted trip](https://dev.to/theconciergeapp/holiday-flight-delays-and-last-minute-new-years-eve-in-europe-how-to-rescue-a-disrupted-trip-5g69) — DEV #ios · 20 Dec 2026
-- [Famous arguments, scorecard #5: the Oxford comma](https://dev.to/debatora/famous-arguments-scorecard-5-the-oxford-comma-28ci) — DEV #android · 20 Dec 2026
+- [Plan vs. Build + MCP on Android: Designing Safer Mobile Coding Workflows Without Root](https://dev.to/atr7a/plan-vs-build-mcp-on-android-designing-safer-mobile-coding-workflows-without-root-15c6) — DEV #android · 20 Dec 2026
+- [Building PingAtlas: honest network diagnostics with no account and no cloud probes](https://dev.to/grahammiranda13wins/building-pingatlas-honest-network-diagnostics-with-no-account-and-no-cloud-probes-1gio) — DEV #ios · 20 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [We ran 360 local LLM JSON extractions: 100% parsed, 19.7% broke the contract](https://dev.to/nightmoose/we-ran-360-local-llm-json-extractions-100-parsed-197-broke-the-contract-4omb) — DEV #ai · 20 Dec 2026
-- [Building Name Dot Arena: a browser card battler where names become cards](https://dev.to/mirai55721/building-name-dot-arena-a-browser-card-battler-where-names-become-cards-2lef) — DEV #claude · 20 Dec 2026
+- [Private AI Is Not Compliant AI: What On-Premise LLMs Still Leave on You](https://dev.to/iictp/private-ai-is-not-compliant-ai-what-on-premise-llms-still-leave-on-you-7gc) — DEV #ai · 20 Dec 2026
+- [Let your AI agent deploy the app it just built (one prompt, HTTPS link)](https://dev.to/hosting_vibe/let-your-ai-agent-deploy-the-app-it-just-built-one-prompt-https-link-20mk) — DEV #claude · 20 Dec 2026
 
 ### Community & Tools
 
