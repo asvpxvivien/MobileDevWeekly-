@@ -75,8 +75,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
+- [Resumo da semana: Mosca em 141/141, 116 programas Android e lojas no ar](https://dev.to/luciano47/resumo-da-semana-mosca-em-141141-116-programas-android-e-lojas-no-ar-1j8i) — DEV #android · 20 Dec 2026
 - [Why Mosaic Blur, Highlighter Pens, and PDF Black Boxes Still Leak — And How to Verify True Redaction](https://dev.to/gsailing19/why-mosaic-blur-highlighter-pens-and-pdf-black-boxes-still-leak-and-how-to-verify-true-redaction-4l7p) — DEV #ios · 20 Dec 2026
-- [Android Game Updates: Why Version Numbers Matter More Than You Think](https://dev.to/malik_hafeez_1c75f8f2f5e2/android-game-updates-why-version-numbers-matter-more-than-you-think-4j6l) — DEV #android · 20 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [What a slicer sees when you export an AI model to STL](https://dev.to/yanhua_wang/what-a-slicer-sees-when-you-export-an-ai-model-to-stl-gp5) — DEV #ai · 20 Dec 2026
-- [I Tested Sentinel-IR MCP on 39,512 Real Source Files and 1,755 CI Pipelines — Here Is What Happened...](https://dev.to/jackymencz/i-tested-sentinel-ir-mcp-on-39512-real-source-files-and-1755-ci-pipelines-here-is-what-3ld7) — DEV #agents · 20 Dec 2026
+- [US Data Center Electricity in Python: Why Mixing Report Editions Gives the Wrong Growth Rate](https://dev.to/choruswire/us-data-center-electricity-in-python-why-mixing-report-editions-gives-the-wrong-growth-rate-2fhl) — DEV #ai · 20 Dec 2026
+- [How to Benchmark a Coding Agent on Your Own Codebase](https://dev.to/sanukhandev/how-to-benchmark-a-coding-agent-on-your-own-codebase-124c) — DEV #agents · 20 Dec 2026
 
 ### Community & Tools
 
