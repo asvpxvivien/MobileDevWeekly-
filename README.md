@@ -75,8 +75,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [تعلم الأمن السيبراني من الهاتف: إيه اللي ينفع فعلًا وإيه اللي بيضيع وقتك](https://dev.to/minamagdyrushdy/tlm-lmn-lsybrny-mn-lhtf-yh-lly-ynf-flan-wyh-lly-bydy-wqtk-2e4) — DEV #android · 20 Dec 2026
-- [Why scrolling transcripts fail during live meetings (and what a topic map changes)](https://dev.to/erickong/why-scrolling-transcripts-fail-during-live-meetings-and-what-a-topic-map-changes-1m6f) — DEV #mobile · 20 Dec 2026
+- [Holiday flight delays and last-minute New Year's Eve in Europe: how to rescue a disrupted trip](https://dev.to/theconciergeapp/holiday-flight-delays-and-last-minute-new-years-eve-in-europe-how-to-rescue-a-disrupted-trip-5g69) — DEV #ios · 20 Dec 2026
+- [Famous arguments, scorecard #5: the Oxford comma](https://dev.to/debatora/famous-arguments-scorecard-5-the-oxford-comma-28ci) — DEV #android · 20 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [How I Built Voice-Follow Scrolling for a Maid of Honor Speech Template](https://dev.to/jay_promptercue/how-i-built-voice-follow-scrolling-for-a-maid-of-honor-speech-template-2mhf) — DEV #ai · 20 Dec 2026
-- [Skills vs. MCP vs. RAG vs. Memory: The Four-Channel AI Context Map](https://dev.to/suren_khachatryan/skills-vs-mcp-vs-rag-vs-memory-the-four-channel-ai-context-map-d54) — DEV #agents · 20 Dec 2026
+- [We ran 360 local LLM JSON extractions: 100% parsed, 19.7% broke the contract](https://dev.to/nightmoose/we-ran-360-local-llm-json-extractions-100-parsed-197-broke-the-contract-4omb) — DEV #ai · 20 Dec 2026
+- [Building Name Dot Arena: a browser card battler where names become cards](https://dev.to/mirai55721/building-name-dot-arena-a-browser-card-battler-where-names-become-cards-2lef) — DEV #claude · 20 Dec 2026
 
 ### Community & Tools
 
