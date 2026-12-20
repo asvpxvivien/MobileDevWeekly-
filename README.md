@@ -64,8 +64,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Fix Android & Flutter Facebook Login Invalid Key Hash Error (2026 Play App Signing Guide)](https://dev.to/riaj53/fix-android-flutter-facebook-login-invalid-key-hash-error-2026-play-app-signing-guide-1kh) — DEV #flutter · 20 Dec 2026
-- [Flutter Arabic RTL Checklist: The Cost Decisions Hidden in Direction](https://dev.to/roeiaapps/flutter-arabic-rtl-checklist-the-cost-decisions-hidden-in-direction-4kfl) — DEV #dart · 18 Dec 2026
+- [Publish Flutter App on Play Store](https://dev.to/uzairxdev/publish-flutter-app-on-play-store-5698) — DEV #flutter · 20 Dec 2026
+- [When a Flutter AI stream stops mid code, four states still have to settle](https://dev.to/stephencolor/when-a-flutter-ai-stream-stops-mid-code-four-states-still-have-to-settle-1p82) — DEV #dart · 19 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Phonebox Templates & Starter Kits: n8n Workflows, CLAUDE.md/AGENTS.md Rules & Multi-Phone Fleet Scripts](https://dev.to/phonebox/phonebox-templates-starter-kits-n8n-workflows-claudemdagentsmd-rules-multi-phone-fleet-f01) — DEV #android · 19 Dec 2026
-- [Hands-On Teardown: How LashLens Runs Apple Vision Calipers, Tapered Bezier Lashes, and Zero-Leak Iris Buffers on iOS](https://dev.to/leotechstack/hands-on-teardown-how-lashlens-runs-apple-vision-calipers-tapered-bezier-lashes-and-zero-leak-291b) — DEV #ios · 19 Dec 2026
+- [Add to Home Screen on iOS Safari: what beforeinstallprompt will not tell you](https://dev.to/driftstack/add-to-home-screen-on-ios-safari-what-beforeinstallprompt-will-not-tell-you-3ljj) — DEV #ios · 20 Dec 2026
+- [The Messy Reality of Parsing EPUB, PDF, MOBI, and FB2 for Text-to-Speech on Android](https://dev.to/yukinagato/the-messy-reality-of-parsing-epub-pdf-mobi-and-fb2-for-text-to-speech-on-android-4cbj) — DEV #android · 20 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [What to Check When AI Deploys Your SPA](https://dev.to/bgprogramming79/what-to-check-when-ai-deploys-your-spa-26kk) — DEV #ai · 20 Dec 2026
-- [A pay-per-use x402 check your agent can call with zero signup: examine a claim before you rely on it](https://dev.to/syzygyresearch/a-pay-per-use-x402-check-your-agent-can-call-with-zero-signup-examine-a-claim-before-you-rely-on-it-59jh) — DEV #agents · 19 Dec 2026
+- [TECHNO-WANDRI: Understanding AI Without the Hype](https://dev.to/technowandri/techno-wandri-understanding-ai-without-the-hype-4opl) — DEV #ai · 20 Dec 2026
+- [Out of quota by Wednesday](https://dev.to/phpboyscout/out-of-quota-by-wednesday-1p8b) — DEV #agents · 20 Dec 2026
 
 ### Community & Tools
 
