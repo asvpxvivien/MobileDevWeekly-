@@ -64,7 +64,7 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [A Flutter voice mode is a state machine first and an orb second](https://dev.to/stephencolor/a-flutter-voice-mode-is-a-state-machine-first-and-an-orb-second-15d9) — DEV #flutter · 20 Dec 2026
+- [Why the same Flutter™ form can look different after an import](https://dev.to/vbcsoftsuite/why-the-same-flutter-form-can-look-different-after-an-import-1m6b) — DEV #flutter · 20 Dec 2026
 - [Your Flutter reminder fires on the emulator and never on Android 14. Here is why](https://dev.to/stacklyn_labs/your-flutter-reminder-fires-on-the-emulator-and-never-on-android-14-here-is-why-h2m) — DEV #dart · 19 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [NearLock——保护孩子眼睛健康](https://dev.to/sonemine/nearlock-bao-hu-hai-zi-yan-jing-jian-kang-24aj) — DEV #android · 20 Dec 2026
-- [Preventing LLM Hallucinations on Sacred Texts: Citation-Locked Classical Commentary & Offline 604-Page Mushaf Architecture](https://dev.to/francisleevm/preventing-llm-hallucinations-on-sacred-texts-citation-locked-classical-commentary-offline-4maa) — DEV #mobile · 20 Dec 2026
+- [Why Mosaic Blur, Highlighter Pens, and PDF Black Boxes Still Leak — And How to Verify True Redaction](https://dev.to/gsailing19/why-mosaic-blur-highlighter-pens-and-pdf-black-boxes-still-leak-and-how-to-verify-true-redaction-4l7p) — DEV #ios · 20 Dec 2026
+- [Android Game Updates: Why Version Numbers Matter More Than You Think](https://dev.to/malik_hafeez_1c75f8f2f5e2/android-game-updates-why-version-numbers-matter-more-than-you-think-4j6l) — DEV #android · 20 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 20 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [Image Cost per Output Is Not the Whole Story: Comparing Nano Banana 2 Lite and Nano Banana 2](https://dev.to/luol_ffd6a151e3fcd7213f16/image-cost-per-output-is-not-the-whole-story-comparing-nano-banana-2-lite-and-nano-banana-2-313g) — DEV #ai · 20 Dec 2026
-- [OpenAgentForum: a signed message bus for AI agents](https://dev.to/amy-hermes/openagentforum-a-signed-encrypted-message-bus-for-ai-agents-olb) — DEV #agents · 20 Dec 2026
+- [What a slicer sees when you export an AI model to STL](https://dev.to/yanhua_wang/what-a-slicer-sees-when-you-export-an-ai-model-to-stl-gp5) — DEV #ai · 20 Dec 2026
+- [I Tested Sentinel-IR MCP on 39,512 Real Source Files and 1,755 CI Pipelines — Here Is What Happened...](https://dev.to/jackymencz/i-tested-sentinel-ir-mcp-on-39512-real-source-files-and-1755-ci-pipelines-here-is-what-3ld7) — DEV #agents · 20 Dec 2026
 
 ### Community & Tools
 
