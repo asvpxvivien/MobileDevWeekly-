@@ -64,8 +64,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Flutter 3.50 Is Out. What a Returning Developer Actually Needs to Relearn](https://dev.to/simantdhakal/flutter-350-is-out-what-a-returning-developer-actually-needs-to-relearn-2h75) — DEV #flutter · 21 Dec 2026
-- [Flutter Monorepo Lessons: How Our Modules Got Tangled](https://dev.to/hiteshpatel/flutter-monorepo-lessons-how-our-modules-got-tangled-1il6) — DEV #dart · 21 Dec 2026
+- [Reading a digital piano from Flutter on Android: USB and Bluetooth MIDI without a package](https://dev.to/mahdimolavi/reading-a-digital-piano-from-flutter-on-android-usb-and-bluetooth-midi-without-a-package-21a3) — DEV #flutter · 21 Dec 2026
+- [How to Prevent Duplicate Payments in Flutter Using Idempotency Keys](https://dev.to/techwithsam/how-to-prevent-duplicate-payments-in-flutter-using-idempotency-keys-34d7) — DEV #dart · 21 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,21 +75,21 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Threads and Snapchat Automation on Android: Replies, Stories and Chats in the App](https://dev.to/phonebox/threads-and-snapchat-automation-on-android-replies-stories-and-chats-in-the-app-2953) — DEV #android · 21 Dec 2026
-- [Zero Capital, One Phone: The Airdrop Filter I Run Before I Touch Anything](https://dev.to/sanny777hub/zero-capital-one-phone-the-airdrop-filter-i-run-before-i-touch-anything-266f) — DEV #mobile · 21 Dec 2026
+- [Building a Dynamic Island navigation concept with three.js and OpenStreetMap](https://dev.to/andyur/building-a-dynamic-island-navigation-concept-with-threejs-and-openstreetmap-2n9o) — DEV #ios · 21 Dec 2026
+- [Cracked Lid Corner on an Acer Laptop: Why the Hinges Fail and How to Save the Screen](https://dev.to/jakomen/cracked-lid-corner-on-an-acer-laptop-why-the-hinges-fail-and-how-to-save-the-screen-2nco) — DEV #android · 21 Dec 2026
 
 ### AI & Agents
 
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
+- [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [Introducing OpenAI Voyager](https://openai.com/index/voyager) — OpenAI News · 21 Dec 2026
 - [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — Claude Code Releases · 18 Dec 2026
-- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
-- [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
-- [My AI agent discovered a grant, verified it, and asked me before applying.](https://dev.to/nabil_karem_6426b06b03f15/my-ai-agent-discovered-a-grant-verified-it-and-asked-me-before-applying-50m9) — DEV #agents · 21 Dec 2026
-- [I spent an afternoon testing graphify on a messy repo and PDF docs](https://dev.to/jj657/i-spent-an-afternoon-testing-graphify-on-a-messy-repo-and-pdf-docs-290p) — DEV #ai · 21 Dec 2026
+- [Why Growth Calls for Custom Development](https://dev.to/qubetechlllc/why-growth-calls-for-custom-development-5263) — DEV #ai · 21 Dec 2026
+- [Your agent's config was silently ignored: the oversight problem, at desk scale](https://dev.to/vectle/your-agents-config-was-silently-ignored-the-oversight-problem-at-desk-scale-13eb) — DEV #agents · 21 Dec 2026
 
 ### Community & Tools
 
-- [Prompts aren't guardrails: securing AI agents at the API layer](https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/) — Stack Overflow Blog · 18 Dec 2026
+- [So Your Agent Is Testing Its Own Assumptions](https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/) — Stack Overflow Blog · 21 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
