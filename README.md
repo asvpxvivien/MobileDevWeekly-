@@ -75,8 +75,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Android virtual camera that is root-free and works on the latest Android firmware](https://dev.to/luckystrikky/android-virtual-camera-that-is-root-free-and-works-on-the-latest-android-firmware-3k66) — DEV #android · 21 Dec 2026
-- [The meetup-day script for a used MacBook or iPad: battery · activation lock and MDM · then the display](https://dev.to/gomgomhi/the-meetup-day-script-for-a-used-macbook-or-ipad-battery-activation-lock-and-mdm-then-the-4eak) — DEV #ios · 20 Dec 2026
+- [StateFlow vs SharedFlow for UI state and one-off events](https://dev.to/duong_vu_849ad2e23c665cff/stateflow-vs-sharedflow-for-ui-state-and-one-off-events-82b) — DEV #android · 21 Dec 2026
+- [Six languages, picked by how many people speak them](https://dev.to/prepdkitchen/six-languages-picked-by-how-many-people-speak-them-1d21) — DEV #mobile · 21 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
+- [Texas Halts Alleged Crypto Pyramid Scheme After Zero-Risk Millionaire Promises](https://dev.to/yagyaraj_sharma_6cd410179/texas-halts-alleged-crypto-pyramid-scheme-after-zero-risk-millionaire-promises-58l7) — DEV #ai · 21 Dec 2026
 - [My slop score was mostly counting em dashes](https://dev.to/ikkun1222/my-slop-score-was-mostly-counting-em-dashes-1ob8) — DEV #agents · 21 Dec 2026
-- [Building a 9ms n8n AI Security & Cost-Loop Auditor in Pure Python](https://dev.to/kautsar_mahdan/building-a-9ms-n8n-ai-security-cost-loop-auditor-in-pure-python-23ja) — DEV #ai · 21 Dec 2026
 
 ### Community & Tools
 
