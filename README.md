@@ -84,8 +84,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
+- [How Anthropic’s New Models Could Turn Your AI Workflow Into a 48‑Hour Hackathon](https://dev.to/amrithesh_dev/how-anthropics-new-models-could-turn-your-ai-workflow-into-a-48-hour-hackathon-g20) — DEV #claude · 21 Dec 2026
 - [Post Quantum repo you can point your agent at for skill.mds and hardening](https://dev.to/webxos/post-quantum-repo-you-can-point-your-agent-at-for-skillmds-and-hardening-52g4) — DEV #ai · 21 Dec 2026
-- [Prompting Isn't the Skill. Specifying Is.](https://dev.to/akshit_behera/prompting-isnt-the-skill-specifying-is-5cha) — DEV #claude · 21 Dec 2026
 
 ### Community & Tools
 
