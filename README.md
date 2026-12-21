@@ -64,8 +64,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Reading a digital piano from Flutter on Android: USB and Bluetooth MIDI without a package](https://dev.to/mahdimolavi/reading-a-digital-piano-from-flutter-on-android-usb-and-bluetooth-midi-without-a-package-21a3) — DEV #flutter · 21 Dec 2026
-- [How to Prevent Duplicate Payments in Flutter Using Idempotency Keys](https://dev.to/techwithsam/how-to-prevent-duplicate-payments-in-flutter-using-idempotency-keys-34d7) — DEV #dart · 21 Dec 2026
+- [Best Free Offline German Learning Apps (A1–B2) in 2027: An Honest Comparison](https://dev.to/mahmoud_abdo/best-free-offline-german-learning-apps-a1-b2-in-2027-an-honest-comparison-3omf) — DEV #flutter · 21 Dec 2026
+- [Why AGENTS.md Alone Won't Save Your Flutter Codebase](https://dev.to/czarify/why-agentsmd-alone-wont-save-your-flutter-codebase-460n) — DEV #dart · 21 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,17 +75,17 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Building a Dynamic Island navigation concept with three.js and OpenStreetMap](https://dev.to/andyur/building-a-dynamic-island-navigation-concept-with-threejs-and-openstreetmap-2n9o) — DEV #ios · 21 Dec 2026
-- [Cracked Lid Corner on an Acer Laptop: Why the Hinges Fail and How to Save the Screen](https://dev.to/jakomen/cracked-lid-corner-on-an-acer-laptop-why-the-hinges-fail-and-how-to-save-the-screen-2nco) — DEV #android · 21 Dec 2026
+- [3 Ways the Nothing Phone 4a Price Hike Changes Your December Upgrade](https://dev.to/mango7777/3-ways-the-nothing-phone-4a-price-hike-changes-your-december-upgrade-13ng) — DEV #mobile · 21 Dec 2026
+- [How Alexandra recognises a wardrobe on-device with Apple's Vision framework](https://dev.to/grahammiranda13wins/how-alexandra-recognises-a-wardrobe-on-device-with-apples-vision-framework-4993) — DEV #ios · 21 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) — Claude Code Releases · 21 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
-- [Introducing OpenAI Voyager](https://openai.com/index/voyager) — OpenAI News · 21 Dec 2026
-- [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — Claude Code Releases · 18 Dec 2026
-- [Why Growth Calls for Custom Development](https://dev.to/qubetechlllc/why-growth-calls-for-custom-development-5263) — DEV #ai · 21 Dec 2026
-- [Your agent's config was silently ignored: the oversight problem, at desk scale](https://dev.to/vectle/your-agents-config-was-silently-ignored-the-oversight-problem-at-desk-scale-13eb) — DEV #agents · 21 Dec 2026
+- [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
+- [Post Quantum repo you can point your agent at for skill.mds and hardening](https://dev.to/webxos/post-quantum-repo-you-can-point-your-agent-at-for-skillmds-and-hardening-52g4) — DEV #ai · 21 Dec 2026
+- [Prompting Isn't the Skill. Specifying Is.](https://dev.to/akshit_behera/prompting-isnt-the-skill-specifying-is-5cha) — DEV #claude · 21 Dec 2026
 
 ### Community & Tools
 
