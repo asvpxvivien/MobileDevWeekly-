@@ -64,7 +64,7 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [How We Built an Offline-First POS & ERP for Fertilizer Dealers](https://dev.to/ahmed_tahir/how-we-built-an-offline-first-pos-erp-for-fertilizer-dealers-200m) — DEV #flutter · 20 Dec 2026
+- [Publish Flutter App on App Store](https://dev.to/uzairxdev/publish-flutter-app-on-app-store-58n8) — DEV #flutter · 21 Dec 2026
 - [A Flutter voice mode is a state machine first and an orb second](https://dev.to/stephencolor/a-flutter-voice-mode-is-a-state-machine-first-and-an-orb-second-15d9) — DEV #dart · 20 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [StateFlow vs SharedFlow for UI state and one-off events](https://dev.to/duong_vu_849ad2e23c665cff/stateflow-vs-sharedflow-for-ui-state-and-one-off-events-82b) — DEV #android · 21 Dec 2026
-- [Six languages, picked by how many people speak them](https://dev.to/prepdkitchen/six-languages-picked-by-how-many-people-speak-them-1d21) — DEV #mobile · 21 Dec 2026
+- [手机浏览器看短剧：地址栏挡字幕时，怎样在普通观看、全屏与横屏之间取舍](https://dev.to/fangao/shou-ji-liu-lan-qi-kan-duan-ju-di-zhi-lan-dang-zi-mu-shi-zen-yang-zai-pu-tong-guan-kan-quan-ping-yu-heng-ping-zhi-jian-qu-she-5177) — DEV #mobile · 21 Dec 2026
+- [6v6 Heavy Mech Warfare vs Snappy 2D Physics Robot Boxing: War Robots and Mech Boxing on Android](https://dev.to/arcadefightnotes/6v6-heavy-mech-warfare-vs-snappy-2d-physics-robot-boxing-war-robots-and-mech-boxing-on-android-4f40) — DEV #android · 21 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [Texas Halts Alleged Crypto Pyramid Scheme After Zero-Risk Millionaire Promises](https://dev.to/yagyaraj_sharma_6cd410179/texas-halts-alleged-crypto-pyramid-scheme-after-zero-risk-millionaire-promises-58l7) — DEV #ai · 21 Dec 2026
-- [My slop score was mostly counting em dashes](https://dev.to/ikkun1222/my-slop-score-was-mostly-counting-em-dashes-1ob8) — DEV #agents · 21 Dec 2026
+- [They Don't Fear AI. They Fear You Not Needing Them.](https://dev.to/kevcam2407/they-dont-fear-ai-they-fear-you-not-needing-them-10bm) — DEV #ai · 21 Dec 2026
+- [AI Agent Sandboxes & Code Execution Compared (2026): E2B vs Modal vs Cloudflare Agents vs Browserbase](https://dev.to/aiboss88/ai-agent-sandboxes-code-execution-compared-2026-e2b-vs-modal-vs-cloudflare-agents-vs-4059) — DEV #agents · 21 Dec 2026
 
 ### Community & Tools
 
