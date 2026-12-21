@@ -64,7 +64,7 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
 - [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [4 things hiding in your Android App Bundle that code review won't catch (but Google Play will)](https://dev.to/bundlyze/4-things-hiding-in-your-android-app-bundle-that-code-review-wont-catch-but-google-play-will-2l96) — DEV #flutter · 21 Dec 2026
+- [Why AGENTS.md Alone Won't Save Your Flutter Codebase](https://dev.to/czarify/why-agentsmd-alone-wont-save-your-flutter-codebase-460n) — DEV #flutter · 21 Dec 2026
 - [A Flutter voice mode is a state machine first and an orb second](https://dev.to/stephencolor/a-flutter-voice-mode-is-a-state-machine-first-and-an-orb-second-15d9) — DEV #dart · 20 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Die meisten Streits sind zwei Monologe im selben Kostüm](https://dev.to/debatora/die-meisten-streits-sind-zwei-monologe-im-selben-kostum-4chk) — DEV #android · 21 Dec 2026
-- [On-Device Duplicate & Similar Photo Detection on iOS 1.6: Exact Copies vs. Cropped Edits Without Cloud Uploads](https://dev.to/xiang_lin_b695c124f33ba91/on-device-duplicate-similar-photo-detection-on-ios-16-exact-copies-vs-cropped-edits-without-8gd) — DEV #ios · 21 Dec 2026
+- [Our onboarding tour's buttons were 58px wide on a 320px phone, and giving them the whole row made them 123px](https://dev.to/daniel_pertu/our-onboarding-tours-buttons-were-58px-wide-on-a-320px-phone-and-giving-them-the-whole-row-made-44ac) — DEV #mobile · 21 Dec 2026
+- [Designing Quiet iOS Home & Lock Screen Affirmation Widgets Paired With 3-Minute Audio Scenes](https://dev.to/evellaapp/designing-quiet-ios-home-lock-screen-affirmation-widgets-paired-with-3-minute-audio-scenes-545f) — DEV #ios · 21 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/) — Google AI Blog · 18 Dec 2026
 - [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/) — GitHub Blog — AI & ML · 18 Dec 2026
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI News · 18 Dec 2026
-- [Best 5 Free YouTube Transcript Tools I Tested (No Sign-Up Options Included)](https://dev.to/wang_fei/best-5-free-youtube-transcript-tools-i-tested-no-sign-up-options-included-5fjc) — DEV #ai · 21 Dec 2026
-- [qwen2.5-coder can't tool-call: local coding agents on Ollama and a 6 GB GPU](https://dev.to/iam-tech/qwen25-coder-cant-tool-call-local-coding-agents-on-ollama-and-a-6-gb-gpu-1nbe) — DEV #agents · 21 Dec 2026
+- [Demoly now supports 2K downloads for demo videos](https://dev.to/xavier_liu/demoly-now-supports-2k-downloads-for-demo-videos-2k7b) — DEV #ai · 21 Dec 2026
+- [AI Agents on a Team: Whose Account They Use and Who Can Stop Them](https://dev.to/imaga/ai-agents-on-a-team-whose-account-they-use-and-who-can-stop-them-3i43) — DEV #agents · 21 Dec 2026
 
 ### Community & Tools
 
