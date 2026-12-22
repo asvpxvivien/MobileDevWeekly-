@@ -65,7 +65,7 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Your Flutter App Loads Photos Too Big](https://dev.to/tl77/your-flutter-app-loads-photos-too-big-8kf) — DEV #flutter · 22 Dec 2026
+- [Reading at the B1–B2 Plateau: Building On-Demand CEFR Adaptation, Micro-Grammar Notes & Contextual Morning Dispatches Across 39 Languages](https://dev.to/leonvarga/reading-at-the-b1-b2-plateau-building-on-demand-cefr-adaptation-micro-grammar-notes-contextual-18d5) — DEV #flutter · 22 Dec 2026
 - [Flutter go_router deep links: tabs, auth and App Links](https://dev.to/duong_vu_849ad2e23c665cff/flutter-gorouter-deep-links-tabs-auth-and-app-links-ej1) — DEV #dart · 22 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,21 +75,21 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Interaction Design Notes: Making Hidden-Object & Room-Sorting Puzzles Readable on Small Screens](https://dev.to/aniq_52/interaction-design-notes-making-hidden-object-room-sorting-puzzles-readable-on-small-screens-279i) — DEV #mobile · 22 Dec 2026
-- [How to monitor App Store reviews in every country, not just the US, with n8n](https://dev.to/kilreal1233/how-to-monitor-app-store-reviews-in-every-country-not-just-the-us-with-n8n-4e84) — DEV #ios · 22 Dec 2026
+- [Publish first, transfer after: how Google Play app transfer actually works](https://dev.to/alkhtiaralshab/publish-first-transfer-after-how-google-play-app-transfer-actually-works-24hj) — DEV #android · 22 Dec 2026
+- [Testing a used phone from a web page: what the browser can and can't check](https://dev.to/jakomen/testing-a-used-phone-from-a-web-page-what-the-browser-can-and-cant-check-2ml0) — DEV #mobile · 22 Dec 2026
 
 ### AI & Agents
 
 - [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) — Claude Code Releases · 22 Dec 2026
+- [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) — OpenAI News · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
-- [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [Freehold vs Leasehold Commercial Property: What UK Buyers Need to Know](https://dev.to/jyoungassociates/freehold-vs-leasehold-commercial-property-what-uk-buyers-need-to-know-5b7b) — DEV #ai · 22 Dec 2026
-- [A turn ended green while a tool call was still in flight — the silent partial state](https://dev.to/imapphelp/a-turn-ended-green-while-a-tool-call-was-still-in-flight-the-silent-partial-state-1jlf) — DEV #agents · 22 Dec 2026
+- [LLM Classifier Accuracy: Solving Temporal Drift and Prompt Sensitivity](https://dev.to/claudecraftai/llm-classifier-accuracy-solving-temporal-drift-and-prompt-sensitivity-48a6) — DEV #ai · 22 Dec 2026
+- [Building a Useful AI Agent for an SME: Start With Guardrails, Not Autonomy](https://dev.to/nexus_digital_solutions/building-a-useful-ai-agent-for-an-sme-start-with-guardrails-not-autonomy-865) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
-- [Can physics fix your LLM's hallucinations?](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/) — Stack Overflow Blog · 22 Dec 2026
+- [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/) — Stack Overflow Blog · 22 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
