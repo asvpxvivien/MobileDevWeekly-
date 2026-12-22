@@ -65,9 +65,9 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Reading at the B1–B2 Plateau: Building On-Demand CEFR Adaptation, Micro-Grammar Notes & Contextual Morning Dispatches Across 39 Languages](https://dev.to/leonvarga/reading-at-the-b1-b2-plateau-building-on-demand-cefr-adaptation-micro-grammar-notes-contextual-18d5) — DEV #flutter · 22 Dec 2026
-- [Flutter go_router deep links: tabs, auth and App Links](https://dev.to/duong_vu_849ad2e23c665cff/flutter-gorouter-deep-links-tabs-auth-and-app-links-ej1) — DEV #dart · 22 Dec 2026
-- [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
+- [welcome, memes, programming, humor](https://dev.to/negativeexposure/welcome-memes-programming-humor-264j) — DEV #flutter · 22 Dec 2026
+- [When a Flutter store price disagrees with Money, hide derived labels](https://dev.to/stephencolor/when-a-flutter-store-price-disagrees-with-money-hide-derived-labels-1fpe) — DEV #dart · 22 Dec 2026
+- [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,17 +75,17 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Publish first, transfer after: how Google Play app transfer actually works](https://dev.to/alkhtiaralshab/publish-first-transfer-after-how-google-play-app-transfer-actually-works-24hj) — DEV #android · 22 Dec 2026
-- [Testing a used phone from a web page: what the browser can and can't check](https://dev.to/jakomen/testing-a-used-phone-from-a-web-page-what-the-browser-can-and-cant-check-2ml0) — DEV #mobile · 22 Dec 2026
+- [My app said this token was worth $17,902. Its pools held 79 cents.](https://dev.to/__896abe95e915ad6e/my-app-said-this-token-was-worth-17902-its-pools-held-79-cents-1d9) — DEV #android · 22 Dec 2026
+- [VYBE Is Now Available for Apple iPhone Users](https://dev.to/vybeindy/vybe-is-now-available-for-apple-iphone-users-1ob) — DEV #ios · 22 Dec 2026
 
 ### AI & Agents
 
+- [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) — Claude Code Releases · 22 Dec 2026
 - [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) — OpenAI News · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
-- [LLM Classifier Accuracy: Solving Temporal Drift and Prompt Sensitivity](https://dev.to/claudecraftai/llm-classifier-accuracy-solving-temporal-drift-and-prompt-sensitivity-48a6) — DEV #ai · 22 Dec 2026
-- [Building a Useful AI Agent for an SME: Start With Guardrails, Not Autonomy](https://dev.to/nexus_digital_solutions/building-a-useful-ai-agent-for-an-sme-start-with-guardrails-not-autonomy-865) — DEV #agents · 22 Dec 2026
+- [Check Group vs Member IDs in the MonkeyAI Model Editor](https://dev.to/codepro_4664/check-group-vs-member-ids-in-the-monkeyai-model-editor-5cn8) — DEV #ai · 22 Dec 2026
+- [Claude Opus 5.6 in Claude Code: Effort, Costs and Safeguards](https://dev.to/aditi_gupta_8d81622a592aa/claude-opus-56-in-claude-code-effort-costs-and-safeguards-1mlf) — DEV #claude · 22 Dec 2026
 
 ### Community & Tools
 
