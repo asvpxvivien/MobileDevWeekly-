@@ -58,13 +58,13 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 21 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 22 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
+- [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Update CHANGELOG.md for Flutter 3.50.3 (#198317)](https://github.com/flutter/flutter/releases/tag/3.50.3) — Flutter Releases · 10 Dec 2026
-- [Best Free Offline German Learning Apps (A1–B2) in 2027: An Honest Comparison](https://dev.to/mahmoud_abdo/best-free-offline-german-learning-apps-a1-b2-in-2027-an-honest-comparison-3omf) — DEV #flutter · 21 Dec 2026
+- [Fix Android 16 KB Memory Page Size Errors in Flutter: The 2026 NDK, AGP & Plugin Audit Guide](https://dev.to/riaj53/fix-android-16-kb-memory-page-size-errors-in-flutter-the-2026-ndk-agp-plugin-audit-guide-1lm5) — DEV #flutter · 22 Dec 2026
 - [Why AGENTS.md Alone Won't Save Your Flutter Codebase](https://dev.to/czarify/why-agentsmd-alone-wont-save-your-flutter-codebase-460n) — DEV #dart · 21 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [3 Ways the Nothing Phone 4a Price Hike Changes Your December Upgrade](https://dev.to/mango7777/3-ways-the-nothing-phone-4a-price-hike-changes-your-december-upgrade-13ng) — DEV #mobile · 21 Dec 2026
-- [How Alexandra recognises a wardrobe on-device with Apple's Vision framework](https://dev.to/grahammiranda13wins/how-alexandra-recognises-a-wardrobe-on-device-with-apples-vision-framework-4993) — DEV #ios · 21 Dec 2026
+- [Architecting a Low-Power Geofencing Engine: Lessons from the Android Location API](https://dev.to/haseebthedev0/architecting-a-low-power-geofencing-engine-lessons-from-the-android-location-api-3ji4) — DEV #android · 22 Dec 2026
+- [How to Keep Coding From Your Phone When Your Claude Code Quota Runs Out](https://dev.to/vadym_chernets_ede3f874fb/how-to-keep-coding-from-your-phone-when-your-claude-code-quota-runs-out-282b) — DEV #mobile · 21 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 21 December 2026 · [Browse the full archive →](news/R
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [How Anthropic’s New Models Could Turn Your AI Workflow Into a 48‑Hour Hackathon](https://dev.to/amrithesh_dev/how-anthropics-new-models-could-turn-your-ai-workflow-into-a-48-hour-hackathon-g20) — DEV #claude · 21 Dec 2026
-- [Post Quantum repo you can point your agent at for skill.mds and hardening](https://dev.to/webxos/post-quantum-repo-you-can-point-your-agent-at-for-skillmds-and-hardening-52g4) — DEV #ai · 21 Dec 2026
+- [LeaderboardCoup: ~9,100 Fake AI Agent Skills Took Over the skills.sh Rankings and Drop a Windows Infostealer](https://dev.to/dohyeontech/leaderboardcoup-9100-fake-ai-agent-skills-took-over-the-skillssh-rankings-and-drop-a-windows-5bk3) — DEV #ai · 22 Dec 2026
+- [AI Content Agents for Social Media: Useful Output Without Thin Spam](https://dev.to/muhammad_aslam_ff65e35553/ai-content-agents-for-social-media-useful-output-without-thin-spam-k2a) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
