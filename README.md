@@ -64,8 +64,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter go_router deep links: tabs, auth and App Links](https://dev.to/duong_vu_849ad2e23c665cff/flutter-gorouter-deep-links-tabs-auth-and-app-links-ej1) — DEV #flutter · 22 Dec 2026
-- [Why AGENTS.md Alone Won't Save Your Flutter Codebase](https://dev.to/czarify/why-agentsmd-alone-wont-save-your-flutter-codebase-460n) — DEV #dart · 21 Dec 2026
+- [One architecture for four mobile platforms](https://dev.to/kongxiaoan/-one-architecture-for-four-mobile-platforms-27bg) — DEV #flutter · 22 Dec 2026
+- [Flutter vs React Native in 2026: A Decision Framework](https://dev.to/puneetpalarneja/flutter-vs-react-native-in-2026-a-decision-framework-16a2) — DEV #dart · 21 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [How to See console.log on iPhone Without a Mac](https://dev.to/kaushan/how-to-see-consolelog-on-iphone-without-a-mac-1e0o) — DEV #ios · 22 Dec 2026
-- [Watching ABC, NBC, CBS & FOX Without Cable: OTA Antenna + Android 12 TV Box Guide](https://dev.to/feaboxofficial/watching-abc-nbc-cbs-fox-without-cable-ota-antenna-android-12-tv-box-guide-4ih7) — DEV #android · 22 Dec 2026
+- [Android加固平台收费与不收费，一文说清楚](https://dev.to/321_9c44271a2935c05f097/androidjia-gu-ping-tai-shou-fei-yu-bu-shou-fei-wen-shuo-qing-chu-44ho) — DEV #android · 22 Dec 2026
+- [Snapdragon 7 Gen 6 Leaks in Xiaomi 18 Pro Max Firmware Alongside Next Flagship Codename](https://dev.to/mango7777/snapdragon-7-gen-6-leaks-in-xiaomi-18-pro-max-firmware-alongside-next-flagship-codename-1k65) — DEV #mobile · 22 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [Part 15: Dead letter channel: where failed agent runs go](https://dev.to/thasha/part-15-dead-letter-channel-where-failed-agent-runs-go-2oa8) — DEV #ai · 22 Dec 2026
-- [Kimi K3.2 Flash: A 1M-Token Subagent at $0.30/M Input — and Why the Cache Price Is the Story](https://dev.to/ton_thnhthy_ba110cce85/kimi-k32-flash-a-1m-token-subagent-at-030m-input-and-why-the-cache-price-is-the-story-10m3) — DEV #agents · 22 Dec 2026
+- [The Modern Data Stack for Agents](https://dev.to/lobuteam/the-modern-data-stack-for-agents-4404) — DEV #ai · 22 Dec 2026
+- [Agentic AI Attacks: How to Detect and Defend Against AI Agent Intrusions](https://dev.to/kelvin_su_ea2f4a0d706d1cc/agentic-ai-attacks-how-to-detect-and-defend-against-ai-agent-intrusions-38od) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
