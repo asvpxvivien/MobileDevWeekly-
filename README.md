@@ -65,8 +65,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [welcome, memes, programming, humor](https://dev.to/negativeexposure/welcome-memes-programming-humor-264j) — DEV #flutter · 22 Dec 2026
-- [When a Flutter store price disagrees with Money, hide derived labels](https://dev.to/stephencolor/when-a-flutter-store-price-disagrees-with-money-hide-derived-labels-1fpe) — DEV #dart · 22 Dec 2026
+- [Continuous Native Generation in Flutter: Building an Expo Prebuild-Style CLI with Dart Plugins](https://dev.to/thejoaov/continuous-native-generation-in-flutter-building-an-expo-prebuild-style-cli-with-dart-plugins-544h) — DEV #flutter · 22 Dec 2026
+- [A Flutter first-run record is a versioned decision, not a Boolean](https://dev.to/stephencolor/a-flutter-first-run-record-is-a-versioned-decision-not-a-boolean-pnc) — DEV #dart · 22 Dec 2026
 - [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,17 +75,17 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [My app said this token was worth $17,902. Its pools held 79 cents.](https://dev.to/__896abe95e915ad6e/my-app-said-this-token-was-worth-17902-its-pools-held-79-cents-1d9) — DEV #android · 22 Dec 2026
-- [VYBE Is Now Available for Apple iPhone Users](https://dev.to/vybeindy/vybe-is-now-available-for-apple-iphone-users-1ob) — DEV #ios · 22 Dec 2026
+- [Own your AI chat history: backing up an Android app to your own Supabase](https://dev.to/prashant_choudhary_98e226/own-your-ai-chat-history-backing-up-an-android-app-to-your-own-supabase-59bd) — DEV #android · 22 Dec 2026
+- [iOS 27.3 RC Reveals Soundscapes App, HomeView AI Chatbots, and AirTag Damage Alerts](https://dev.to/mango7777/ios-273-rc-reveals-soundscapes-app-homeview-ai-chatbots-and-airtag-damage-alerts-527j) — DEV #ios · 22 Dec 2026
 
 ### AI & Agents
 
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 22 Dec 2026
+- [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) — Claude Code Releases · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
-- [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) — Claude Code Releases · 22 Dec 2026
-- [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada) — OpenAI News · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Check Group vs Member IDs in the MonkeyAI Model Editor](https://dev.to/codepro_4664/check-group-vs-member-ids-in-the-monkeyai-model-editor-5cn8) — DEV #ai · 22 Dec 2026
-- [Claude Opus 5.6 in Claude Code: Effort, Costs and Safeguards](https://dev.to/aditi_gupta_8d81622a592aa/claude-opus-56-in-claude-code-effort-costs-and-safeguards-1mlf) — DEV #claude · 22 Dec 2026
+- [What 35 published AI-written stories taught me: limit words, not characters, and check the numbers](https://dev.to/olegkukharenko/what-35-published-ai-written-stories-taught-me-limit-words-not-characters-and-check-the-numbers-3e8g) — DEV #ai · 22 Dec 2026
+- [Your confirmation dialogs are teaching users to stop reading](https://dev.to/orbytlabs/your-confirmation-dialogs-are-teaching-users-to-stop-reading-20d6) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
