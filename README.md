@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Own your AI chat history: backing up an Android app to your own Supabase](https://dev.to/prashant_choudhary_98e226/own-your-ai-chat-history-backing-up-an-android-app-to-your-own-supabase-59bd) — DEV #android · 22 Dec 2026
-- [iOS 27.3 RC Reveals Soundscapes App, HomeView AI Chatbots, and AirTag Damage Alerts](https://dev.to/mango7777/ios-273-rc-reveals-soundscapes-app-homeview-ai-chatbots-and-airtag-damage-alerts-527j) — DEV #ios · 22 Dec 2026
+- [Measuring 28,800 BPH Mechanical Watch Accuracy on iPhone Using Apple vDSP & Offline Acoustic FFT](https://dev.to/leotechstack/measuring-28800-bph-mechanical-watch-accuracy-on-iphone-using-apple-vdsp-offline-acoustic-fft-5f9n) — DEV #ios · 22 Dec 2026
+- [Architecting a Low-Latency Geofencing Engine for Android](https://dev.to/haseebthedev0/architecting-a-low-latency-geofencing-engine-for-android-ni0) — DEV #android · 22 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) — Claude Code Releases · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [What 35 published AI-written stories taught me: limit words, not characters, and check the numbers](https://dev.to/olegkukharenko/what-35-published-ai-written-stories-taught-me-limit-words-not-characters-and-check-the-numbers-3e8g) — DEV #ai · 22 Dec 2026
-- [Your confirmation dialogs are teaching users to stop reading](https://dev.to/orbytlabs/your-confirmation-dialogs-are-teaching-users-to-stop-reading-20d6) — DEV #agents · 22 Dec 2026
+- [One harness, every agent: why I built mamori](https://dev.to/rbah31/one-harness-every-agent-why-i-built-mamori-9f7) — DEV #ai · 22 Dec 2026
+- [Nested AGENTS.md and Modular Monolith: Why AI Coding Agents Need Both](https://dev.to/vanenshi/nested-agentsmd-and-modular-monolith-why-ai-coding-agents-need-both-aik) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
