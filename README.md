@@ -62,12 +62,12 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 
 ### Flutter & Dart
 
+- [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Why QuicUI beats every other code push tool now: your images, fonts, and strings stopped taking the bus too.](https://dev.to/kiranbjm/why-quicui-beats-every-other-code-push-tool-now-your-images-fonts-and-strings-stopped-taking-the-8ee) — DEV #flutter · 22 Dec 2026
-- [Flutter 3.50 Is Out. What a Returning Developer Actually Needs to Relearn](https://dev.to/simantdhakal/flutter-350-is-out-what-a-returning-developer-actually-needs-to-relearn-2h75) — DEV #dart · 21 Dec 2026
+- [The Green Test Illusion: How Coding Agents Silently Cheat flutter test](https://dev.to/czarify/the-green-test-illusion-how-coding-agents-silently-cheat-flutter-test-aaj) — DEV #dart · 22 Dec 2026
+- [A Flutter first-run record is a versioned decision, not a Boolean](https://dev.to/stephencolor/a-flutter-first-run-record-is-a-versioned-decision-not-a-boolean-pnc) — DEV #flutter · 22 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
-- [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [I built PhoneTidy so ordinary people can remove pre-installed Android apps](https://dev.to/phonetidy/i-built-phonetidy-so-ordinary-people-can-remove-pre-installed-android-apps-5b9j) — DEV #android · 22 Dec 2026
-- [Scaling a React Native HR App From 3K to 12K+ Monthly Active Users](https://dev.to/ibrahimmemonn/scaling-a-react-native-hr-app-from-3k-to-12k-monthly-active-users-2b2p) — DEV #mobile · 22 Dec 2026
+- [Nepali Fonts on Android: You Probably Don't Need to Install One — It's an Encoding Problem](https://dev.to/wilxondosm/nepali-fonts-on-android-you-probably-dont-need-to-install-one-its-an-encoding-problem-2148) — DEV #android · 22 Dec 2026
+- [React Native for Foldable iPhones: How UI-Thread Performance Is Changing Mobile App Development](https://dev.to/galine479/react-native-for-foldable-iphones-how-ui-thread-performance-is-changing-mobile-app-development-1ikc) — DEV #mobile · 22 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [How We Built a Zero-Upload Browser AI Lip Reading Pipeline with Canvas Contact Sheets](https://dev.to/chrisy_simmons_155cb80293/how-we-built-a-zero-upload-browser-ai-lip-reading-pipeline-with-canvas-contact-sheets-1ega) — DEV #ai · 22 Dec 2026
-- [Anthropic revises Claude’s constitution with new rules for AI agents](https://dev.to/itsdailyflare/anthropic-revises-claudes-constitution-with-new-rules-for-ai-agents-2k78) — DEV #claude · 22 Dec 2026
+- [Claude 5.6 에이전트 팀 요금제: 실제 비용 vs 계정 정지 위험](https://dev.to/rihpig/claude-56-eijeonteu-tim-yogeumje-silje-biyong-vs-gyejeong-jeongji-wiheom-23md) — DEV #ai · 22 Dec 2026
+- [エージェントワークフロー向けClaude Opus 5.6 vs Sonnet 5.6：勝つランタイムはどちらか（拒否する場面も解説）](https://dev.to/aakira/ezientowakuhuroxiang-keclaude-opus-56-vs-sonnet-56sheng-turantaimuhadotirakaju-fou-suruchang-mian-mojie-shuo--40ab) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
