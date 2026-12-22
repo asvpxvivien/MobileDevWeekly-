@@ -65,8 +65,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [The Green Test Illusion: How Coding Agents Silently Cheat flutter test](https://dev.to/czarify/the-green-test-illusion-how-coding-agents-silently-cheat-flutter-test-aaj) — DEV #dart · 22 Dec 2026
-- [A Flutter first-run record is a versioned decision, not a Boolean](https://dev.to/stephencolor/a-flutter-first-run-record-is-a-versioned-decision-not-a-boolean-pnc) — DEV #flutter · 22 Dec 2026
+- [The Green Test Illusion: How Coding Agents Silently Cheat flutter test](https://dev.to/czarify/the-green-test-illusion-how-coding-agents-silently-cheat-flutter-test-aaj) — DEV #flutter · 22 Dec 2026
+- [Archivia Mail 1.6.4: Bundling IMAP Emails by Month or Sender into Vector PDFs + Incremental Android SD/USB Backup in Flutter](https://dev.to/maurizio_pizzolante_54c8b/archivia-mail-164-bundling-imap-emails-by-month-or-sender-into-vector-pdfs-incremental-android-3jef) — DEV #dart · 21 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Nepali Fonts on Android: You Probably Don't Need to Install One — It's an Encoding Problem](https://dev.to/wilxondosm/nepali-fonts-on-android-you-probably-dont-need-to-install-one-its-an-encoding-problem-2148) — DEV #android · 22 Dec 2026
-- [React Native for Foldable iPhones: How UI-Thread Performance Is Changing Mobile App Development](https://dev.to/galine479/react-native-for-foldable-iphones-how-ui-thread-performance-is-changing-mobile-app-development-1ikc) — DEV #mobile · 22 Dec 2026
+- [3 Tools for Transcribing In-Person Interviews, From a Single Quote to a Team Recap](https://dev.to/tuio3o/3-tools-for-transcribing-in-person-interviews-from-a-single-quote-to-a-team-recap-44e4) — DEV #ios · 22 Dec 2026
+- [Perdi uma discussão julgada esta manhã. O juiz disse que argumentei excelentemente. Ambas são verdade — e esse é o ponto.](https://dev.to/debatora/perdi-uma-discussao-julgada-esta-manha-o-juiz-disse-que-argumentei-excelentemente-ambas-sao-4mf3) — DEV #android · 22 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [Claude 5.6 에이전트 팀 요금제: 실제 비용 vs 계정 정지 위험](https://dev.to/rihpig/claude-56-eijeonteu-tim-yogeumje-silje-biyong-vs-gyejeong-jeongji-wiheom-23md) — DEV #ai · 22 Dec 2026
-- [エージェントワークフロー向けClaude Opus 5.6 vs Sonnet 5.6：勝つランタイムはどちらか（拒否する場面も解説）](https://dev.to/aakira/ezientowakuhuroxiang-keclaude-opus-56-vs-sonnet-56sheng-turantaimuhadotirakaju-fou-suruchang-mian-mojie-shuo--40ab) — DEV #agents · 22 Dec 2026
+- [Umrah Packages from UK – Begin Your Sacred Journey with Haram Travel](https://dev.to/haramtravels/umrah-packages-from-uk-begin-your-sacred-journey-with-haram-travel-4lmp) — DEV #ai · 22 Dec 2026
+- [Minimal Agent Harnesses Need Controls Outside the Model: State-over-Action + CaMeL in Zero-Dep Node 24](https://dev.to/lin830326/minimal-agent-harnesses-need-controls-outside-the-model-state-over-action-camel-in-zero-dep-node-372l) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
