@@ -64,8 +64,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [One architecture for four mobile platforms](https://dev.to/kongxiaoan/-one-architecture-for-four-mobile-platforms-27bg) — DEV #flutter · 22 Dec 2026
-- [Flutter vs React Native in 2026: A Decision Framework](https://dev.to/puneetpalarneja/flutter-vs-react-native-in-2026-a-decision-framework-16a2) — DEV #dart · 21 Dec 2026
+- [Why QuicUI beats every other code push tool now: your images, fonts, and strings stopped taking the bus too.](https://dev.to/kiranbjm/why-quicui-beats-every-other-code-push-tool-now-your-images-fonts-and-strings-stopped-taking-the-8ee) — DEV #flutter · 22 Dec 2026
+- [Flutter 3.50 Is Out. What a Returning Developer Actually Needs to Relearn](https://dev.to/simantdhakal/flutter-350-is-out-what-a-returning-developer-actually-needs-to-relearn-2h75) — DEV #dart · 21 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 - [Build a simple software factory for your Flutter app with Claude Code](https://verygood.ventures/blog/build-a-simple-software-factory-for-your-flutter-app-with-claude-code/) — Very Good Ventures · 15 Dec 2026
 
@@ -75,21 +75,21 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Android加固平台收费与不收费，一文说清楚](https://dev.to/321_9c44271a2935c05f097/androidjia-gu-ping-tai-shou-fei-yu-bu-shou-fei-wen-shuo-qing-chu-44ho) — DEV #android · 22 Dec 2026
-- [Snapdragon 7 Gen 6 Leaks in Xiaomi 18 Pro Max Firmware Alongside Next Flagship Codename](https://dev.to/mango7777/snapdragon-7-gen-6-leaks-in-xiaomi-18-pro-max-firmware-alongside-next-flagship-codename-1k65) — DEV #mobile · 22 Dec 2026
+- [I built PhoneTidy so ordinary people can remove pre-installed Android apps](https://dev.to/phonetidy/i-built-phonetidy-so-ordinary-people-can-remove-pre-installed-android-apps-5b9j) — DEV #android · 22 Dec 2026
+- [Scaling a React Native HR App From 3K to 12K+ Monthly Active Users](https://dev.to/ibrahimmemonn/scaling-a-react-native-hr-app-from-3k-to-12k-monthly-active-users-2b2p) — DEV #mobile · 22 Dec 2026
 
 ### AI & Agents
 
-- [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) — Claude Code Releases · 21 Dec 2026
+- [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355) — Claude Code Releases · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [The Modern Data Stack for Agents](https://dev.to/lobuteam/the-modern-data-stack-for-agents-4404) — DEV #ai · 22 Dec 2026
-- [Agentic AI Attacks: How to Detect and Defend Against AI Agent Intrusions](https://dev.to/kelvin_su_ea2f4a0d706d1cc/agentic-ai-attacks-how-to-detect-and-defend-against-ai-agent-intrusions-38od) — DEV #agents · 22 Dec 2026
+- [How We Built a Zero-Upload Browser AI Lip Reading Pipeline with Canvas Contact Sheets](https://dev.to/chrisy_simmons_155cb80293/how-we-built-a-zero-upload-browser-ai-lip-reading-pipeline-with-canvas-contact-sheets-1ega) — DEV #ai · 22 Dec 2026
+- [Anthropic revises Claude’s constitution with new rules for AI agents](https://dev.to/itsdailyflare/anthropic-revises-claudes-constitution-with-new-rules-for-ai-agents-2k78) — DEV #claude · 22 Dec 2026
 
 ### Community & Tools
 
-- [So Your Agent Is Testing Its Own Assumptions](https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/) — Stack Overflow Blog · 21 Dec 2026
+- [Can physics fix your LLM's hallucinations?](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/) — Stack Overflow Blog · 22 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
