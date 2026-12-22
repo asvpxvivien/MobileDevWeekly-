@@ -65,8 +65,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [The Green Test Illusion: How Coding Agents Silently Cheat flutter test](https://dev.to/czarify/the-green-test-illusion-how-coding-agents-silently-cheat-flutter-test-aaj) — DEV #flutter · 22 Dec 2026
-- [Archivia Mail 1.6.4: Bundling IMAP Emails by Month or Sender into Vector PDFs + Incremental Android SD/USB Backup in Flutter](https://dev.to/maurizio_pizzolante_54c8b/archivia-mail-164-bundling-imap-emails-by-month-or-sender-into-vector-pdfs-incremental-android-3jef) — DEV #dart · 21 Dec 2026
+- [Your Flutter App Loads Photos Too Big](https://dev.to/tl77/your-flutter-app-loads-photos-too-big-8kf) — DEV #flutter · 22 Dec 2026
+- [Flutter go_router deep links: tabs, auth and App Links](https://dev.to/duong_vu_849ad2e23c665cff/flutter-gorouter-deep-links-tabs-auth-and-app-links-ej1) — DEV #dart · 22 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [3 Tools for Transcribing In-Person Interviews, From a Single Quote to a Team Recap](https://dev.to/tuio3o/3-tools-for-transcribing-in-person-interviews-from-a-single-quote-to-a-team-recap-44e4) — DEV #ios · 22 Dec 2026
-- [Perdi uma discussão julgada esta manhã. O juiz disse que argumentei excelentemente. Ambas são verdade — e esse é o ponto.](https://dev.to/debatora/perdi-uma-discussao-julgada-esta-manha-o-juiz-disse-que-argumentei-excelentemente-ambas-sao-4mf3) — DEV #android · 22 Dec 2026
+- [Interaction Design Notes: Making Hidden-Object & Room-Sorting Puzzles Readable on Small Screens](https://dev.to/aniq_52/interaction-design-notes-making-hidden-object-room-sorting-puzzles-readable-on-small-screens-279i) — DEV #mobile · 22 Dec 2026
+- [How to monitor App Store reviews in every country, not just the US, with n8n](https://dev.to/kilreal1233/how-to-monitor-app-store-reviews-in-every-country-not-just-the-us-with-n8n-4e84) — DEV #ios · 22 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
 - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/) — GitHub Blog — AI & ML · 21 Dec 2026
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/) — Google AI Blog · 21 Dec 2026
-- [Umrah Packages from UK – Begin Your Sacred Journey with Haram Travel](https://dev.to/haramtravels/umrah-packages-from-uk-begin-your-sacred-journey-with-haram-travel-4lmp) — DEV #ai · 22 Dec 2026
-- [Minimal Agent Harnesses Need Controls Outside the Model: State-over-Action + CaMeL in Zero-Dep Node 24](https://dev.to/lin830326/minimal-agent-harnesses-need-controls-outside-the-model-state-over-action-camel-in-zero-dep-node-372l) — DEV #agents · 22 Dec 2026
+- [Freehold vs Leasehold Commercial Property: What UK Buyers Need to Know](https://dev.to/jyoungassociates/freehold-vs-leasehold-commercial-property-what-uk-buyers-need-to-know-5b7b) — DEV #ai · 22 Dec 2026
+- [A turn ended green while a tool call was still in flight — the silent partial state](https://dev.to/imapphelp/a-turn-ended-green-while-a-tool-call-was-still-in-flight-the-silent-partial-state-1jlf) — DEV #agents · 22 Dec 2026
 
 ### Community & Tools
 
