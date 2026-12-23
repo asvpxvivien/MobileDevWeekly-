@@ -65,8 +65,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter Object Counting App Source Code: What's Inside CountLens](https://dev.to/umerwaqas92/flutter-object-counting-app-source-code-whats-inside-countlens-4mkj) — DEV #dart · 23 Dec 2026
-- [The temporary ID that wouldn't go away: a lesson from building offline-first in Flutter](https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7) — DEV #flutter · 23 Dec 2026
+- [Flutter Is the Seventh Rizzbase SDK, Android Proof Passed 8 of 8](https://dev.to/youknowpaullll/flutter-is-the-seventh-rizzbase-sdk-android-proof-passed-8-of-8-31n6) — DEV #flutter · 23 Dec 2026
+- [Dart 3.14 Highlights: What Flutter Developers Need to Know](https://dev.to/appsonair/dart-314-highlights-what-flutter-developers-need-to-know-2n2g) — DEV #dart · 23 Dec 2026
 - [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Offline-First Apps for Places With One Bar of Signal](https://dev.to/thetribesworld/offline-first-apps-for-places-with-one-bar-of-signal-gii) — DEV #mobile · 23 Dec 2026
-- [Building Android Apps with Shizuku: Binder, Permissions, and a Clean Fallback Plan](https://dev.to/danishali92/building-android-apps-with-shizuku-binder-permissions-and-a-clean-fallback-plan-3e9p) — DEV #android · 23 Dec 2026
+- [How Much Does a WeChat Mini Program Cost? Quotes Differ a Lot. Check What Each Quote Includes.](https://dev.to/xiangrongsong/how-much-does-a-wechat-mini-program-cost-quotes-differ-a-lot-check-what-each-quote-includes-58j5) — DEV #mobile · 23 Dec 2026
+- [Open a JSON log on Android without a PC](https://dev.to/mobileups/open-a-json-log-on-android-without-a-pc-14l) — DEV #android · 23 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [YouTube MCP Server: Let AI Agents Search YouTube and Read Transcripts](https://dev.to/billionverify/youtube-mcp-server-let-ai-agents-search-youtube-and-read-transcripts-35co) — DEV #claude · 23 Dec 2026
-- [Why AI Detectors Shouldn't Be Treated as Proof — and How to Check Your Own Writing Locally](https://dev.to/nemoryoliver/why-ai-detectors-shouldnt-be-treated-as-proof-and-how-to-check-your-own-writing-locally-232d) — DEV #ai · 23 Dec 2026
+- [Why an AI Picture-Book App Needs an Agent Pipeline — Lessons from Building TaleLens](https://dev.to/xiaojiong_qian/why-an-ai-picture-book-app-needs-an-agent-pipeline-lessons-from-building-talelens-31h6) — DEV #agents · 23 Dec 2026
+- [The KV Cache Ate Your Throughput — This Week's Fixes, From Rack-Scale Pools to 20x Compression](https://dev.to/felipe0liveira/the-kv-cache-ate-your-throughput-this-weeks-fixes-from-rack-scale-pools-to-20x-compression-25op) — DEV #ai · 23 Dec 2026
 
 ### Community & Tools
 
