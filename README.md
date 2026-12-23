@@ -65,18 +65,18 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Herdr TUI on mobile](https://dev.to/admincoderii/herdr-tui-on-mobile-12mb) — DEV #flutter · 23 Dec 2026
-- [Flutter Object Counting App Source Code: What's Inside CountLens](https://dev.to/umerwaqas92/flutter-object-counting-app-source-code-whats-inside-countlens-4mkj) — DEV #dart · 23 Dec 2026
+- [Where Should Your Flutter App Save Data?](https://dev.to/tl77/where-should-your-flutter-app-save-data-h3e) — DEV #flutter · 23 Dec 2026
+- [How to publish a Flutter app template under your own brand](https://dev.to/coderqh/how-to-publish-a-flutter-app-template-under-your-own-brand-1o4k) — DEV #dart · 23 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 
 ### Mobile (Android & iOS)
 
-- [High frequency: Inside the ever-evolving world of *Wuthering Waves*](https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves) — Apple Developer News · 23 Dec 2026
+- [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Threads gives your iPhone 720p. The desktop version has 1080p — so I built a shortcut that asks for that](https://dev.to/chinshankeh/threads-gives-your-iphone-720p-the-desktop-version-has-1080p-so-i-built-a-shortcut-that-asks-for-5dc6) — DEV #ios · 23 Dec 2026
-- [I ran automated accessibility scans on 13 open-source Android apps](https://dev.to/piedmontridgelabs/i-ran-automated-accessibility-scans-on-13-open-source-android-apps-30c5) — DEV #android · 23 Dec 2026
+- [Rendering 204 NOAA NEXRAD Radar Sites at 60fps on iOS Using Off-Main-Thread Metal CAMetalLayer Shaders](https://dev.to/leotechstack/rendering-204-noaa-nexrad-radar-sites-at-60fps-on-ios-using-off-main-thread-metal-cametallayer-1jj) — DEV #ios · 23 Dec 2026
+- [A discussão mais difícil deste ano está chegando, e ela tem data no calendário](https://dev.to/debatora/a-discussao-mais-dificil-deste-ano-esta-chegando-e-ela-tem-data-no-calendario-nkk) — DEV #android · 23 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Fulcra vs AgentDM: Your AIs Need More Than a Way to Message Each Other](https://dev.to/fulcraliz/fulcra-vs-agentdm-your-ais-need-more-than-a-way-to-message-each-other-39c1) — DEV #ai · 23 Dec 2026
-- [Best Web Search APIs for AI Agents in 2026](https://dev.to/tahazemmouri/best-web-search-apis-for-ai-agents-in-2026-gih) — DEV #agents · 23 Dec 2026
+- [Before You Pay for an AI Video Editor, Count Your Raw Hours](https://dev.to/depizo/before-you-pay-for-an-ai-video-editor-count-your-raw-hours-a49) — DEV #ai · 23 Dec 2026
+- [Building a 4-Agent Investment Portfolio Analyzer with LangGraph, Groq, and Tavily](https://dev.to/yladraoui/building-a-4-agent-investment-portfolio-analyzer-with-langgraph-groq-and-tavily-med) — DEV #agents · 23 Dec 2026
 
 ### Community & Tools
 
