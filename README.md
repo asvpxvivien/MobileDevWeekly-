@@ -65,8 +65,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Shipping a Flutter App in 4 Languages: Catching Missing ARB Keys with Tests](https://dev.to/vietdevjapan/shipping-a-flutter-app-in-4-languages-catching-missing-arb-keys-with-tests-4cno) — DEV #flutter · 23 Dec 2026
-- [A Flutter Booking Slot Is a Verdict, Not a Time](https://dev.to/stephencolor/a-flutter-booking-slot-is-a-verdict-not-a-time-4e0m) — DEV #dart · 22 Dec 2026
+- [How to Find the Right Flutter Development Partner for Your Business in Canada](https://dev.to/devang_chavda_641057d210b/how-to-find-the-right-flutter-development-partner-for-your-business-in-canada-1ih0) — DEV #flutter · 23 Dec 2026
+- [Continuous Native Generation in Flutter: Building an Expo Prebuild-Style CLI with Dart Plugins](https://dev.to/thejoaov/continuous-native-generation-in-flutter-building-an-expo-prebuild-style-cli-with-dart-plugins-544h) — DEV #dart · 22 Dec 2026
 - [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -74,9 +74,9 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [High frequency: Inside the ever-evolving world of *Wuthering Waves*](https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Universal APK: One File for Every Device, at a Price](https://dev.to/danielsilvaapkvast/universal-apk-one-file-for-every-device-at-a-price-1a0k) — DEV #android · 23 Dec 2026
-- [Weak Signal Is Not One Problem: Separating Coverage, Congestion, and Building Loss](https://dev.to/jermain_am/weak-signal-is-not-one-problem-separating-coverage-congestion-and-building-loss-4p56) — DEV #mobile · 23 Dec 2026
+- [Googlebook Better Together Update Fixes Notification Sync and App Casting](https://dev.to/mango7777/googlebook-better-together-update-fixes-notification-sync-and-app-casting-18gj) — DEV #android · 23 Dec 2026
+- [10 Tide Browser Features for iPhone and iPad](https://dev.to/baboon/10-tide-browser-features-for-iphone-and-ipad-1cop) — DEV #ios · 23 Dec 2026
+- [How Do Taxi Booking Apps Work? Understanding the Technology Behind Them](https://dev.to/anubhavm/how-do-taxi-booking-apps-work-understanding-the-technology-behind-them-2k7o) — DEV #mobile · 23 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [A Confidence Score Is Not Permission to Act](https://dev.to/yuyang_zhang_88/a-confidence-score-is-not-permission-to-act-33p8) — DEV #ai · 23 Dec 2026
-- [GPT-Ada for Game Developers: What the 3D Demos Show, and What You Can Use Today](https://dev.to/meshyai/gpt-ada-for-game-developers-what-the-3d-demos-show-and-what-you-can-use-today-21oj) — DEV #agents · 23 Dec 2026
+- [Testing an LLM feature with pytest without calling the model](https://dev.to/myahya094/testing-an-llm-feature-with-pytest-without-calling-the-model-4bo) — DEV #ai · 23 Dec 2026
+- [How to vet an AI agent skill before you install it](https://dev.to/shubhampalriwala/how-to-vet-an-ai-agent-skill-before-you-install-it-3kkc) — DEV #agents · 23 Dec 2026
 
 ### Community & Tools
 
