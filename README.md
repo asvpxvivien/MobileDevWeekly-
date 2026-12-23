@@ -65,8 +65,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [How to test a generated Flutter™ signup form before you trust the button](https://dev.to/vbcsoftsuite/how-to-test-a-generated-flutter-signup-form-before-you-trust-the-button-1hj) — DEV #flutter · 22 Dec 2026
-- [The Green Test Illusion: How Coding Agents Silently Cheat flutter test](https://dev.to/czarify/the-green-test-illusion-how-coding-agents-silently-cheat-flutter-test-aaj) — DEV #dart · 22 Dec 2026
+- [Shipping a Flutter App in 4 Languages: Catching Missing ARB Keys with Tests](https://dev.to/vietdevjapan/shipping-a-flutter-app-in-4-languages-catching-missing-arb-keys-with-tests-4cno) — DEV #flutter · 23 Dec 2026
+- [A Flutter Booking Slot Is a Verdict, Not a Time](https://dev.to/stephencolor/a-flutter-booking-slot-is-a-verdict-not-a-time-4e0m) — DEV #dart · 22 Dec 2026
 - [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,17 +75,17 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Why a bright window drags your face down 1.7 stops: simulating average, centre-weighted and face-tap metering for backlit selfies](https://dev.to/chobonggi3/why-a-bright-window-drags-your-face-down-17-stops-simulating-average-centre-weighted-and-26l4) — DEV #android · 23 Dec 2026
-- [An iOS Quick Look extension never gets called for Markdown or zip, and after testing 262 file types we know it only gets the one](https://dev.to/sidegiants/an-ios-quick-look-extension-never-gets-called-for-markdown-or-zip-and-after-testing-262-file-types-2942) — DEV #ios · 23 Dec 2026
+- [Universal APK: One File for Every Device, at a Price](https://dev.to/danielsilvaapkvast/universal-apk-one-file-for-every-device-at-a-price-1a0k) — DEV #android · 23 Dec 2026
+- [Weak Signal Is Not One Problem: Separating Coverage, Congestion, and Building Loss](https://dev.to/jermain_am/weak-signal-is-not-one-problem-separating-coverage-congestion-and-building-loss-4p56) — DEV #mobile · 23 Dec 2026
 
 ### AI & Agents
 
+- [v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) — Claude Code Releases · 23 Dec 2026
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 22 Dec 2026
-- [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) — Claude Code Releases · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [How I Audit AI Agent Skills Before Installing Them (Lessons From the skills.sh Poisoning)](https://dev.to/kaizhou_sec/how-i-audit-ai-agent-skills-before-installing-them-lessons-from-the-skillssh-poisoning-560m) — DEV #ai · 23 Dec 2026
-- [AI Audit Evidence, Part 17: A Signature Proves It Was Signed, Not That It Is Complete](https://dev.to/rain6fish/ai-audit-evidence-part-17-a-signature-proves-it-was-signed-not-that-it-is-complete-4ekk) — DEV #agents · 23 Dec 2026
+- [A Confidence Score Is Not Permission to Act](https://dev.to/yuyang_zhang_88/a-confidence-score-is-not-permission-to-act-33p8) — DEV #ai · 23 Dec 2026
+- [GPT-Ada for Game Developers: What the 3D Demos Show, and What You Can Use Today](https://dev.to/meshyai/gpt-ada-for-game-developers-what-the-3d-demos-show-and-what-you-can-use-today-21oj) — DEV #agents · 23 Dec 2026
 
 ### Community & Tools
 
