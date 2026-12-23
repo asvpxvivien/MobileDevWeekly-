@@ -65,8 +65,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [The client card opens faster: photos no longer make the customer wait](https://dev.to/gabbrowick/the-client-card-opens-faster-photos-no-longer-make-the-customer-wait-1a1d) — DEV #flutter · 23 Dec 2026
-- [Is Your Streak Counter Broken by Daylight Saving Time? Handling Dates Correctly in Flutter](https://dev.to/vietdevjapan/is-your-streak-counter-broken-by-daylight-saving-time-handling-dates-correctly-in-flutter-2l6p) — DEV #dart · 23 Dec 2026
+- [Flutter Object Counting App Source Code: What's Inside CountLens](https://dev.to/umerwaqas92/flutter-object-counting-app-source-code-whats-inside-countlens-4mkj) — DEV #dart · 23 Dec 2026
+- [The temporary ID that wouldn't go away: a lesson from building offline-first in Flutter](https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7) — DEV #flutter · 23 Dec 2026
 - [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [img.naturalWidth > 0 Lied: Debugging Blank & Black Images in iOS WKWebView](https://dev.to/mujing_chen/imgnaturalwidth-0-lied-debugging-blank-black-images-in-ios-wkwebview-16if) — DEV #ios · 23 Dec 2026
-- [Самый тяжёлый спор этого года уже назначен, и у него есть дата в календаре](https://dev.to/debatora/samyi-tiazhiolyi-spor-etogho-ghoda-uzhie-naznachien-i-u-niegho-iest-data-v-kaliendarie-5f83) — DEV #android · 23 Dec 2026
+- [Offline-First Apps for Places With One Bar of Signal](https://dev.to/thetribesworld/offline-first-apps-for-places-with-one-bar-of-signal-gii) — DEV #mobile · 23 Dec 2026
+- [Building Android Apps with Shizuku: Binder, Permissions, and a Clean Fallback Plan](https://dev.to/danishali92/building-android-apps-with-shizuku-binder-permissions-and-a-clean-fallback-plan-3e9p) — DEV #android · 23 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Naughty or Clawy: Santa runs your skills in NVIDIA OpenShell before your agent installs them](https://dev.to/crjstobal/naughty-or-clawy-santa-runs-your-skills-in-nvidia-openshell-before-your-agent-installs-them-2ed7) — DEV #ai · 23 Dec 2026
-- [How to Block ClaudeBot, and What Each Block Catches](https://dev.to/mihai_leanzero/how-to-block-claudebot-and-what-each-block-catches-5eek) — DEV #claude · 23 Dec 2026
+- [YouTube MCP Server: Let AI Agents Search YouTube and Read Transcripts](https://dev.to/billionverify/youtube-mcp-server-let-ai-agents-search-youtube-and-read-transcripts-35co) — DEV #claude · 23 Dec 2026
+- [Why AI Detectors Shouldn't Be Treated as Proof — and How to Check Your Own Writing Locally](https://dev.to/nemoryoliver/why-ai-detectors-shouldnt-be-treated-as-proof-and-how-to-check-your-own-writing-locally-232d) — DEV #ai · 23 Dec 2026
 
 ### Community & Tools
 
