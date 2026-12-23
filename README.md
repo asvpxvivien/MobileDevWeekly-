@@ -71,12 +71,12 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 
 ### Mobile (Android & iOS)
 
-- [Dive into agentic coding](https://developer.apple.com/news/?id=35iax50x) — Apple Developer News · 18 Dec 2026
+- [High frequency: Inside the ever-evolving world of *Wuthering Waves*](https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [When the same fight keeps beating the player, what should the defeat screen say?](https://dev.to/husband_sk/when-the-same-fight-keeps-beating-the-player-what-should-the-defeat-screen-say-52j0) — DEV #android · 22 Dec 2026
-- [InhoBot: I run my OpenClaw agents from my iPhone](https://dev.to/emillyhumphress/inhobot-i-run-my-openclaw-agents-from-my-iphone-40p4) — DEV #ios · 22 Dec 2026
+- [Why a bright window drags your face down 1.7 stops: simulating average, centre-weighted and face-tap metering for backlit selfies](https://dev.to/chobonggi3/why-a-bright-window-drags-your-face-down-17-stops-simulating-average-centre-weighted-and-26l4) — DEV #android · 23 Dec 2026
+- [An iOS Quick Look extension never gets called for Markdown or zip, and after testing 262 file types we know it only gets the one](https://dev.to/sidegiants/an-ios-quick-look-extension-never-gets-called-for-markdown-or-zip-and-after-testing-262-file-types-2942) — DEV #ios · 23 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) — Claude Code Releases · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Voice AI Beyond Conversations: Building a Real-Time Dubber](https://dev.to/blackgirlbytes/voice-ai-beyond-conversations-building-a-real-time-dubber-2anf) — DEV #ai · 23 Dec 2026
-- [Opus 5.6 topped my agent benchmarks at the same price, then quietly broke my settings](https://dev.to/imapphelp/opus-56-topped-my-agent-benchmarks-at-the-same-price-then-quietly-broke-my-settings-4hha) — DEV #agents · 23 Dec 2026
+- [How I Audit AI Agent Skills Before Installing Them (Lessons From the skills.sh Poisoning)](https://dev.to/kaizhou_sec/how-i-audit-ai-agent-skills-before-installing-them-lessons-from-the-skillssh-poisoning-560m) — DEV #ai · 23 Dec 2026
+- [AI Audit Evidence, Part 17: A Signature Proves It Was Signed, Not That It Is Complete](https://dev.to/rain6fish/ai-audit-evidence-part-17-a-signature-proves-it-was-signed-not-that-it-is-complete-4ekk) — DEV #agents · 23 Dec 2026
 
 ### Community & Tools
 
