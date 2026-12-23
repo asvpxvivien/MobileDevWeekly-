@@ -58,15 +58,15 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 22 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 23 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Continuous Native Generation in Flutter: Building an Expo Prebuild-Style CLI with Dart Plugins](https://dev.to/thejoaov/continuous-native-generation-in-flutter-building-an-expo-prebuild-style-cli-with-dart-plugins-544h) — DEV #flutter · 22 Dec 2026
-- [A Flutter first-run record is a versioned decision, not a Boolean](https://dev.to/stephencolor/a-flutter-first-run-record-is-a-versioned-decision-not-a-boolean-pnc) — DEV #dart · 22 Dec 2026
+- [How to test a generated Flutter™ signup form before you trust the button](https://dev.to/vbcsoftsuite/how-to-test-a-generated-flutter-signup-form-before-you-trust-the-button-1hj) — DEV #flutter · 22 Dec 2026
+- [The Green Test Illusion: How Coding Agents Silently Cheat flutter test](https://dev.to/czarify/the-green-test-illusion-how-coding-agents-silently-cheat-flutter-test-aaj) — DEV #dart · 22 Dec 2026
 - [How to create Flutter apps as Claude artifacts](https://verygood.ventures/blog/how-to-create-flutter-apps-as-claude-artifacts/) — Very Good Ventures · 22 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,8 +75,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Measuring 28,800 BPH Mechanical Watch Accuracy on iPhone Using Apple vDSP & Offline Acoustic FFT](https://dev.to/leotechstack/measuring-28800-bph-mechanical-watch-accuracy-on-iphone-using-apple-vdsp-offline-acoustic-fft-5f9n) — DEV #ios · 22 Dec 2026
-- [Architecting a Low-Latency Geofencing Engine for Android](https://dev.to/haseebthedev0/architecting-a-low-latency-geofencing-engine-for-android-ni0) — DEV #android · 22 Dec 2026
+- [When the same fight keeps beating the player, what should the defeat screen say?](https://dev.to/husband_sk/when-the-same-fight-keeps-beating-the-player-what-should-the-defeat-screen-say-52j0) — DEV #android · 22 Dec 2026
+- [InhoBot: I run my OpenClaw agents from my iPhone](https://dev.to/emillyhumphress/inhobot-i-run-my-openclaw-agents-from-my-iphone-40p4) — DEV #ios · 22 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 22 December 2026 · [Browse the full archive →](news/R
 - [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356) — Claude Code Releases · 22 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [One harness, every agent: why I built mamori](https://dev.to/rbah31/one-harness-every-agent-why-i-built-mamori-9f7) — DEV #ai · 22 Dec 2026
-- [Nested AGENTS.md and Modular Monolith: Why AI Coding Agents Need Both](https://dev.to/vanenshi/nested-agentsmd-and-modular-monolith-why-ai-coding-agents-need-both-aik) — DEV #agents · 22 Dec 2026
+- [Voice AI Beyond Conversations: Building a Real-Time Dubber](https://dev.to/blackgirlbytes/voice-ai-beyond-conversations-building-a-real-time-dubber-2anf) — DEV #ai · 23 Dec 2026
+- [Opus 5.6 topped my agent benchmarks at the same price, then quietly broke my settings](https://dev.to/imapphelp/opus-56-topped-my-agent-benchmarks-at-the-same-price-then-quietly-broke-my-settings-4hha) — DEV #agents · 23 Dec 2026
 
 ### Community & Tools
 
