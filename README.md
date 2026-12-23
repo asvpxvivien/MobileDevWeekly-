@@ -65,8 +65,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter Vector Database ToStore: Building AI Agent Memory & On-Device RAG (Unified Data Engine)](https://dev.to/mila_cole_rae/flutter-vector-database-tostore-building-ai-agent-memory-on-device-rag-unified-data-engine-304e) — DEV #flutter · 23 Dec 2026
-- [The temporary ID that wouldn't go away: a lesson from building offline-first in Flutter](https://dev.to/mr_abdulrehman/the-temporary-id-that-wouldnt-go-away-a-lesson-from-building-offline-first-in-flutter-gb7) — DEV #dart · 23 Dec 2026
+- [Keeping a button aligned when a Flutter™ window resizes in DartRAD IDE](https://dev.to/vbcsoftsuite/keeping-a-button-aligned-when-a-flutter-window-resizes-in-dartrad-ide-1842) — DEV #flutter · 23 Dec 2026
+- [Flutter Object Counting App Source Code: What's Inside CountLens](https://dev.to/umerwaqas92/flutter-object-counting-app-source-code-whats-inside-countlens-4mkj) — DEV #dart · 23 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 
 ### Mobile (Android & iOS)
@@ -75,21 +75,21 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [How do you make an AI pipeline work from a phone's camera roll?](https://dev.to/tomi_paijo_5f716983c0cbde/how-do-you-make-an-ai-pipeline-work-from-a-phones-camera-roll-56n4) — DEV #mobile · 23 Dec 2026
-- [How to Write Bug Reports That Developers Can Actually Use](https://dev.to/testmates/how-to-write-bug-reports-that-developers-can-actually-use-36o7) — DEV #android · 23 Dec 2026
+- [Glossary first, translation second](https://dev.to/aft3r_d0t/glossary-first-translation-second-3d6n) — DEV #ios · 23 Dec 2026
+- [A economia da troca de testers: um guia de campo do mercado de trabalho sombrio por trás de cada lançamento na Play Store](https://dev.to/debatora/a-economia-da-troca-de-testers-um-guia-de-campo-do-mercado-de-trabalho-sombrio-por-tras-de-cada-4n89) — DEV #android · 23 Dec 2026
 
 ### AI & Agents
 
 - [v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) — Claude Code Releases · 23 Dec 2026
-- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates) — OpenAI News · 22 Dec 2026
+- [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [How do you stop "Generate" from feeling like a gamble in an AI tool?](https://dev.to/tomi_paijo_5f716983c0cbde/how-do-you-stop-generate-from-feeling-like-a-gamble-in-an-ai-tool-1d38) — DEV #ai · 23 Dec 2026
-- [How to Use Claude Code in Your Browser](https://dev.to/eivindkjosbakken/how-to-use-claude-code-in-your-browser-5d3e) — DEV #agents · 23 Dec 2026
+- [Your annual pentest is now the vulnerability](https://dev.to/frankchu/your-annual-pentest-is-now-the-vulnerability-g3d) — DEV #agents · 23 Dec 2026
+- [We audited 2,059 live MCP servers: the schema bugs that break tool calls, and how often they happen](https://dev.to/tidybytetools/we-audited-2059-live-mcp-servers-the-schema-bugs-that-break-tool-calls-and-how-often-they-happen-384f) — DEV #ai · 23 Dec 2026
 
 ### Community & Tools
 
-- [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/) — Stack Overflow Blog · 22 Dec 2026
+- [Mind the gap: Closing the AI trust gap for developers](https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/) — Stack Overflow Blog · 23 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
