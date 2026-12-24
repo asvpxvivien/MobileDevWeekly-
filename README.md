@@ -64,7 +64,7 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [I turned my open-source SEO tool into an Android app — Mendserp Beta needs honest testers](https://dev.to/xenzite/i-turned-my-open-source-seo-tool-into-an-android-app-mendserp-beta-needs-honest-testers-4a0o) — DEV #flutter · 24 Dec 2026
+- [Flutter 16 KB page size: ELF and ZIP alignment fail separately (tested)](https://dev.to/muhammadusamakhaliddev/flutter-16-kb-page-size-elf-and-zip-alignment-fail-separately-tested-5869) — DEV #flutter · 24 Dec 2026
 - [I added a ring to my puzzle and it took fewer moves to solve](https://dev.to/_21fd064819ff1707b8060/i-added-a-ring-to-my-puzzle-and-it-took-fewer-moves-to-solve-2i1g) — DEV #dart · 24 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [How I Engineered a 0–200 ms Windows WASAPI Audio Router and a 250 Hz Driverless Bluetooth HID Peripheral](https://dev.to/mohammed_arsath/how-i-engineered-a-0-200-ms-windows-wasapi-audio-router-and-a-250-hz-driverless-bluetooth-hid-5hmb) — DEV #android · 24 Dec 2026
-- [OddGlue Threads 1.1.0 — Major Update: No More a-Shell mini Switching, Reliable 1080p](https://dev.to/chinshankeh/oddglue-threads-110-major-update-no-more-a-shell-mini-switching-reliable-1080p-3bd0) — DEV #ios · 24 Dec 2026
+- [Building an offline Android music player where visualizers follow the beat](https://dev.to/oleg_dudar_eymro/building-an-offline-android-music-player-where-visualizers-follow-the-beat-5bmf) — DEV #android · 24 Dec 2026
+- [5 Phones Launching in December 2026 With 7,000mAh to 9,000mAh Batteries](https://dev.to/mango7777/5-phones-launching-in-december-2026-with-7000mah-to-9000mah-batteries-4inb) — DEV #mobile · 24 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Terminal AI Agent With Cost Visibility](https://dev.to/vlad61758eng/terminal-ai-agent-with-cost-visibility-3gl) — DEV #agents · 24 Dec 2026
-- [I put my local Claude Code in a side panel on GitHub](https://dev.to/pabragin/i-put-my-local-claude-code-in-a-side-panel-on-github-1lil) — DEV #ai · 24 Dec 2026
+- [Tencent's New Agent Costs 6 CENTS a Task. Sell One for $5, KEEP 98% 👇](https://dev.to/ovulab/tencents-new-agent-costs-6-cents-a-task-sell-one-for-5-keep-98-c70) — DEV #agents · 24 Dec 2026
+- [Best AI Coding Assistants in 2026](https://dev.to/fixstandards/best-ai-coding-assistants-in-2026-2pid) — DEV #ai · 24 Dec 2026
 
 ### Community & Tools
 
