@@ -65,9 +65,9 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [3.14.5](https://github.com/dart-lang/sdk/releases/tag/3.14.5) — Dart SDK Releases · 22 Dec 2026
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Where Should Your Flutter App Save Data?](https://dev.to/tl77/where-should-your-flutter-app-save-data-h3e) — DEV #flutter · 23 Dec 2026
-- [How to publish a Flutter app template under your own brand](https://dev.to/coderqh/how-to-publish-a-flutter-app-template-under-your-own-brand-1o4k) — DEV #dart · 23 Dec 2026
+- [Where Should Your Flutter App Save Data?](https://dev.to/tl77/where-should-your-flutter-app-save-data-h3e) — DEV #dart · 23 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
+- [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
 ### Mobile (Android & iOS)
 
@@ -75,8 +75,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Warm lamp, cool ceiling LED: one grey-world gain leaves one half of the face orange and the other blue (simulated)](https://dev.to/chobonggi3/warm-lamp-cool-ceiling-led-one-grey-world-gain-leaves-one-half-of-the-face-orange-and-the-other-5g4h) — DEV #android · 24 Dec 2026
-- [iOS 27.3 Health App Redesign: Longevity, Health Age and $119 Lab Tests](https://dev.to/mango7777/ios-273-health-app-redesign-longevity-health-age-and-119-lab-tests-31eg) — DEV #ios · 24 Dec 2026
+- [A linear polariser in front of a glossy Korean menu: Fresnel s/p reflectance and veiling glare, simulated](https://dev.to/chobonggi3/a-linear-polariser-in-front-of-a-glossy-korean-menu-fresnel-sp-reflectance-and-veiling-glare-2a7i) — DEV #mobile · 24 Dec 2026
+- [MobileBackup Terms in ZoomEye Are Sparse Signals, Not an iOS Fleet Census](https://dev.to/johnettagaweraks/mobilebackup-terms-in-zoomeye-are-sparse-signals-not-an-ios-fleet-census-13m6) — DEV #ios · 24 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Make vs. n8n (2026): Pricing, AI Workflows & Which Automation Tool to Pick](https://dev.to/signalstackai/make-vs-n8n-2026-pricing-ai-workflows-which-automation-tool-to-pick-47jo) — DEV #ai · 24 Dec 2026
-- [Don't Name Your Project After Your Dot](https://dev.to/kedster/dont-name-your-project-after-your-dot-575g) — DEV #agents · 23 Dec 2026
+- [Claude 5.6 JSON Output Changes: Why Anthropic Killed Strict Formatting](https://dev.to/claudecraftai/claude-56-json-output-changes-why-anthropic-killed-strict-formatting-202k) — DEV #agents · 24 Dec 2026
+- [MAS AI Risk Management Guidelines: Which Records You Need](https://dev.to/agentkeyroute/mas-ai-risk-management-guidelines-which-records-you-need-1a34) — DEV #claude · 24 Dec 2026
 
 ### Community & Tools
 
