@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 23 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 24 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -75,8 +75,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Rendering 204 NOAA NEXRAD Radar Sites at 60fps on iOS Using Off-Main-Thread Metal CAMetalLayer Shaders](https://dev.to/leotechstack/rendering-204-noaa-nexrad-radar-sites-at-60fps-on-ios-using-off-main-thread-metal-cametallayer-1jj) — DEV #ios · 23 Dec 2026
-- [A discussão mais difícil deste ano está chegando, e ela tem data no calendário](https://dev.to/debatora/a-discussao-mais-dificil-deste-ano-esta-chegando-e-ela-tem-data-no-calendario-nkk) — DEV #android · 23 Dec 2026
+- [Warm lamp, cool ceiling LED: one grey-world gain leaves one half of the face orange and the other blue (simulated)](https://dev.to/chobonggi3/warm-lamp-cool-ceiling-led-one-grey-world-gain-leaves-one-half-of-the-face-orange-and-the-other-5g4h) — DEV #android · 24 Dec 2026
+- [iOS 27.3 Health App Redesign: Longevity, Health Age and $119 Lab Tests](https://dev.to/mango7777/ios-273-health-app-redesign-longevity-health-age-and-119-lab-tests-31eg) — DEV #ios · 24 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 23 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Before You Pay for an AI Video Editor, Count Your Raw Hours](https://dev.to/depizo/before-you-pay-for-an-ai-video-editor-count-your-raw-hours-a49) — DEV #ai · 23 Dec 2026
-- [Building a 4-Agent Investment Portfolio Analyzer with LangGraph, Groq, and Tavily](https://dev.to/yladraoui/building-a-4-agent-investment-portfolio-analyzer-with-langgraph-groq-and-tavily-med) — DEV #agents · 23 Dec 2026
+- [Make vs. n8n (2026): Pricing, AI Workflows & Which Automation Tool to Pick](https://dev.to/signalstackai/make-vs-n8n-2026-pricing-ai-workflows-which-automation-tool-to-pick-47jo) — DEV #ai · 24 Dec 2026
+- [Don't Name Your Project After Your Dot](https://dev.to/kedster/dont-name-your-project-after-your-dot-575g) — DEV #agents · 23 Dec 2026
 
 ### Community & Tools
 
