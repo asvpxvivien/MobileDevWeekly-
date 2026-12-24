@@ -64,7 +64,7 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Three Years of Spinning: Why the Flutter DevTools Performance Page Never Loaded](https://dev.to/ishaquehassan/three-years-of-spinning-why-the-flutter-devtools-performance-page-never-loaded-2h7g) — DEV #flutter · 24 Dec 2026
+- [How I Rebuilt My Old Formula App Into an Offline Flutter Math Solver & Grapher](https://dev.to/sujit_jha/how-i-rebuilt-my-old-formula-app-into-an-offline-flutter-math-solver-grapher-329b) — DEV #flutter · 24 Dec 2026
 - [I added a ring to my puzzle and it took fewer moves to solve](https://dev.to/_21fd064819ff1707b8060/i-added-a-ring-to-my-puzzle-and-it-took-fewer-moves-to-solve-2i1g) — DEV #dart · 24 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Mobile App Development: How to Build an App That Supports Business Growth](https://dev.to/alcax_9726bb0d7919304386c/mobile-app-development-how-to-build-an-app-that-supports-business-growth-40gn) — DEV #mobile · 24 Dec 2026
-- [Argumentos famosos, marcador #6: ¿Es Jungla de Cristal una película navideña?](https://dev.to/debatora/argumentos-famosos-marcador-6-es-jungla-de-cristal-una-pelicula-navidena-d96) — DEV #android · 24 Dec 2026
+- [First Wear OS Companion Test: 15 of 15, Then Production](https://dev.to/vmzavas/first-wear-os-companion-test-15-of-15-then-production-5eng) — DEV #android · 24 Dec 2026
+- [The hard part of an iOS voice UI isn't audio. It's ordering.](https://dev.to/stephencolor/the-hard-part-of-an-ios-voice-ui-isnt-audio-its-ordering-fba) — DEV #ios · 24 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Finally](https://dev.to/ronaksarda/finally-4h8b) — DEV #ai · 24 Dec 2026
-- [An agent said 'done'. I made it prove it: contract, memory, signed receipt, Solana anchor](https://dev.to/hazeoska/an-agent-said-done-i-made-it-prove-it-contract-memory-signed-receipt-solana-anchor-21oe) — DEV #agents · 24 Dec 2026
+- [The prompt said "never tossed". One FFmpeg command shows what the AI video did instead](https://dev.to/elabsai/the-prompt-said-never-tossed-one-ffmpeg-command-shows-what-the-ai-video-did-instead-44m0) — DEV #ai · 24 Dec 2026
+- [I Warned Against Giving Away Free Data Before — And Here Are My Private](https://dev.to/duhbub/i-warned-against-giving-away-free-data-before-and-here-are-my-private-1db0) — DEV #agents · 24 Dec 2026
 
 ### Community & Tools
 
