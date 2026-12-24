@@ -64,8 +64,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
+- [Three Years of Spinning: Why the Flutter DevTools Performance Page Never Loaded](https://dev.to/ishaquehassan/three-years-of-spinning-why-the-flutter-devtools-performance-page-never-loaded-2h7g) — DEV #flutter · 24 Dec 2026
 - [I added a ring to my puzzle and it took fewer moves to solve](https://dev.to/_21fd064819ff1707b8060/i-added-a-ring-to-my-puzzle-and-it-took-fewer-moves-to-solve-2i1g) — DEV #dart · 24 Dec 2026
-- [Sorting a grocery list by store aisle in Flutter: a 10-value enum and a two-pass matcher](https://dev.to/ricco020/sorting-a-grocery-list-by-store-aisle-in-flutter-a-10-value-enum-and-a-two-pass-matcher-19i8) — DEV #flutter · 24 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [EMMC Dump, UFS Dump, ENG, QCN and NV Files: A Repair Shop Guide to Firmware File Types](https://dev.to/sonunishad/emmc-dump-ufs-dump-eng-qcn-and-nv-files-a-repair-shop-guide-to-firmware-file-types-1p3h) — DEV #android · 24 Dec 2026
-- [Website vs web app vs mobile app: which does your business need?](https://dev.to/eloradigital/website-vs-web-app-vs-mobile-app-which-does-your-business-need-4g0e) — DEV #mobile · 24 Dec 2026
+- [High-value iPhone users need endpoint action while site owners map the web tier](https://dev.to/katherinewestbrook/high-value-iphone-users-need-endpoint-action-while-site-owners-map-the-web-tier-1168) — DEV #ios · 24 Dec 2026
+- [California's App Age Law Starts 1 January: What to Do Now](https://dev.to/milindpanwar/californias-app-age-law-starts-1-january-what-to-do-now-3ng2) — DEV #android · 24 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Claude Opus 5.6 vs GPT-6.3 Astra vs Gemini Helium: What 97 Real 1-Shot Visual Coding Benchmarks Show](https://dev.to/yn_li_49805258125bfc553f5/claude-opus-56-vs-gpt-63-astra-vs-gemini-helium-what-97-real-1-shot-visual-coding-benchmarks-show-37fp) — DEV #ai · 24 Dec 2026
-- [MCP Trust Boundary Illusion | When Protocol Interoperability Is Mistaken for Execution Authority | R.A.H.S.I. Framework™ | R.A.H.S.I. Frontier™](https://dev.to/aakash_rahsi/mcp-trust-boundary-illusion-when-protocol-interoperability-is-mistaken-for-execution-authority--2mh1) — DEV #agents · 24 Dec 2026
+- [Metadata & Invisible Watermarks: What AI-Generated Images Can Tell Us](https://dev.to/atec-systems/metadata-invisible-watermarks-what-ai-generated-images-can-tell-us-2hpa) — DEV #ai · 24 Dec 2026
+- [Why Chinese Long Chats Keep Overflowing When the Window Isn't Full: Token Estimates, Compaction, and Hidden Thinking](https://dev.to/huang_stephen/why-chinese-long-chats-keep-overflowing-when-the-window-isnt-full-token-estimates-compaction-27df) — DEV #agents · 24 Dec 2026
 
 ### Community & Tools
 
