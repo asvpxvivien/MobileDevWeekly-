@@ -64,7 +64,7 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Building SchoolComments: A Fast Directory of 126,783 U.S. Schools with PHP 8.3, NCES Data & Flutter](https://dev.to/sadik_karli/building-schoolcomments-a-fast-directory-of-126783-us-schools-with-php-83-nces-data-flutter-57lb) — DEV #flutter · 25 Dec 2026
+- [Before You Upload to Play Console: 7 Release Checks That Catch Problems Early](https://dev.to/muhammadusamakhaliddev/before-you-upload-to-play-console-7-release-checks-that-catch-problems-early-29n6) — DEV #flutter · 25 Dec 2026
 - [I shipped the same tiny evidence gate to four package registries today](https://dev.to/danielenglish1996/i-shipped-the-same-tiny-evidence-gate-to-four-package-registries-today-4di) — DEV #dart · 25 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [I built a free M3U / Xtream player for Android TV and Fire TV — here's what I did differently](https://dev.to/anas_wadi/i-built-a-free-m3u-xtream-player-for-android-tv-and-fire-tv-heres-what-i-did-differently-7b0) — DEV #android · 25 Dec 2026
-- [Building a Relationship-Focused Social Platform for the Sarvam Year End Hackathon](https://dev.to/rn23thakur/building-a-relationship-focused-social-platform-for-the-sarvam-year-end-hackathon-164) — DEV #mobile · 25 Dec 2026
+- [Android Tap to Share Enables Photo Transfer by Touch](https://dev.to/vpodk/android-tap-to-share-enables-photo-transfer-by-touch-4f9l) — DEV #android · 25 Dec 2026
+- [Windows Games on Mac Guide: How to Play Windows Games on a Mac in 2026](https://dev.to/benedictsoto/windows-games-on-mac-guide-how-to-play-windows-games-on-a-mac-in-2026-2n6f) — DEV #ios · 25 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Model Update: Chat GPT-5.5 is available on Eden AI!](https://dev.to/tahazemmouri/model-update-chat-gpt-55-is-available-on-eden-ai-3bch) — DEV #ai · 25 Dec 2026
-- [Designing Software for AI Agents, Not Just Humans](https://dev.to/tahazemmouri/designing-software-for-ai-agents-not-just-humans-4n60) — DEV #agents · 25 Dec 2026
+- [Redpanda vs Apache Kafka: C++ Thread-per-Core Architecture vs JVM Zero-Copy PageCache](https://dev.to/grfdsasdvef/redpanda-vs-apache-kafka-c-thread-per-core-architecture-vs-jvm-zero-copy-pagecache-16g0) — DEV #ai · 25 Dec 2026
+- [The framework is not the deployment](https://dev.to/vanigamiqcoder/the-framework-is-not-the-deployment-3o82) — DEV #agents · 25 Dec 2026
 
 ### Community & Tools
 
