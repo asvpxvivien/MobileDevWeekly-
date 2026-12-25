@@ -58,13 +58,13 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 24 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 25 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [ergo_utils: The Zero-Dependency Utility Belt for Modern Flutter](https://dev.to/muhammad_abdal/ergoutils-the-zero-dependency-utility-belt-for-modern-flutter-28d2) — DEV #flutter · 24 Dec 2026
+- [How I Built a 100% Offline Android UPI Expense Tracker (Flutter + Drift SQLite, Zero Cloud)](https://dev.to/harshpandhe/how-i-built-a-100-offline-android-upi-expense-tracker-flutter-drift-sqlite-zero-cloud-35h3) — DEV #flutter · 24 Dec 2026
 - [I added a ring to my puzzle and it took fewer moves to solve](https://dev.to/_21fd064819ff1707b8060/i-added-a-ring-to-my-puzzle-and-it-took-fewer-moves-to-solve-2i1g) — DEV #dart · 24 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Keep your Intel Mac, move the release build: a two-lane setup for Xcode 27](https://dev.to/roammachq/keep-your-intel-mac-move-the-release-build-a-two-lane-setup-for-xcode-27-2a49) — DEV #ios · 24 Dec 2026
-- [Engineering Tini Apps: Building Single-Purpose Offline iOS and Android Utilities Without Ads, Accounts, or Cloud Sync](https://dev.to/streamentry/engineering-tini-apps-building-single-purpose-offline-ios-and-android-utilities-without-ads-den) — DEV #android · 24 Dec 2026
+- [Swift 6.4 Delegate Callbacks After a @MainActor Hop: In Order per Thread, Not Across Four Threads](https://dev.to/hexisteme/swift-64-delegate-callbacks-after-a-mainactor-hop-in-order-per-thread-not-across-four-threads-1nf9) — DEV #ios · 25 Dec 2026
+- [I renamed my beta app. The redirect was the hard part.](https://dev.to/ohkpond/i-renamed-my-beta-app-the-redirect-was-the-hard-part-5kd) — DEV #android · 24 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 24 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [We asked two AI assistants 24 category questions. Neither mentioned our product.](https://dev.to/skeylap/we-asked-two-ai-assistants-24-category-questions-neither-mentioned-our-product-3lm2) — DEV #ai · 24 Dec 2026
-- [Preventing Rogue Agent Actions: Lessons from Connecting Self-Hosted n8n to Google She](https://dev.to/carlos_eduardoagentgate_/preventing-rogue-agent-actions-lessons-from-connecting-self-hosted-n8n-to-google-she-2bjl) — DEV #agents · 24 Dec 2026
+- [The question your board will ask before the first agent goes to production](https://dev.to/vanigamiqcoder/the-question-your-board-will-ask-before-the-first-agent-goes-to-production-1o2n) — DEV #agents · 25 Dec 2026
+- [Claude Code और Codex को एक osFoundry Note में shared memory कैसे दें](https://dev.to/bbt-hi/claude-code-aur-codex-ko-ek-osfoundry-note-men-shared-memory-kaise-den-5aed) — DEV #claude · 25 Dec 2026
 
 ### Community & Tools
 
