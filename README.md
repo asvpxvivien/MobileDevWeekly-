@@ -64,8 +64,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter chat keyboard shortcuts: copy, select, pin, translate, open](https://dev.to/frankmilvus/flutter-chat-keyboard-shortcuts-copy-select-pin-translate-open-1epm) — DEV #flutter · 25 Dec 2026
-- [ergo_utils: The Zero-Dependency Utility Belt for Modern Flutter](https://dev.to/muhammad_abdal/ergoutils-the-zero-dependency-utility-belt-for-modern-flutter-28d2) — DEV #dart · 24 Dec 2026
+- [How to Turn Your Existing Brand Mascot Into an Interactive App Character](https://dev.to/uianimation/how-to-turn-your-existing-brand-mascot-into-an-interactive-app-character-344o) — DEV #flutter · 25 Dec 2026
+- [I shipped the same tiny evidence gate to four package registries today](https://dev.to/danielenglish1996/i-shipped-the-same-tiny-evidence-gate-to-four-package-registries-today-4di) — DEV #dart · 25 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Turn a Live Photo into a Looping GIF Sticker for iMessage](https://dev.to/vaultbeat/turn-a-live-photo-into-a-looping-gif-sticker-for-imessage-125k) — DEV #ios · 25 Dec 2026
-- [I share early access to my new Android apps on WhatsApp](https://dev.to/ai_empire_e0147757136b38d/i-share-early-access-to-my-new-android-apps-on-whatsapp-55im) — DEV #android · 25 Dec 2026
+- [A test plan for beat-synced Android visualizers over Bluetooth](https://dev.to/oleg_dudar_eymro/a-test-plan-for-beat-synced-android-visualizers-over-bluetooth-1m8d) — DEV #android · 25 Dec 2026
+- [A Skip Button in Our iOS Onboarding Meant Half of New Users Never Granted Photo Access](https://dev.to/sidegiants/a-skip-button-in-our-ios-onboarding-meant-half-of-new-users-never-granted-photo-access-30e1) — DEV #ios · 25 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Connect Claude Desktop, Cursor, and Windsurf to 5 Live Public-Data MCP Servers in 2 Minutes](https://dev.to/govtendersdata/connect-claude-desktop-cursor-and-windsurf-to-5-live-public-data-mcp-servers-in-2-minutes-fea) — DEV #ai · 25 Dec 2026
-- [Chatbot, AI agent, AI team or automation: which one do you need?](https://dev.to/agentivity/chatbot-ai-agent-ai-team-or-automation-which-one-do-you-need-570c) — DEV #agents · 25 Dec 2026
+- [My agent scanned 792 contests and recommended none of them — Sentry traces showed why](https://dev.to/baojie05641/my-agent-scanned-792-contests-and-recommended-none-of-them-sentry-traces-showed-why-10c5) — DEV #ai · 25 Dec 2026
+- [How big an architecture diagram can Claude Code write into an osFoundry Mermaid tab?](https://dev.to/bbt_c84feb0f535/how-big-an-architecture-diagram-can-claude-code-write-into-an-osfoundry-mermaid-tab-3em6) — DEV #claude · 25 Dec 2026
 
 ### Community & Tools
 
