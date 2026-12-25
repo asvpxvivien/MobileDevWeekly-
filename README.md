@@ -75,8 +75,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Swift 6.4 Delegate Callbacks After a @MainActor Hop: In Order per Thread, Not Across Four Threads](https://dev.to/hexisteme/swift-64-delegate-callbacks-after-a-mainactor-hop-in-order-per-thread-not-across-four-threads-1nf9) — DEV #ios · 25 Dec 2026
-- [I renamed my beta app. The redirect was the hard part.](https://dev.to/ohkpond/i-renamed-my-beta-app-the-redirect-was-the-hard-part-5kd) — DEV #android · 24 Dec 2026
+- [Designated Driver Dispatch for the Night Shift: Order Lifecycle, Availability Windows, Billing Rules, and Offline Sync](https://dev.to/_64d22c63e58edaafb5671/designated-driver-dispatch-for-the-night-shift-order-lifecycle-availability-windows-billing-284k) — DEV #mobile · 25 Dec 2026
+- [I stopped believing in 10,000 steps. So I built a walking app where the number changes every day.](https://dev.to/greythinkinglab/i-stopped-believing-in-10000-steps-so-i-built-a-walking-app-where-the-number-changes-every-day-1mg3) — DEV #ios · 25 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [The question your board will ask before the first agent goes to production](https://dev.to/vanigamiqcoder/the-question-your-board-will-ask-before-the-first-agent-goes-to-production-1o2n) — DEV #agents · 25 Dec 2026
-- [Claude Code और Codex को एक osFoundry Note में shared memory कैसे दें](https://dev.to/bbt-hi/claude-code-aur-codex-ko-ek-osfoundry-note-men-shared-memory-kaise-den-5aed) — DEV #claude · 25 Dec 2026
+- [Five agents, one wall](https://dev.to/vanigamiqcoder/five-agents-one-wall-303h) — DEV #agents · 25 Dec 2026
+- [Cohere Transcribe 2 vs Qwen3-ASR for Korean speech-to-text on a Mac](https://dev.to/jaevisbuildlog/cohere-transcribe-2-vs-qwen3-asr-for-korean-speech-to-text-on-a-mac-56pn) — DEV #ai · 25 Dec 2026
 
 ### Community & Tools
 
