@@ -75,8 +75,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
+- [I built a free M3U / Xtream player for Android TV and Fire TV — here's what I did differently](https://dev.to/anas_wadi/i-built-a-free-m3u-xtream-player-for-android-tv-and-fire-tv-heres-what-i-did-differently-7b0) — DEV #android · 25 Dec 2026
 - [Building a Relationship-Focused Social Platform for the Sarvam Year End Hackathon](https://dev.to/rn23thakur/building-a-relationship-focused-social-platform-for-the-sarvam-year-end-hackathon-164) — DEV #mobile · 25 Dec 2026
-- [Your SKU Prefix Is a Firewall: A 35-Line Pre-Publish Check That Keeps One Store's Data Out of Another's Listings](https://dev.to/growthmktg/your-sku-prefix-is-a-firewall-a-35-line-pre-publish-check-that-keeps-one-stores-data-out-of-1mbp) — DEV #android · 25 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [How OpenAI's Test Agents Got Out, and How to Contain Yours](https://dev.to/tahazemmouri/how-openais-test-agents-got-out-and-how-to-contain-yours-4nhb) — DEV #agents · 25 Dec 2026
-- [How Facial Recognition Systems Work: Detection, Comparison, and Recognition Explained](https://dev.to/tahazemmouri/how-facial-recognition-systems-work-detection-comparison-and-recognition-explained-115c) — DEV #ai · 25 Dec 2026
+- [Model Update: Chat GPT-5.5 is available on Eden AI!](https://dev.to/tahazemmouri/model-update-chat-gpt-55-is-available-on-eden-ai-3bch) — DEV #ai · 25 Dec 2026
+- [Designing Software for AI Agents, Not Just Humans](https://dev.to/tahazemmouri/designing-software-for-ai-agents-not-just-humans-4n60) — DEV #agents · 25 Dec 2026
 
 ### Community & Tools
 
-- [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/) — Stack Overflow Blog · 25 Dec 2026
+- [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) — Stack Overflow Blog · 25 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
