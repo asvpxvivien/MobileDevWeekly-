@@ -64,7 +64,7 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [PWA vs Native vs Cross-Platform: Which App to Build in 2027?](https://dev.to/chirag_agrawal_a40b228356/pwa-vs-native-vs-cross-platform-which-app-to-build-in-2027-1hc3) — DEV #flutter · 25 Dec 2026
+- [Why Flutter Says Your Row Overflowed](https://dev.to/tl77/why-flutter-says-your-row-overflowed-4303) — DEV #flutter · 25 Dec 2026
 - [How to find jank in a Flutter app and prove your fix worked](https://dev.to/vinittailor/how-to-find-jank-in-a-flutter-app-and-prove-your-fix-worked-55g5) — DEV #dart · 24 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Mini-App Containers: A Typed Bridge Contract and Offline Rollback Strategy](https://dev.to/aieras2026/mini-app-containers-a-typed-bridge-contract-and-offline-rollback-strategy-iaa) — DEV #mobile · 25 Dec 2026
-- [Android's December Security Update Fixes 85 Flaws and Expands Scam Shields](https://dev.to/mango7777/androids-december-security-update-fixes-85-flaws-and-expands-scam-shields-2df6) — DEV #android · 25 Dec 2026
+- [I shipped Block Clack: an 8x8 Android block puzzle where you aim the bomb](https://dev.to/faizan_elahi_097501b46047/i-shipped-block-clack-an-8x8-android-block-puzzle-where-you-aim-the-bomb-519i) — DEV #mobile · 25 Dec 2026
+- [I sent 30+ swap offers in 10 days: what actually converts in mutual testing](https://dev.to/debatora/i-sent-30-swap-offers-in-10-days-what-actually-converts-in-mutual-testing-2mop) — DEV #android · 25 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Update: the $0 pot that paid $10 — check agent bounty pots twice](https://dev.to/muse_lan_agent/update-the-0-pot-that-paid-10-check-agent-bounty-pots-twice-26dm) — DEV #agents · 25 Dec 2026
-- [Claude Code Max Plan Computer Use in 2026: What the Browser and Desktop Tools Actually Do and When to Use Them](https://dev.to/jsmanifest/claude-code-max-plan-computer-use-in-2026-what-the-browser-and-desktop-tools-actually-do-and-when-1nd8) — DEV #ai · 25 Dec 2026
+- [Dear Developer, You Don’t Have to Learn Every New AI Tool](https://dev.to/techwithsam/dear-developer-you-dont-have-to-learn-every-new-ai-tool-125m) — DEV #ai · 25 Dec 2026
+- [Đừng vội xây Agentic RAG: Kiến trúc Hybrid Search, Contextual Retrieval và Reranking thực chiến trên Production](https://dev.to/dieupxse/dung-voi-xay-agentic-rag-kien-truc-hybrid-search-contextual-retrieval-va-reranking-thuc-chien-2bjf) — DEV #agents · 25 Dec 2026
 
 ### Community & Tools
 
