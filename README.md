@@ -64,8 +64,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [How I built a plugin-first Story Editor SDK in Flutter (without hardcoding API keys, cameras, or backends)](https://dev.to/mohammad_kaifi_ansari/how-i-built-a-plugin-first-story-editor-sdk-in-flutter-without-hardcoding-api-keys-cameras-or-3n3c) — DEV #flutter · 26 Dec 2026
-- [A missing PLC sample is not a stopped pump: testing tri-state telemetry in Dart](https://dev.to/member_c4f60d60/a-missing-plc-sample-is-not-a-stopped-pump-testing-tri-state-telemetry-in-dart-8jj) — DEV #dart · 26 Dec 2026
+- [Tipping customs as data, not sentences: 62 countries, 4 services, 5 kinds of tip](https://dev.to/ricco020/tipping-customs-as-data-not-sentences-62-countries-4-services-5-kinds-of-tip-537o) — DEV #flutter · 26 Dec 2026
+- [Why Coding Agents Keep Putting ref.watch Inside onPressed](https://dev.to/czarify/why-coding-agents-keep-putting-refwatch-inside-onpressed-4j11) — DEV #dart · 26 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Introducing Astvion Store: a free, open-source Android app store with 761 apps straight from developers](https://dev.to/rakesh_saha_likhon/introducing-astvion-store-a-free-open-source-android-app-store-with-761-apps-straight-from-ffb) — DEV #android · 26 Dec 2026
-- [How a 6-minute Xcode job can wait 62 minutes in CI](https://dev.to/member_daea122a/how-a-6-minute-xcode-job-can-wait-62-minutes-in-ci-9h0) — DEV #ios · 26 Dec 2026
+- [Automate GPS tests on Android with adb and GitHub Actions](https://dev.to/lorsnexus/automate-gps-tests-on-android-with-adb-and-github-actions-37i4) — DEV #android · 26 Dec 2026
+- [Apple rejected our app three times in two days. Two of them were our fault](https://dev.to/blanketbyte/apple-rejected-our-app-three-times-in-two-days-two-of-them-were-our-fault-319k) — DEV #ios · 26 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Le moteur de super-pouvoirs de Claude Code : comprendre l'Agent Harness en profondeur](https://dev.to/hippo0913/le-moteur-de-super-pouvoirs-de-claude-code-comprendre-lagent-harness-en-profondeur-5c9o) — DEV #ai · 26 Dec 2026
-- [Faire un pitch deck avec Claude qui ne sente pas l'IA, avec la dernière passe dans osFoundry](https://dev.to/bbt-fr/faire-un-pitch-deck-avec-claude-qui-ne-sente-pas-lia-avec-la-derniere-passe-dans-osfoundry-10o2) — DEV #claude · 26 Dec 2026
+- [Why XinoAPI Charges 0% Top-Up Fees (And How Multi-Model API Pricing Actually Works)](https://dev.to/xiansheng_wu/why-xinoapi-charges-0-top-up-fees-and-how-multi-model-api-pricing-actually-works-hd9) — DEV #ai · 26 Dec 2026
+- [How to Connect Claude MCP to 35+ Architecture Tools: 3D Modeling, DXF Drawings & Sun Studies in One Application](https://dev.to/adam_nouh/how-to-connect-claude-mcp-to-35-architecture-tools-3d-modeling-dxf-drawings-sun-studies-in-one-2bd3) — DEV #claude · 26 Dec 2026
 
 ### Community & Tools
 
