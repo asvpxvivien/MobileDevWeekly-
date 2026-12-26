@@ -64,8 +64,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year](https://dev.to/ricco020/weekly-reminders-in-flutter-why-adddurationdays-1-rings-an-hour-late-twice-a-year-52o8) — DEV #dart · 26 Dec 2026
-- [My meeting planner was 15 minutes wrong for Kathmandu: time zone grids and quarter-hour offsets](https://dev.to/ricco020/my-meeting-planner-was-15-minutes-wrong-for-kathmandu-time-zone-grids-and-quarter-hour-offsets-1pbn) — DEV #flutter · 26 Dec 2026
+- [Weekly reminders in Flutter: why add(Duration(days: 1)) rings an hour late twice a year](https://dev.to/ricco020/weekly-reminders-in-flutter-why-adddurationdays-1-rings-an-hour-late-twice-a-year-52o8) — DEV #flutter · 26 Dec 2026
+- [How I built a plugin-first Story Editor SDK in Flutter (without hardcoding API keys, cameras, or backends)](https://dev.to/mohammad_kaifi_ansari/how-i-built-a-plugin-first-story-editor-sdk-in-flutter-without-hardcoding-api-keys-cameras-or-3n3c) — DEV #dart · 26 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -84,8 +84,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Study Finds Leading AI Chatbots Abandon Safe Medical Advice in 83% of Patient Pushback Talks](https://dev.to/yanming_liu_e0e17dd6bf1be/study-finds-leading-ai-chatbots-abandon-safe-medical-advice-in-83-of-patient-pushback-talks-1do9) — DEV #ai · 26 Dec 2026
-- [Comment repérer un mauvais DSCR dans un pitch deck fait avec Claude avant de passer à osFoundry](https://dev.to/bbt-fr/comment-reperer-un-mauvais-dscr-dans-un-pitch-deck-fait-avec-claude-avant-de-passer-a-osfoundry-2j79) — DEV #claude · 26 Dec 2026
+- [Who Created AER-1? Brennan Zambo, and What the Standard Is](https://dev.to/rambozambo/who-created-aer-1-brennan-zambo-and-what-the-standard-is-2b4e) — DEV #agents · 26 Dec 2026
+- [SKILL.md vs. a Prompt: How to Give Coding Agents Instructions That Actually Stick](https://dev.to/agentix927/skillmd-vs-a-prompt-how-to-give-coding-agents-instructions-that-actually-stick-2jch) — DEV #ai · 26 Dec 2026
 
 ### Community & Tools
 
