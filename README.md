@@ -64,7 +64,7 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Drink water reminders in Flutter without exact alarms: interval slots, stop at goal, catch-up when behind](https://dev.to/ricco020/drink-water-reminders-in-flutter-without-exact-alarms-interval-slots-stop-at-goal-catch-up-when-c54) — DEV #flutter · 26 Dec 2026
+- [Blunderlog: the app that turns your chess mistakes into practice](https://dev.to/wescleyj/blunderlog-the-app-that-turns-your-chess-mistakes-into-practice-4p7b) — DEV #flutter · 26 Dec 2026
 - [A missing PLC sample is not a stopped pump: testing tri-state telemetry in Dart](https://dev.to/member_c4f60d60/a-missing-plc-sample-is-not-a-stopped-pump-testing-tri-state-telemetry-in-dart-8jj) — DEV #dart · 26 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Building an Offline-First Windows + Android + USB Pen Drive Billing Engine with Hybrid LAN/Cloud Sync](https://dev.to/sg_it_infotech_pvt_ltd/building-an-offline-first-windows-android-usb-pen-drive-billing-engine-with-hybrid-lancloud-hf0) — DEV #android · 26 Dec 2026
-- [iOS 27.3 Daily Siri AI Limits: Apple's Rules and the Leaked Token Counts](https://dev.to/mango7777/ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-counts-23hi) — DEV #ios · 26 Dec 2026
+- [Why On-Device Duplicate Photo Scans Freeze iPhones (And How 45-Second Buckets + Vision Feature Prints Fix It)](https://dev.to/cortex/why-on-device-duplicate-photo-scans-freeze-iphones-and-how-45-second-buckets-vision-feature-4fmh) — DEV #ios · 26 Dec 2026
+- [Android adds a nearby sharing gesture](https://dev.to/lampandsolder/android-adds-a-nearby-sharing-gesture-1a5) — DEV #android · 26 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Por qué tus enjambres multi-agente se pisan entre sí: subagentes read-only, aislamiento de contexto y patrón Single-Writer](https://dev.to/miguelbc7/por-que-tus-enjambres-multi-agente-se-pisan-entre-si-subagentes-read-only-aislamiento-de-contexto-2hj0) — DEV #agents · 26 Dec 2026
-- [We Built Wakele: An Arabic AI Agent That Lives on Telegram](https://dev.to/moha_48/we-built-wakele-an-arabic-ai-agent-that-lives-on-telegram-ja5) — DEV #ai · 26 Dec 2026
+- [Only 0.24% of Meta AI Answers Cited a Source in One Test](https://dev.to/yousif_alias_c623bba6573f/only-024-of-meta-ai-answers-cited-a-source-in-one-test-24pd) — DEV #ai · 26 Dec 2026
+- [Letting users write Python tools for an agent is easy. Running them safely is not.](https://dev.to/bunnysayzzz/letting-users-write-python-tools-for-an-agent-is-easy-running-them-safely-is-not-4ma5) — DEV #agents · 26 Dec 2026
 
 ### Community & Tools
 
