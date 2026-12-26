@@ -75,8 +75,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [GitHub Copilot app blocker for iPhone: why not build your own?](https://dev.to/usetenaz/github-copilot-app-blocker-for-iphone-why-not-build-your-own-22kc) — DEV #ios · 26 Dec 2026
-- [Spoof GPS Location on Android Without Root Using ADB: Setup and Route Playback](https://dev.to/qunirice_verase_1ab0caeba/spoof-gps-location-on-android-without-root-using-adb-setup-and-route-playback-156p) — DEV #android · 26 Dec 2026
+- [Building an Offline-First Windows + Android + USB Pen Drive Billing Engine with Hybrid LAN/Cloud Sync](https://dev.to/sg_it_infotech_pvt_ltd/building-an-offline-first-windows-android-usb-pen-drive-billing-engine-with-hybrid-lancloud-hf0) — DEV #android · 26 Dec 2026
+- [iOS 27.3 Daily Siri AI Limits: Apple's Rules and the Leaked Token Counts](https://dev.to/mango7777/ios-273-daily-siri-ai-limits-apples-rules-and-the-leaked-token-counts-23hi) — DEV #ios · 26 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 26 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Why MCP Screenshots Blow Past 25k Tokens—And What Replaces Vision Retry Loops (0 Vision Tokens)](https://dev.to/lin830326/why-mcp-screenshots-blow-past-25k-tokens-and-what-replaces-vision-retry-loops-0-vision-tokens-3p96) — DEV #agents · 26 Dec 2026
-- [A Missing group_ids Passes JSON Schema: Tighten the Model Check](https://dev.to/harutozhou122/a-missing-groupids-passes-json-schema-tighten-the-model-check-1ae) — DEV #ai · 26 Dec 2026
+- [Por qué tus enjambres multi-agente se pisan entre sí: subagentes read-only, aislamiento de contexto y patrón Single-Writer](https://dev.to/miguelbc7/por-que-tus-enjambres-multi-agente-se-pisan-entre-si-subagentes-read-only-aislamiento-de-contexto-2hj0) — DEV #agents · 26 Dec 2026
+- [We Built Wakele: An Arabic AI Agent That Lives on Telegram](https://dev.to/moha_48/we-built-wakele-an-arabic-ai-agent-that-lives-on-telegram-ja5) — DEV #ai · 26 Dec 2026
 
 ### Community & Tools
 
