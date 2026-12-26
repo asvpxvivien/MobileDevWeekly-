@@ -58,13 +58,13 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 25 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 26 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Before You Upload to Play Console: 7 Release Checks That Catch Problems Early](https://dev.to/muhammadusamakhaliddev/before-you-upload-to-play-console-7-release-checks-that-catch-problems-early-29n6) — DEV #flutter · 25 Dec 2026
+- [Apple App Store Guideline 4.3 Spam Rejection: How Flutter & SaaS Apps Actually Get Approved](https://dev.to/riaj53/apple-app-store-guideline-43-spam-rejection-how-flutter-saas-apps-actually-get-approved-3jdk) — DEV #flutter · 26 Dec 2026
 - [I shipped the same tiny evidence gate to four package registries today](https://dev.to/danielenglish1996/i-shipped-the-same-tiny-evidence-gate-to-four-package-registries-today-4di) — DEV #dart · 25 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Android Tap to Share Enables Photo Transfer by Touch](https://dev.to/vpodk/android-tap-to-share-enables-photo-transfer-by-touch-4f9l) — DEV #android · 25 Dec 2026
-- [Windows Games on Mac Guide: How to Play Windows Games on a Mac in 2026](https://dev.to/benedictsoto/windows-games-on-mac-guide-how-to-play-windows-games-on-a-mac-in-2026-2n6f) — DEV #ios · 25 Dec 2026
+- [E21 cell 3: WIN — the judge saw the exploit, named it, and rewarded it anyway](https://dev.to/debatora/e21-cell-3-win-the-judge-saw-the-exploit-named-it-and-rewarded-it-anyway-175h) — DEV #android · 26 Dec 2026
+- [I Found Out I Had ADD in My 40s. So I Built the Timer I Always Needed.](https://dev.to/flowmetimer/i-found-out-i-had-add-in-my-40s-so-i-built-the-timer-i-always-needed-1jp9) — DEV #ios · 25 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 25 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Redpanda vs Apache Kafka: C++ Thread-per-Core Architecture vs JVM Zero-Copy PageCache](https://dev.to/grfdsasdvef/redpanda-vs-apache-kafka-c-thread-per-core-architecture-vs-jvm-zero-copy-pagecache-16g0) — DEV #ai · 25 Dec 2026
-- [The framework is not the deployment](https://dev.to/vanigamiqcoder/the-framework-is-not-the-deployment-3o82) — DEV #agents · 25 Dec 2026
+- [Reverse API Engineer: How Agents Turn HAR Traffic Captures Into Typed API Clients Without Touching DevTools](https://dev.to/mech_app_ai/reverse-api-engineer-how-agents-turn-har-traffic-captures-into-typed-api-clients-without-touching-3ifg) — DEV #agents · 26 Dec 2026
+- [AI Coding Agent Verification: Why Green Tests Are Not Enough](https://dev.to/headronlayer/ai-coding-agent-verification-why-green-tests-are-not-enough-4o31) — DEV #ai · 26 Dec 2026
 
 ### Community & Tools
 
