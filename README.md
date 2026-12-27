@@ -64,8 +64,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Production Hybrid-RAG, Flutter Multi-Role Apps & Immutable Fintech Ledgers (2026 Notes)](https://dev.to/som_skilltech/production-hybrid-rag-flutter-multi-role-apps-immutable-fintech-ledgers-2026-notes-28cn) — DEV #flutter · 27 Dec 2026
-- [Looking for indie developers to review Journoist's OpenMLS chat code](https://dev.to/anzerayoob/looking-for-indie-developers-to-review-journoists-openmls-chat-code-4i5) — DEV #dart · 27 Dec 2026
+- [How to Set Up a Google Group for Google Play Closed Testing (5-Minute Guide)](https://dev.to/atul_tiwari/how-to-set-up-a-google-group-for-google-play-closed-testing-5-minute-guide-13oc) — DEV #flutter · 27 Dec 2026
+- [Your Flutter debounce has two bugs. Try them in your browser.](https://dev.to/brewkits/your-flutter-debounce-has-two-bugs-try-them-in-your-browser-3hjl) — DEV #dart · 27 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [La plupart des disputes sont deux monologues portant le même costume](https://dev.to/debatora/la-plupart-des-disputes-sont-deux-monologues-portant-le-meme-costume-2lgc) — DEV #android · 27 Dec 2026
-- [App blocker you unlock with push-ups: Pull to Refresh](https://dev.to/treamz/app-blocker-you-unlock-with-push-ups-pull-to-refresh-211m) — DEV #ios · 27 Dec 2026
+- [My English course is 236 Markdown files and a build that refuses bad lessons](https://dev.to/mr_kolyansky/my-english-course-is-236-markdown-files-and-a-build-that-refuses-bad-lessons-1fmd) — DEV #ios · 27 Dec 2026
+- [Checking PKR Wallet Limits, Raast Transfers & APK Permissions on Android in Pakistan (2026)](https://dev.to/royalx365/checking-pkr-wallet-limits-raast-transfers-apk-permissions-on-android-in-pakistan-2026-3i1e) — DEV #android · 27 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Should a Small Business Use an AI Voice Agent?](https://dev.to/alichherawalla/should-a-small-business-use-an-ai-voice-agent-kn4) — DEV #ai · 27 Dec 2026
-- [公司和個人的 Claude Code 帳號該放在同一台電腦嗎，什麼情況才需要 osFoundry](https://dev.to/bbt-zh/gong-si-he-ge-ren-de-claude-code-zhang-hao-gai-fang-zai-tong-tai-dian-nao-ma-shi-mo-qing-kuang-cai-xu-yao-osfoundry-4a7g) — DEV #claude · 27 Dec 2026
+- [Before Deleting a Direct Model Grant, Expand the Group Roster](https://dev.to/gitlab_3188/before-deleting-a-direct-model-grant-expand-the-group-roster-1ho0) — DEV #ai · 27 Dec 2026
+- [如何讓每個 Claude Code 任務都有自己的 git worktree，並在 osFoundry 裡掌握進度](https://dev.to/bbt-zh/ru-he-rang-mei-ge-claude-code-ren-wu-du-you-zi-ji-de-git-worktreebing-zai-osfoundry-li-zhang-wo-jin-du-26mk) — DEV #claude · 27 Dec 2026
 
 ### Community & Tools
 
