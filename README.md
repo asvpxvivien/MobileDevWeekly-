@@ -64,8 +64,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Shortest is not best: why my darts checkout solver said 43 = T13 D2](https://dev.to/ricco020/shortest-is-not-best-why-my-darts-checkout-solver-said-43-t13-d2-3e6b) — DEV #flutter · 26 Dec 2026
-- [Tipping customs as data, not sentences: 62 countries, 4 services, 5 kinds of tip](https://dev.to/ricco020/tipping-customs-as-data-not-sentences-62-countries-4-services-5-kinds-of-tip-537o) — DEV #dart · 26 Dec 2026
+- [Fix setState After Dispose in Flutter](https://dev.to/uzairxdev/fix-setstate-after-dispose-in-flutter-2g3m) — DEV #flutter · 27 Dec 2026
+- [Tarot draws in code: duplicates are a bug, repeats across days are not (with the numbers)](https://dev.to/ricco020/tarot-draws-in-code-duplicates-are-a-bug-repeats-across-days-are-not-with-the-numbers-2dod) — DEV #dart · 26 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Google Play Won't Publish Your App Until 12 Strangers Use It for 14 Days](https://dev.to/scriptmasterlabs01/google-play-wont-publish-your-app-until-12-strangers-use-it-for-14-days-fe) — DEV #android · 26 Dec 2026
-- [Show DEV: Pala — an iOS planner that shows your day as a 24-hour dial](https://dev.to/abhi_99/show-dev-pala-an-ios-planner-that-shows-your-day-as-a-24-hour-dial-4oge) — DEV #ios · 26 Dec 2026
+- [Package Conflicts With an Existing Package: What Android Is Really Telling You](https://dev.to/danielsilvaapkvast/package-conflicts-with-an-existing-package-what-android-is-really-telling-you-2po1) — DEV #mobile · 27 Dec 2026
+- [Morning Affirmations for 7 AM Anxiety: 3 Lucky Girl First-Person Audio Scripts (No Self-Recording)](https://dev.to/evellaapp/morning-affirmations-for-7-am-anxiety-3-lucky-girl-first-person-audio-scripts-no-self-recording-51ni) — DEV #ios · 27 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Why I Built a Local-First AI App Builder That Auto-Tests Its Own UI (Ollama + Gemini)](https://dev.to/ideaforgepro/why-i-built-a-local-first-ai-app-builder-that-auto-tests-its-own-ui-ollama-gemini-5cfa) — DEV #ai · 27 Dec 2026
-- [Claude+ 3.2: no "Done!" while something still runs](https://dev.to/dylemofficial/claude-32-no-done-while-something-still-runs-2of5) — DEV #claude · 26 Dec 2026
+- [Why AI Object Removal Leaves Halos: 5 Mask Bugs We Fixed in Production](https://dev.to/zzhon_xe/why-ai-object-removal-leaves-halos-5-mask-bugs-we-fixed-in-production-379e) — DEV #ai · 27 Dec 2026
+- [कट लिस्ट क्या होती है, और Claude से लिखी वीडियो स्क्रिप्ट को osFoundry में ले जाने से पहले इसकी ज़रूरत क्यों पड़ती है?](https://dev.to/bbt-hi/ktt-listt-kyaa-hotii-hai-aur-claude-se-likhii-viiddiyo-skriptt-ko-osfoundry-men-le-jaane-se-phle-iskii-2eeg) — DEV #claude · 27 Dec 2026
 
 ### Community & Tools
 
