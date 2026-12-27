@@ -64,7 +64,7 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Receipt prints ? for é and € throws: fixing ESC/POS code pages in Flutter](https://dev.to/stacklyn_labs/receipt-prints-for-e-and-eu-throws-fixing-escpos-code-pages-in-flutter-3118) — DEV #flutter · 27 Dec 2026
+- [Flutter in_app_purchase: consume and acknowledge only after your server says yes](https://dev.to/ricco020/flutter-inapppurchase-consume-and-acknowledge-only-after-your-server-says-yes-3c04) — DEV #flutter · 27 Dec 2026
 - [Your Flutter debounce has two bugs. Try them in your browser.](https://dev.to/brewkits/your-flutter-debounce-has-two-bugs-try-them-in-your-browser-3hjl) — DEV #dart · 27 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Two “Clear” buttons and a VoiceOver test I missed](https://dev.to/beiluo/two-clear-buttons-and-a-voiceover-test-i-missed-14g7) — DEV #ios · 27 Dec 2026
-- [phone-cli: Let Your Agent Control a Real iPhone or Android Phone](https://dev.to/arhan_khan/phone-cli-let-your-agent-control-a-real-iphone-or-android-phone-27j7) — DEV #mobile · 27 Dec 2026
+- [Making memories, not plans.](https://dev.to/larry_collins/making-memories-not-plans-50mc) — DEV #android · 27 Dec 2026
+- [Scanning iCloud Drive Without XPC Hangs & Why iOS Settings Lies About Free Space (Swift + POSIX)](https://dev.to/maurizio_pizzolante_54c8b/scanning-icloud-drive-without-xpc-hangs-why-ios-settings-lies-about-free-space-swift-posix-1e30) — DEV #mobile · 27 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [A Valid Provisioning Proposal Can Still Omit the Model Grant](https://dev.to/karenmurphy947/a-valid-provisioning-proposal-can-still-omit-the-model-grant-ihe) — DEV #agents · 27 Dec 2026
-- [A Missing Billing Row: Check Which Filter Axis Hid It](https://dev.to/omarkhalil795/a-missing-billing-row-check-which-filter-axis-hid-it-46ek) — DEV #ai · 27 Dec 2026
+- [You specify, the agent proves: Rattle's two skills](https://dev.to/rattle_university/you-specify-the-agent-proves-rattles-two-skills-7bm) — DEV #agents · 27 Dec 2026
+- [Vibe coding in Rattle: the compiler reads what you don’t](https://dev.to/rattle_university/vibe-coding-in-rattle-the-compiler-reads-what-you-dont-5dap) — DEV #ai · 27 Dec 2026
 
 ### Community & Tools
 
