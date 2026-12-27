@@ -64,8 +64,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Arabic in Flutter PDFs: three bugs that broke our invoices, and the fixes](https://dev.to/ricco020/arabic-in-flutter-pdfs-three-bugs-that-broke-our-invoices-and-the-fixes-43l7) — DEV #flutter · 27 Dec 2026
-- [My bill app could still remind you about a gym you had already deleted](https://dev.to/pipexglobal/my-bill-app-could-still-remind-you-about-a-gym-you-had-already-deleted-5edj) — DEV #dart · 27 Dec 2026
+- [Back handling in GoRouter was an Android-only hack in my package. v1.3.0 fixes that on all six Flutter platforms](https://dev.to/jehadurre/back-handling-in-gorouter-was-an-android-only-hack-in-my-package-v130-fixes-that-on-all-six-3dp5) — DEV #flutter · 27 Dec 2026
+- [Turkish suffixes broke my date parser, so I collected 410 test sentences](https://dev.to/yarasa/turkish-suffixes-broke-my-date-parser-so-i-collected-410-test-sentences-210j) — DEV #dart · 27 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Fixing slow Swift tests that sleep on ImmediateClock](https://dev.to/puritanic/fixing-slow-swift-tests-that-sleep-on-immediateclock-529k) — DEV #ios · 27 Dec 2026
-- [Turkish suffixes broke my date parser, so I collected 410 test sentences](https://dev.to/yarasa/turkish-suffixes-broke-my-date-parser-so-i-collected-410-test-sentences-210j) — DEV #mobile · 27 Dec 2026
+- [Why on-device podcast ad blockers drain your battery (and why I run Clearcast on a server)](https://dev.to/skye_nygaard/why-on-device-podcast-ad-blockers-drain-your-battery-and-why-i-run-clearcast-on-a-server-2c6) — DEV #android · 27 Dec 2026
+- [A five-minute check you can run on your own website tonight](https://dev.to/aerobyte/a-five-minute-check-you-can-run-on-your-own-website-tonight-3b21) — DEV #mobile · 27 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [What Our Analytics Team Learned After Moving Off Spreadsheets](https://dev.to/sprinted_academy/what-our-analytics-team-learned-after-moving-off-spreadsheets-29i0) — DEV #ai · 27 Dec 2026
-- [在 Claude 和 osFoundry 補上空缺之前，如何找出工作交接文件漏掉的例行工作](https://dev.to/bbt-zh/zai-claude-he-osfoundry-bu-shang-kong-que-zhi-qian-ru-he-zhao-chu-gong-zuo-jiao-jie-wen-jian-lou-diao-de-li-xing-gong-zuo-4m1l) — DEV #claude · 27 Dec 2026
+- [Pre-Flight Passive DNS Checks: Eliminating Null-MX and SPF Lookup Failures in Outbound](https://dev.to/veristria/pre-flight-passive-dns-checks-eliminating-null-mx-and-spf-lookup-failures-in-outbound-5gpb) — DEV #ai · 27 Dec 2026
+- [Langganan Claude atau API key di osFoundry, berapa biaya masing-masing?](https://dev.to/bbt-id/langganan-claude-atau-api-key-di-osfoundry-berapa-biaya-masing-masing-e6a) — DEV #claude · 27 Dec 2026
 
 ### Community & Tools
 
