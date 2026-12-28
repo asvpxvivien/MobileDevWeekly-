@@ -64,7 +64,7 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Codex vs Claude Code vs Antigravity for Flutter: A Practical Handbook](https://dev.to/techwithsam/codex-vs-claude-code-vs-antigravity-for-flutter-a-practical-handbook-4ij2) — DEV #flutter · 28 Dec 2026
+- [Flutter Swift Package Manager Migration, Step by Step](https://dev.to/milindpanwar/flutter-swift-package-manager-migration-step-by-step-3f9l) — DEV #flutter · 28 Dec 2026
 - [Flutter dio interceptors: token refresh, retries, errors](https://dev.to/duong_vu_849ad2e23c665cff/flutter-dio-interceptors-token-refresh-retries-errors-1c4d) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [How does your phone locate a lost device without GPS?](https://dev.to/embeddskills_50e419edd868/how-does-your-phone-locate-a-lost-device-without-gps-1d39) — DEV #android · 28 Dec 2026
-- [How to read a .mobileprovision file without a Mac](https://dev.to/ds0515/how-to-read-a-mobileprovision-file-without-a-mac-4n4m) — DEV #ios · 28 Dec 2026
+- [HEIC vs JPG vs PNG on iOS: Byte Budgets and sRGB Color Math](https://dev.to/clairebeaumont/heic-vs-jpg-vs-png-on-ios-byte-budgets-and-srgb-color-math-4996) — DEV #ios · 28 Dec 2026
+- [There is no Ollama app for Android. Here are 3 ways around it](https://dev.to/prashant_choudhary_98e226/there-is-no-ollama-app-for-android-here-are-3-ways-around-it-k13) — DEV #android · 28 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Como procurar e avaliar skills de agentes de IA no GitHub com segurança](https://dev.to/darnio_87fe0a889727331e08/como-procurar-e-avaliar-skills-de-agentes-de-ia-no-github-com-seguranca-2c19) — DEV #agents · 28 Dec 2026
-- [Claude Certified Architect – Foundations (CCAR-F) Study Guide (2026): Domain Weights, Core Traps, and Practice Questions](https://dev.to/juan_7c60262690ae7b4f7f68/claude-certified-architect-foundations-ccar-f-study-guide-2026-domain-weights-core-traps-fa) — DEV #claude · 28 Dec 2026
+- [Cline on an Uncensored API: OpenAI Compatible Setup, Live Model Prices and Agent Cache Math](https://dev.to/gorizontai/cline-on-an-uncensored-api-openai-compatible-setup-live-model-prices-and-agent-cache-math-3ie9) — DEV #ai · 28 Dec 2026
+- [AgentFlow](https://dev.to/thedarkartist/agentflow-44m9) — DEV #agents · 28 Dec 2026
 
 ### Community & Tools
 
