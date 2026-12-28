@@ -58,13 +58,13 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 27 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 28 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Back handling in GoRouter was an Android-only hack in my package. v1.3.0 fixes that on all six Flutter platforms](https://dev.to/jehadurre/back-handling-in-gorouter-was-an-android-only-hack-in-my-package-v130-fixes-that-on-all-six-3dp5) — DEV #flutter · 27 Dec 2026
+- [Firebase Cloud Messaging (FCM v1) Background Notifications Not Showing on iOS & Android: Production Fix Guide](https://dev.to/riaj53/firebase-cloud-messaging-fcm-v1-background-notifications-not-showing-on-ios-android-production-5d3c) — DEV #flutter · 28 Dec 2026
 - [Turkish suffixes broke my date parser, so I collected 410 test sentences](https://dev.to/yarasa/turkish-suffixes-broke-my-date-parser-so-i-collected-410-test-sentences-210j) — DEV #dart · 27 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Why on-device podcast ad blockers drain your battery (and why I run Clearcast on a server)](https://dev.to/skye_nygaard/why-on-device-podcast-ad-blockers-drain-your-battery-and-why-i-run-clearcast-on-a-server-2c6) — DEV #android · 27 Dec 2026
-- [A five-minute check you can run on your own website tonight](https://dev.to/aerobyte/a-five-minute-check-you-can-run-on-your-own-website-tonight-3b21) — DEV #mobile · 27 Dec 2026
+- [MBTI INTJ Meets Android Automation: A Beginner's Guide](https://dev.to/rotateman/mbti-intj-meets-android-automation-a-beginners-guide-n19) — DEV #android · 28 Dec 2026
+- [I built a sleep app that doesn't track your sleep](https://dev.to/abhivarmmen_yoheswaran/i-built-a-sleep-app-that-doesnt-track-your-sleep-5ag) — DEV #ios · 27 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 27 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [Pre-Flight Passive DNS Checks: Eliminating Null-MX and SPF Lookup Failures in Outbound](https://dev.to/veristria/pre-flight-passive-dns-checks-eliminating-null-mx-and-spf-lookup-failures-in-outbound-5gpb) — DEV #ai · 27 Dec 2026
-- [Langganan Claude atau API key di osFoundry, berapa biaya masing-masing?](https://dev.to/bbt-id/langganan-claude-atau-api-key-di-osfoundry-berapa-biaya-masing-masing-e6a) — DEV #claude · 27 Dec 2026
+- [opencode vs Claude Code vs Codex](https://dev.to/ikkun1222/opencode-vs-claude-code-vs-codex-39pj) — DEV #agents · 28 Dec 2026
+- [An independent lab just graded 15 AI models on a buyer's real work. The best one got 42%](https://dev.to/vanigamiqcoder/an-independent-lab-just-graded-15-ai-models-on-a-buyers-real-work-the-best-one-got-42-447d) — DEV #ai · 28 Dec 2026
 
 ### Community & Tools
 
