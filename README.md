@@ -64,8 +64,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Web2App Subscription Funnel: Guide, Checklist and Prompts](https://dev.to/sshhiivvamm/web2app-subscription-funnel-guide-checklist-and-prompts-45dm) — DEV #flutter · 28 Dec 2026
-- [Your Agent Invented PrimaryActionBtn2 Instead of Using Your Design System](https://dev.to/czarify/your-agent-invented-primaryactionbtn2-instead-of-using-your-design-system-32i) — DEV #dart · 28 Dec 2026
+- [Mobile incidents: shortening the path from detection to recovery](https://dev.to/tksdesign_d/mobile-incidents-shortening-the-path-from-detection-to-recovery-2bjh) — DEV #flutter · 28 Dec 2026
+- [I built an offline game solo with Flutter + Flame: deterministic physics made multiplayer easy](https://dev.to/notifyhub/i-built-an-offline-game-solo-with-flutter-flame-deterministic-physics-made-multiplayer-easy-183k) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Why Android Camera2 NV21 Dumps Look Skewed & Purple-Green: Decoding 512-Byte Hardware RowStride, SliceHeight & MIPI RAW10](https://dev.to/wi8_wi8/why-android-camera2-nv21-dumps-look-skewed-purple-green-decoding-512-byte-hardware-rowstride-4alp) — DEV #android · 28 Dec 2026
-- [How to Listen to a Windows PC Without Bluetooth Using AirPods and an iPhone](https://dev.to/stone_yustone/how-to-listen-to-a-windows-pc-without-bluetooth-using-airpods-and-an-iphone-7m7) — DEV #ios · 28 Dec 2026
+- [Débats célèbres, scorecard #7 : papier toilette — par-dessus ou par-dessous](https://dev.to/debatora/debats-celebres-scorecard-7-papier-toilette-par-dessus-ou-par-dessous-3kae) — DEV #android · 28 Dec 2026
+- [Lusor hands your agent a real phone instead of a simulator](https://dev.to/arhan_khan/lusor-hands-your-agent-a-real-phone-instead-of-a-simulator-1cog) — DEV #mobile · 28 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
 - [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [My first post people. Do let me know what do you think](https://dev.to/amirth24/my-first-post-people-do-let-me-know-what-do-you-think-5dp7) — DEV #agents · 28 Dec 2026
-- [Sculta: Open-Source Parametric 3D Modeling for AI Agents (with a Free Browser Studio)](https://dev.to/fion_z_3a1024c652d0154a21/sculta-open-source-parametric-3d-modeling-for-ai-agents-with-a-free-browser-studio-4e2j) — DEV #ai · 28 Dec 2026
+- [How to Rate-Limit Anonymous Bots Without Blocking Legitimate AI Agents (Zero-Registration OIDC + Ed25519)](https://dev.to/feixuefeixuefu/how-to-rate-limit-anonymous-bots-without-blocking-legitimate-ai-agents-zero-registration-oidc--1b63) — DEV #ai · 28 Dec 2026
+- [AnkaCloud: a self-hosted coding agent that remembers across sandboxes](https://dev.to/arhan_khan/ankacloud-a-self-hosted-coding-agent-that-remembers-across-sandboxes-1f16) — DEV #agents · 28 Dec 2026
 
 ### Community & Tools
 
-- [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/) — Stack Overflow Blog · 25 Dec 2026
+- [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/) — Stack Overflow Blog · 28 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
