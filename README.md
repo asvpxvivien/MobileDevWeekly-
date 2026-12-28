@@ -75,8 +75,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Inside Mixology Atlas: Every Feature We Built Across Web, iOS & Android (in 7 Languages)](https://dev.to/emre_64/inside-mixology-atlas-every-feature-we-built-across-web-ios-android-in-7-languages-36bk) — DEV #mobile · 28 Dec 2026
-- [How to do ppt](https://dev.to/omarcab/how-to-do-ppt-2a10) — DEV #android · 28 Dec 2026
+- [Your Smartphone Is a Swiss Army Knife. Are You Using It?](https://dev.to/atec-systems/your-smartphone-is-a-swiss-army-knife-are-you-using-it-49hn) — DEV #android · 28 Dec 2026
+- [Your landing page has no reviews. Your app store page does.](https://dev.to/idansalman/your-landing-page-has-no-reviews-your-app-store-page-does-lb5) — DEV #mobile · 28 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [The fab door is the final review](https://dev.to/vanigamiqcoder/the-fab-door-is-the-final-review-4d8j) — DEV #ai · 28 Dec 2026
-- [프롬프트를 바꾸고 정말 나아졌는지 확인하는 방법, osFoundry에서 Claude에게 채점을 맡겼을 때](https://dev.to/bbt-ko/peurompeuteureul-baggugo-jeongmal-naajyeossneunji-hwaginhaneun-bangbeob-osfoundryeseo-claudeege-caejeomeul-matgyeosseul-ddae-p35) — DEV #claude · 28 Dec 2026
+- [Claude built me a perfect watch in Blender. Then I took the back off.](https://dev.to/zigvory/claude-built-me-a-perfect-watch-in-blender-then-i-took-the-back-off-1a06) — DEV #ai · 28 Dec 2026
+- [Wie man erkennt, ob ein neuer Prompt den alten wirklich schlägt, mit Claude als Prüfer in osFoundry](https://dev.to/bbt-de/wie-man-erkennt-ob-ein-neuer-prompt-den-alten-wirklich-schlagt-mit-claude-als-prufer-in-osfoundry-315m) — DEV #claude · 28 Dec 2026
 
 ### Community & Tools
 
