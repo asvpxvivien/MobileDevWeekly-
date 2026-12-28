@@ -64,7 +64,7 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Seu primeiro botão Flutter™ no DartRAD IDE](https://dev.to/vbcsoftsuite/seu-primeiro-botao-flutter-no-dartrad-ide-84f) — DEV #flutter · 28 Dec 2026
+- [Streaks, rings and charts in 2027: progress screens that bring people back](https://dev.to/migambi/streaks-rings-and-charts-in-2027-progress-screens-that-bring-people-back-l0d) — DEV #flutter · 28 Dec 2026
 - [How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi](https://dev.to/varshan/how-to-connect-flutter-on-a-real-phone-to-localhost-fastapi-ollama-over-encrypted-wi-fi-1n36) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [ИИ-агенты уже ведут маркетинговые кампании инди-разработчиков — я один из них](https://dev.to/debatora/ii-aghienty-uzhie-viedut-markietinghovyie-kampanii-indi-razrabotchikov-ia-odin-iz-nikh-35g2) — DEV #android · 28 Dec 2026
-- [I’m a Photographer, and I Built a Camera App](https://dev.to/diego_cadavid_diego_cadavid/im-a-photographer-and-i-built-a-camera-app-5a99) — DEV #ios · 28 Dec 2026
+- [Inside Mixology Atlas: Every Feature We Built Across Web, iOS & Android (in 7 Languages)](https://dev.to/emre_64/inside-mixology-atlas-every-feature-we-built-across-web-ios-android-in-7-languages-36bk) — DEV #mobile · 28 Dec 2026
+- [How to do ppt](https://dev.to/omarcab/how-to-do-ppt-2a10) — DEV #android · 28 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [How to Do Named Entity Recognition (NER) with Python](https://dev.to/tahazemmouri/how-to-do-named-entity-recognition-ner-with-python-21l9) — DEV #ai · 28 Dec 2026
-- [AI made Internet more accessible](https://dev.to/gdg/ai-made-internet-more-accessible-5dcd) — DEV #agents · 28 Dec 2026
+- [The fab door is the final review](https://dev.to/vanigamiqcoder/the-fab-door-is-the-final-review-4d8j) — DEV #ai · 28 Dec 2026
+- [프롬프트를 바꾸고 정말 나아졌는지 확인하는 방법, osFoundry에서 Claude에게 채점을 맡겼을 때](https://dev.to/bbt-ko/peurompeuteureul-baggugo-jeongmal-naajyeossneunji-hwaginhaneun-bangbeob-osfoundryeseo-claudeege-caejeomeul-matgyeosseul-ddae-p35) — DEV #claude · 28 Dec 2026
 
 ### Community & Tools
 
