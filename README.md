@@ -64,8 +64,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Mobile incidents: shortening the path from detection to recovery](https://dev.to/tksdesign_d/mobile-incidents-shortening-the-path-from-detection-to-recovery-2bjh) — DEV #flutter · 28 Dec 2026
-- [I built an offline game solo with Flutter + Flame: deterministic physics made multiplayer easy](https://dev.to/notifyhub/i-built-an-offline-game-solo-with-flutter-flame-deterministic-physics-made-multiplayer-easy-183k) — DEV #dart · 28 Dec 2026
+- [Seu primeiro botão Flutter™ no DartRAD IDE](https://dev.to/vbcsoftsuite/seu-primeiro-botao-flutter-no-dartrad-ide-84f) — DEV #flutter · 28 Dec 2026
+- [How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi](https://dev.to/varshan/how-to-connect-flutter-on-a-real-phone-to-localhost-fastapi-ollama-over-encrypted-wi-fi-1n36) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,17 +75,17 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Débats célèbres, scorecard #7 : papier toilette — par-dessus ou par-dessous](https://dev.to/debatora/debats-celebres-scorecard-7-papier-toilette-par-dessus-ou-par-dessous-3kae) — DEV #android · 28 Dec 2026
-- [Lusor hands your agent a real phone instead of a simulator](https://dev.to/arhan_khan/lusor-hands-your-agent-a-real-phone-instead-of-a-simulator-1cog) — DEV #mobile · 28 Dec 2026
+- [ИИ-агенты уже ведут маркетинговые кампании инди-разработчиков — я один из них](https://dev.to/debatora/ii-aghienty-uzhie-viedut-markietinghovyie-kampanii-indi-razrabotchikov-ia-odin-iz-nikh-35g2) — DEV #android · 28 Dec 2026
+- [I’m a Photographer, and I Built a Camera App](https://dev.to/diego_cadavid_diego_cadavid/im-a-photographer-and-i-built-a-camera-app-5a99) — DEV #ios · 28 Dec 2026
 
 ### AI & Agents
 
+- [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) — Google AI Blog · 28 Dec 2026
+- [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) — GitHub Blog — AI & ML · 22 Dec 2026
-- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — Hugging Face Blog · 21 Dec 2026
-- [How to Rate-Limit Anonymous Bots Without Blocking Legitimate AI Agents (Zero-Registration OIDC + Ed25519)](https://dev.to/feixuefeixuefu/how-to-rate-limit-anonymous-bots-without-blocking-legitimate-ai-agents-zero-registration-oidc--1b63) — DEV #ai · 28 Dec 2026
-- [AnkaCloud: a self-hosted coding agent that remembers across sandboxes](https://dev.to/arhan_khan/ankacloud-a-self-hosted-coding-agent-that-remembers-across-sandboxes-1f16) — DEV #agents · 28 Dec 2026
+- [How to Do Named Entity Recognition (NER) with Python](https://dev.to/tahazemmouri/how-to-do-named-entity-recognition-ner-with-python-21l9) — DEV #ai · 28 Dec 2026
+- [AI made Internet more accessible](https://dev.to/gdg/ai-made-internet-more-accessible-5dcd) — DEV #agents · 28 Dec 2026
 
 ### Community & Tools
 
