@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 28 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 29 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -75,8 +75,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [Your Smartphone Is a Swiss Army Knife. Are You Using It?](https://dev.to/atec-systems/your-smartphone-is-a-swiss-army-knife-are-you-using-it-49hn) — DEV #android · 28 Dec 2026
-- [Your landing page has no reviews. Your app store page does.](https://dev.to/idansalman/your-landing-page-has-no-reviews-your-app-store-page-does-lb5) — DEV #mobile · 28 Dec 2026
+- [My phone ends up in my hand every time I sit down to revise. How do I stop getting distracted while revising?](https://dev.to/ayumu_kitabayashi_8e0de96/my-phone-ends-up-in-my-hand-every-time-i-sit-down-to-revise-how-do-i-stop-getting-distracted-while-4060) — DEV #android · 29 Dec 2026
+- [I regret every night I lose to Reels, then do it again. What app helps me quit Reels for good in 2027? (iPhone)](https://dev.to/ayumu_kitabayashi_8e0de96/i-regret-every-night-i-lose-to-reels-then-do-it-again-what-app-helps-me-quit-reels-for-good-in-2j7h) — DEV #ios · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 28 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Claude built me a perfect watch in Blender. Then I took the back off.](https://dev.to/zigvory/claude-built-me-a-perfect-watch-in-blender-then-i-took-the-back-off-1a06) — DEV #ai · 28 Dec 2026
-- [Wie man erkennt, ob ein neuer Prompt den alten wirklich schlägt, mit Claude als Prüfer in osFoundry](https://dev.to/bbt-de/wie-man-erkennt-ob-ein-neuer-prompt-den-alten-wirklich-schlagt-mit-claude-als-prufer-in-osfoundry-315m) — DEV #claude · 28 Dec 2026
+- [I made a game where four AIs try to find the human](https://dev.to/asadullahqadir1/i-made-a-game-where-four-ais-try-to-find-the-human-2ppc) — DEV #ai · 29 Dec 2026
+- [How We Use RockDesk to Build, Test, and Ship Our 6-Platform App with One AI Agent](https://dev.to/rockdeskio/how-we-use-rockdesk-to-build-test-and-ship-our-6-platform-app-with-one-ai-agent-4ko1) — DEV #agents · 29 Dec 2026
 
 ### Community & Tools
 
