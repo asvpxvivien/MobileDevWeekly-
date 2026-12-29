@@ -64,8 +64,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter vs React Native for Building Cross-Platform Mobile Apps](https://dev.to/clickmasterssoftware/flutter-vs-react-native-for-building-cross-platform-mobile-apps-20o0) — DEV #flutter · 29 Dec 2026
-- [Seu primeiro botão Flutter™ no DartRAD IDE](https://dev.to/vbcsoftsuite/seu-primeiro-botao-flutter-no-dartrad-ide-84f) — DEV #dart · 28 Dec 2026
+- [Circle: our launch video](https://dev.to/rn23thakur/circle-our-launch-video-1haf) — DEV #flutter · 29 Dec 2026
+- [Freehand Shape Recognition in Flutter: How Dart Detects a Hand-Drawn Triangle](https://dev.to/modulardevtools/freehand-shape-recognition-in-flutter-how-dart-detects-a-hand-drawn-triangle-2j6d) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [How to Pause, Resume and Schedule Video Downloads on Android Without Losing Progress](https://dev.to/malik_hafeez_1c75f8f2f5e2/how-to-pause-resume-and-schedule-video-downloads-on-android-without-losing-progress-2342) — DEV #android · 29 Dec 2026
-- [Why iOS HEIC Uploads Break Web Forms (And How to Fix It)](https://dev.to/clairebeaumont/why-ios-heic-uploads-break-web-forms-and-how-to-fix-it-4621) — DEV #ios · 29 Dec 2026
+- [scanner code koko](https://dev.to/zzii/scanner-code-koko-fnf) — DEV #android · 29 Dec 2026
+- [Reward Apps Are an Attribution Problem: A Developer's Guide to Tracking, Terms, and Tiny Payouts](https://dev.to/freetoolsguides/reward-apps-are-an-attribution-problem-a-developers-guide-to-tracking-terms-and-tiny-payouts-dok) — DEV #mobile · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [From 'Time to declaude' to 29 projects: what the No-Claude license wave shows](https://dev.to/perrylink/from-time-to-declaude-to-29-projects-what-the-no-claude-license-wave-shows-19ae) — DEV #ai · 29 Dec 2026
-- [Tu AGENTS.md es una sugerencia, no un contrato: cómo construir un harness de verificación con hooks PreToolUse, PostToolUse y Stop](https://dev.to/miguelbc7/tu-agentsmd-es-una-sugerencia-no-un-contrato-como-construir-un-harness-de-verificacion-con-hooks-3dgd) — DEV #agents · 29 Dec 2026
+- [Does temporary access for your AI agent have an end date?](https://dev.to/rick_leffke_6541e28129e2a/does-temporary-access-for-your-ai-agent-have-an-end-date-3fbf) — DEV #agents · 29 Dec 2026
+- [White-Box KL Distillation of a 35B Qwen4 Teacher into a 9B Multimodal GGUF for 8 GB GPUs](https://dev.to/ondej_imek/white-box-kl-distillation-of-a-35b-qwen4-teacher-into-a-9b-multimodal-gguf-for-8-gb-gpus-3j7o) — DEV #ai · 29 Dec 2026
 
 ### Community & Tools
 
-- [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/) — Stack Overflow Blog · 29 Dec 2026
+- [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) — Stack Overflow Blog · 29 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
