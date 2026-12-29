@@ -64,7 +64,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Streaks, rings and charts in 2027: progress screens that bring people back](https://dev.to/migambi/streaks-rings-and-charts-in-2027-progress-screens-that-bring-people-back-l0d) — DEV #flutter · 28 Dec 2026
+- [Flutter Pagination and Infinite Scroll](https://dev.to/uzairxdev/flutter-pagination-and-infinite-scroll-1gk2) — DEV #flutter · 29 Dec 2026
 - [How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi](https://dev.to/varshan/how-to-connect-flutter-on-a-real-phone-to-localhost-fastapi-ollama-over-encrypted-wi-fi-1n36) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [My phone ends up in my hand every time I sit down to revise. How do I stop getting distracted while revising?](https://dev.to/ayumu_kitabayashi_8e0de96/my-phone-ends-up-in-my-hand-every-time-i-sit-down-to-revise-how-do-i-stop-getting-distracted-while-4060) — DEV #android · 29 Dec 2026
-- [I regret every night I lose to Reels, then do it again. What app helps me quit Reels for good in 2027? (iPhone)](https://dev.to/ayumu_kitabayashi_8e0de96/i-regret-every-night-i-lose-to-reels-then-do-it-again-what-app-helps-me-quit-reels-for-good-in-2j7h) — DEV #ios · 29 Dec 2026
+- [Play Store Error 403? Check Which Google Account Is Asking](https://dev.to/danielsilvaapkvast/play-store-error-403-check-which-google-account-is-asking-2jge) — DEV #android · 29 Dec 2026
+- [What Is a Virtual Phone Number? Second Lines and Short-Term SMS Numbers](https://dev.to/big16dev2/what-is-a-virtual-phone-number-second-lines-and-short-term-sms-numbers-4jbi) — DEV #mobile · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [I made a game where four AIs try to find the human](https://dev.to/asadullahqadir1/i-made-a-game-where-four-ais-try-to-find-the-human-2ppc) — DEV #ai · 29 Dec 2026
-- [How We Use RockDesk to Build, Test, and Ship Our 6-Platform App with One AI Agent](https://dev.to/rockdeskio/how-we-use-rockdesk-to-build-test-and-ship-our-6-platform-app-with-one-ai-agent-4ko1) — DEV #agents · 29 Dec 2026
+- [The agent leaves the factory floor](https://dev.to/vanigamiqcoder/the-agent-leaves-the-factory-floor-237c) — DEV #agents · 29 Dec 2026
+- [Free Microsoft AI credential + $100 of Azure credit: a student's no-nonsense guide](https://dev.to/xialiacheng/free-microsoft-ai-credential-100-of-azure-credit-a-students-no-nonsense-guide-128j) — DEV #ai · 29 Dec 2026
 
 ### Community & Tools
 
