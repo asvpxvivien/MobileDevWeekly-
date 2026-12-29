@@ -64,7 +64,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Searching a phone by meaning, offline: 384 numbers per file and the "hub" problem](https://dev.to/vxapps/searching-a-phone-by-meaning-offline-384-numbers-per-file-and-the-hub-problem-1b72) — DEV #flutter · 29 Dec 2026
+- [Kotlin Multiplatform vs Flutter vs React Native in 2026: an honest comparison](https://dev.to/team-spotube/kotlin-multiplatform-vs-flutter-vs-react-native-in-2026-an-honest-comparison-4eea) — DEV #flutter · 29 Dec 2026
 - [Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache](https://dev.to/mactifosi/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it-was-flutters-own-cache-5214) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [The React Native release errors that cost the most time, and what each one means](https://dev.to/spark_yt_esports/the-react-native-release-errors-that-cost-the-most-time-and-what-each-one-means-549o) — DEV #android · 29 Dec 2026
-- [Acknowledged doesn’t mean resolved: a small UI state bug](https://dev.to/devmedic23/acknowledged-doesnt-mean-resolved-a-small-ui-state-bug-1f9g) — DEV #ios · 29 Dec 2026
+- [App Store age rating: two new declarations due January 12, 2027](https://dev.to/orbitkit/app-store-age-rating-two-new-declarations-due-january-12-2027-20jm) — DEV #ios · 29 Dec 2026
+- [How I Rebuilt a Telegram Client on Kotlin Multiplatform in 30 Days (TDLib C++ JNI, Steganography & Bugs)](https://dev.to/vdggrtf/how-i-rebuilt-a-telegram-client-on-kotlin-multiplatform-in-30-days-tdlib-c-jni-steganography--4g56) — DEV #android · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Google Doubled Gemini 4 API Prices: What It Means for Your Token Spend](https://dev.to/the3ammarketer/google-doubled-gemini-4-api-prices-what-it-means-for-your-token-spend-25a2) — DEV #ai · 29 Dec 2026
-- [autogen cost control: iteration caps, budget caps, kill switch](https://dev.to/loopguard/autogen-cost-control-iteration-caps-budget-caps-kill-switch-1dcd) — DEV #agents · 29 Dec 2026
+- [When Government Uses AI, Accountability Must Remain Human](https://dev.to/zakalzaim/when-government-uses-ai-accountability-must-remain-human-32d2) — DEV #ai · 29 Dec 2026
+- [The Brief Can Travel, the Map Stays Home](https://dev.to/dongbumlee/the-brief-can-travel-the-map-stays-home-4ka7) — DEV #agents · 29 Dec 2026
 
 ### Community & Tools
 
