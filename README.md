@@ -64,7 +64,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Custom Search JSON API ends 1 January 2027: move now](https://dev.to/israr-kundi/custom-search-json-api-ends-1-january-2027-move-now-2ah2) — DEV #flutter · 29 Dec 2026
+- [Shipping an APK next to your Play Store closed test: two signing keys, two problems](https://dev.to/hiren_hj12/shipping-an-apk-next-to-your-play-store-closed-test-two-signing-keys-two-problems-4ipb) — DEV #flutter · 29 Dec 2026
 - [Figma to Flutter: what to settle before writing code](https://dev.to/liaquat_ali/figma-to-flutter-what-to-settle-before-writing-code-3j18) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [What actually goes over the wire when my Android SMS forwarder posts to Slack, Discord, or your webhook](https://dev.to/relayon_dev/what-actually-goes-over-the-wire-when-my-android-sms-forwarder-posts-to-slack-discord-or-your-1i4c) — DEV #android · 29 Dec 2026
-- [Six tasks a day: building a to-do app that refuses to grow](https://dev.to/onesolvestudio/six-tasks-a-day-building-a-to-do-app-that-refuses-to-grow-3li6) — DEV #ios · 29 Dec 2026
+- [eCurrency wallet: check the iOS app and Chrome extension IDs](https://dev.to/strongthium/ecurrency-wallet-check-the-ios-app-and-chrome-extension-ids-24g) — DEV #android · 29 Dec 2026
+- [Kotlin on iOS, patched over the air: what a KMP hotfix can change on an iPhone](https://dev.to/kiranbjm/kotlin-on-ios-patched-over-the-air-what-a-kmp-hotfix-can-change-on-an-iphone-98l) — DEV #ios · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [I Sent 30 Extractions Through 5 JSON-Schema Strategies: 87/90 Were Valid, but Up to 12 Valid Outputs Were Still Wrong](https://dev.to/crzy_undefinedundefined/i-sent-30-extractions-through-5-json-schema-strategies-8790-were-valid-but-up-to-12-valid-39ai) — DEV #agents · 29 Dec 2026
-- [I Run a Nail Salon, Five Mobile Games, and a Bounty Desk With One AI Agent — Here's the Exact Setup](https://dev.to/lovelife7818cyber/i-run-a-nail-salon-five-mobile-games-and-a-bounty-desk-with-one-ai-agent-heres-the-exact-setup-273g) — DEV #ai · 29 Dec 2026
+- [How to connect Open WebUI to LLM APIs using Docker](https://dev.to/altrouter/how-to-connect-open-webui-to-llm-apis-using-docker-1nak) — DEV #ai · 29 Dec 2026
+- [How to keep Claude Code running on Windows with the lid closed](https://dev.to/closedlid/how-to-keep-claude-code-running-on-windows-with-the-lid-closed-acn) — DEV #claude · 29 Dec 2026
 
 ### Community & Tools
 
