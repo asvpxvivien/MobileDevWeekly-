@@ -64,28 +64,28 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Circle: our launch video](https://dev.to/rn23thakur/circle-our-launch-video-1haf) — DEV #flutter · 29 Dec 2026
-- [Freehand Shape Recognition in Flutter: How Dart Detects a Hand-Drawn Triangle](https://dev.to/modulardevtools/freehand-shape-recognition-in-flutter-how-dart-detects-a-hand-drawn-triangle-2j6d) — DEV #dart · 29 Dec 2026
+- [Is Generative UI a solution in search of a problem?](https://dev.to/sgardoll/is-generative-ui-a-solution-in-search-of-a-problem-4clb) — DEV #flutter · 29 Dec 2026
+- [Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache](https://dev.to/mactifosi/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it-was-flutters-own-cache-5214) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
 ### Mobile (Android & iOS)
 
+- [Securing Android's network connections for the quantum era](https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era) — Android Developers Blog · 29 Dec 2026
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [scanner code koko](https://dev.to/zzii/scanner-code-koko-fnf) — DEV #android · 29 Dec 2026
-- [Reward Apps Are an Attribution Problem: A Developer's Guide to Tracking, Terms, and Tiny Payouts](https://dev.to/freetoolsguides/reward-apps-are-an-attribution-problem-a-developers-guide-to-tracking-terms-and-tiny-payouts-dok) — DEV #mobile · 29 Dec 2026
+- [Makinggg a codeee abouttt Anoo](https://dev.to/aleaksali/makinggg-a-codeee-abouttt-anoo-16kl) — DEV #android · 29 Dec 2026
+- [Making phone camera hand tracking feel good](https://dev.to/tanjim_rahman/making-phone-camera-hand-tracking-feel-good-522j) — DEV #mobile · 29 Dec 2026
 
 ### AI & Agents
 
+- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) — GitHub Blog — AI & ML · 29 Dec 2026
 - [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) — Google AI Blog · 28 Dec 2026
-- [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Does temporary access for your AI agent have an end date?](https://dev.to/rick_leffke_6541e28129e2a/does-temporary-access-for-your-ai-agent-have-an-end-date-3fbf) — DEV #agents · 29 Dec 2026
-- [White-Box KL Distillation of a 35B Qwen4 Teacher into a 9B Multimodal GGUF for 8 GB GPUs](https://dev.to/ondej_imek/white-box-kl-distillation-of-a-35b-qwen4-teacher-into-a-9b-multimodal-gguf-for-8-gb-gpus-3j7o) — DEV #ai · 29 Dec 2026
+- [I switched my local coding agent to Basalt. A 35k-token prompt went from 64 seconds to 7.](https://dev.to/jchilcher/i-switched-my-local-coding-agent-to-basalt-a-35k-token-prompt-went-from-64-seconds-to-7-cj2) — DEV #ai · 29 Dec 2026
+- [Code, a Workflow Builder, or an Agent Framework: Compare One Automation](https://dev.to/ethanzhou/code-a-workflow-builder-or-an-agent-framework-compare-one-automation-4j1k) — DEV #agents · 29 Dec 2026
 
 ### Community & Tools
 
