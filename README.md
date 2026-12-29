@@ -64,7 +64,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [A Second Thread Rarely Fixes Flutter Lag](https://dev.to/tl77/a-second-thread-rarely-fixes-flutter-lag-41ep) — DEV #flutter · 29 Dec 2026
+- [Searching a phone by meaning, offline: 384 numbers per file and the "hub" problem](https://dev.to/vxapps/searching-a-phone-by-meaning-offline-384-numbers-per-file-and-the-hub-problem-1b72) — DEV #flutter · 29 Dec 2026
 - [Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache](https://dev.to/mactifosi/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it-was-flutters-own-cache-5214) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Prottttt](https://dev.to/aleaksali/prottttt-1cf7) — DEV #mobile · 29 Dec 2026
-- [Building a Direct App Store on Cloudflare Pages + Workers with NOWPayments IPN](https://dev.to/wsvolidyrgxz/building-a-direct-app-store-on-cloudflare-pages-workers-with-nowpayments-ipn-2cgc) — DEV #android · 29 Dec 2026
+- [The React Native release errors that cost the most time, and what each one means](https://dev.to/spark_yt_esports/the-react-native-release-errors-that-cost-the-most-time-and-what-each-one-means-549o) — DEV #android · 29 Dec 2026
+- [Acknowledged doesn’t mean resolved: a small UI state bug](https://dev.to/devmedic23/acknowledged-doesnt-mean-resolved-a-small-ui-state-bug-1f9g) — DEV #ios · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [5 rules that stop an AI agent team from making up numbers](https://dev.to/samyak_vaghela_ff0e1e6dd8/5-rules-that-stop-an-ai-agent-team-from-making-up-numbers-4e69) — DEV #agents · 29 Dec 2026
-- [2027: AI vs. AEC — How Agentic BIM Scripts, Scan-to-BIM & 15-Point QA Are Reshaping Engineering Workflows](https://dev.to/archionixglobal/2027-ai-vs-aec-how-agentic-bim-scripts-scan-to-bim-15-point-qa-are-reshaping-engineering-1eeg) — DEV #ai · 29 Dec 2026
+- [Google Doubled Gemini 4 API Prices: What It Means for Your Token Spend](https://dev.to/the3ammarketer/google-doubled-gemini-4-api-prices-what-it-means-for-your-token-spend-25a2) — DEV #ai · 29 Dec 2026
+- [autogen cost control: iteration caps, budget caps, kill switch](https://dev.to/loopguard/autogen-cost-control-iteration-caps-budget-caps-kill-switch-1dcd) — DEV #agents · 29 Dec 2026
 
 ### Community & Tools
 
