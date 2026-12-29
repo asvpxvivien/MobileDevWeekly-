@@ -64,7 +64,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [How to Build Flutter Apps in 2027: My Full Setup](https://dev.to/grow/how-to-build-flutter-apps-in-2027-my-full-setup-2nd1) — DEV #flutter · 29 Dec 2026
+- [Flutter vs React Native for Building Cross-Platform Mobile Apps](https://dev.to/clickmasterssoftware/flutter-vs-react-native-for-building-cross-platform-mobile-apps-20o0) — DEV #flutter · 29 Dec 2026
 - [Seu primeiro botão Flutter™ no DartRAD IDE](https://dev.to/vbcsoftsuite/seu-primeiro-botao-flutter-no-dartrad-ide-84f) — DEV #dart · 28 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
 - [Meet the developers shaping the next wave of Android XR apps](https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026) — Android Developers Blog · 17 Dec 2026
-- [I built a Flutter app that turns a solar forecast into a washing machine timer](https://dev.to/gala_apps/i-built-a-flutter-app-that-turns-a-solar-forecast-into-a-washing-machine-timer-28lh) — DEV #mobile · 29 Dec 2026
-- [Two RealityKit ARViews in SwiftUI drop lighting: engineering notes from building a 60-lift 3D exercise guide](https://dev.to/_8f5abeda89bd0a842a1d0/two-realitykit-arviews-in-swiftui-drop-lighting-engineering-notes-from-building-a-60-lift-3d-n0h) — DEV #ios · 29 Dec 2026
+- [How to Pause, Resume and Schedule Video Downloads on Android Without Losing Progress](https://dev.to/malik_hafeez_1c75f8f2f5e2/how-to-pause-resume-and-schedule-video-downloads-on-android-without-losing-progress-2342) — DEV #android · 29 Dec 2026
+- [Why iOS HEIC Uploads Break Web Forms (And How to Fix It)](https://dev.to/clairebeaumont/why-ios-heic-uploads-break-web-forms-and-how-to-fix-it-4621) — DEV #ios · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/) — GitHub Blog — AI & ML · 28 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [K8s Batch GPU Scheduling: Kueue, DRA Dynamic Allocation & Topology Awareness](https://dev.to/ifnodoraemon/k8s-batch-gpu-scheduling-kueue-dra-dynamic-allocation-topology-awareness-16cm) — DEV #ai · 29 Dec 2026
-- [CLI Coding Agents & Local Governed Agent OS: Plan/Execute FSMs, Atomic Patching, and Bubblewrap Sandboxes](https://dev.to/ifnodoraemon/cli-coding-agents-local-governed-agent-os-planexecute-fsms-atomic-patching-and-bubblewrap-345o) — DEV #agents · 29 Dec 2026
+- [From 'Time to declaude' to 29 projects: what the No-Claude license wave shows](https://dev.to/perrylink/from-time-to-declaude-to-29-projects-what-the-no-claude-license-wave-shows-19ae) — DEV #ai · 29 Dec 2026
+- [Tu AGENTS.md es una sugerencia, no un contrato: cómo construir un harness de verificación con hooks PreToolUse, PostToolUse y Stop](https://dev.to/miguelbc7/tu-agentsmd-es-una-sugerencia-no-un-contrato-como-construir-un-harness-de-verificacion-con-hooks-3dgd) — DEV #agents · 29 Dec 2026
 
 ### Community & Tools
 
