@@ -64,7 +64,7 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Is Generative UI a solution in search of a problem?](https://dev.to/sgardoll/is-generative-ui-a-solution-in-search-of-a-problem-4clb) — DEV #flutter · 29 Dec 2026
+- [A Second Thread Rarely Fixes Flutter Lag](https://dev.to/tl77/a-second-thread-rarely-fixes-flutter-lag-41ep) — DEV #flutter · 29 Dec 2026
 - [Our Flutter app's first Android build used 10 GB. Only 1.3 GB of it was Flutter's own cache](https://dev.to/mactifosi/our-flutter-apps-first-android-build-used-10-gb-only-13-gb-of-it-was-flutters-own-cache-5214) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,17 +75,17 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Makinggg a codeee abouttt Anoo](https://dev.to/aleaksali/makinggg-a-codeee-abouttt-anoo-16kl) — DEV #android · 29 Dec 2026
-- [Making phone camera hand tracking feel good](https://dev.to/tanjim_rahman/making-phone-camera-hand-tracking-feel-good-522j) — DEV #mobile · 29 Dec 2026
+- [Prottttt](https://dev.to/aleaksali/prottttt-1cf7) — DEV #mobile · 29 Dec 2026
+- [Building a Direct App Store on Cloudflare Pages + Workers with NOWPayments IPN](https://dev.to/wsvolidyrgxz/building-a-direct-app-store-on-cloudflare-pages-workers-with-nowpayments-ipn-2cgc) — DEV #android · 29 Dec 2026
 
 ### AI & Agents
 
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) — GitHub Blog — AI & ML · 29 Dec 2026
-- [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) — Google AI Blog · 28 Dec 2026
+- [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [I switched my local coding agent to Basalt. A 35k-token prompt went from 64 seconds to 7.](https://dev.to/jchilcher/i-switched-my-local-coding-agent-to-basalt-a-35k-token-prompt-went-from-64-seconds-to-7-cj2) — DEV #ai · 29 Dec 2026
-- [Code, a Workflow Builder, or an Agent Framework: Compare One Automation](https://dev.to/ethanzhou/code-a-workflow-builder-or-an-agent-framework-compare-one-automation-4j1k) — DEV #agents · 29 Dec 2026
+- [5 rules that stop an AI agent team from making up numbers](https://dev.to/samyak_vaghela_ff0e1e6dd8/5-rules-that-stop-an-ai-agent-team-from-making-up-numbers-4e69) — DEV #agents · 29 Dec 2026
+- [2027: AI vs. AEC — How Agentic BIM Scripts, Scan-to-BIM & 15-Point QA Are Reshaping Engineering Workflows](https://dev.to/archionixglobal/2027-ai-vs-aec-how-agentic-bim-scripts-scan-to-bim-15-point-qa-are-reshaping-engineering-1eeg) — DEV #ai · 29 Dec 2026
 
 ### Community & Tools
 
