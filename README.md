@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 29 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 30 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -75,8 +75,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [App Store age rating: two new declarations due January 12, 2027](https://dev.to/orbitkit/app-store-age-rating-two-new-declarations-due-january-12-2027-20jm) — DEV #ios · 29 Dec 2026
-- [How I Rebuilt a Telegram Client on Kotlin Multiplatform in 30 Days (TDLib C++ JNI, Steganography & Bugs)](https://dev.to/vdggrtf/how-i-rebuilt-a-telegram-client-on-kotlin-multiplatform-in-30-days-tdlib-c-jni-steganography--4g56) — DEV #android · 29 Dec 2026
+- [Android Studio – Introduction and How to Use It](https://dev.to/jonemax/android-studio-introduction-and-how-to-use-it-24cf) — DEV #android · 30 Dec 2026
+- [ESign accepted my P12. What have I actually tested?](https://dev.to/ds0515/esign-accepted-my-p12-what-have-i-actually-tested-3k7j) — DEV #ios · 29 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 29 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [When Government Uses AI, Accountability Must Remain Human](https://dev.to/zakalzaim/when-government-uses-ai-accountability-must-remain-human-32d2) — DEV #ai · 29 Dec 2026
-- [The Brief Can Travel, the Map Stays Home](https://dev.to/dongbumlee/the-brief-can-travel-the-map-stays-home-4ka7) — DEV #agents · 29 Dec 2026
+- [Jobs that succeed but write nothing](https://dev.to/ikkun1222/jobs-that-succeed-but-write-nothing-4cob) — DEV #agents · 30 Dec 2026
+- [The fastest inference just moved into the building](https://dev.to/vanigamiqcoder/the-fastest-inference-just-moved-into-the-building-4h65) — DEV #ai · 30 Dec 2026
 
 ### Community & Tools
 
