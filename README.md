@@ -75,17 +75,17 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [The login failure we only saw because one user wrote a review](https://dev.to/inkandchoice/the-login-failure-we-only-saw-because-one-user-wrote-a-review-30nn) — DEV #android · 30 Dec 2026
-- [TinyASR: Telegram's 30-38 MiB speech model moves to Apache 2.0](https://dev.to/arhan_khan/tinyasr-telegrams-30-38-mib-speech-model-moves-to-apache-20-g6j) — DEV #mobile · 30 Dec 2026
+- [Watching App Reviews for Compliance Signals in Fintech and Health Apps](https://dev.to/nom_code/watching-app-reviews-for-compliance-signals-in-fintech-and-health-apps-3bn) — DEV #ios · 30 Dec 2026
+- [Automate App Store & Google Play Screenshots in 80 Languages (Including April 2027 iPhone Duo & RTL) From One CLI](https://dev.to/snapapp/automate-app-store-google-play-screenshots-in-80-languages-including-april-2027-iphone-duo--1953) — DEV #android · 30 Dec 2026
 
 ### AI & Agents
 
-- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) — GitHub Blog — AI & ML · 29 Dec 2026
+- [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [How myai Brain treats knowledge that has gone old](https://dev.to/myai_run/how-myai-brain-treats-knowledge-that-has-gone-old-ha) — DEV #ai · 30 Dec 2026
-- [Can AI Assistants Find a Good Route Without a Car?](https://dev.to/agentobserver/can-ai-assistants-find-a-good-route-without-a-car-2cn6) — DEV #agents · 30 Dec 2026
+- [Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉](https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3) — DEV #ai · 30 Dec 2026
+- [Teaching a Coding Agent to Check Company Policies Before Changing Code](https://dev.to/nnennandukwe/teaching-a-coding-agent-to-check-company-policies-before-changing-code-116n) — DEV #agents · 30 Dec 2026
 
 ### Community & Tools
 
