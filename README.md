@@ -64,8 +64,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Running Flutter background tasks without booting a Dart engine (and the iOS UIScene crash we fixed)](https://dev.to/brewkits/running-flutter-background-tasks-without-booting-a-dart-engine-and-the-ios-uiscene-crash-we-fixed-38i) — DEV #flutter · 30 Dec 2026
-- [A Second Thread Rarely Fixes Flutter Lag](https://dev.to/tl77/a-second-thread-rarely-fixes-flutter-lag-41ep) — DEV #dart · 29 Dec 2026
+- [Duration.inDays silently loses a day at DST in Dart: a repro and a one-line fix](https://dev.to/ricco020/durationindays-silently-loses-a-day-at-dst-in-dart-a-repro-and-a-one-line-fix-4kob) — DEV #flutter · 30 Dec 2026
+- [Your AI Agent Is Building Flutter Screens Blindfolded](https://dev.to/obadev/your-ai-agent-is-building-flutter-screens-blindfolded-m5e) — DEV #dart · 30 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [How to redact a PDF properly, and why black boxes don't work](https://dev.to/hemanshu_warrier/how-to-redact-a-pdf-properly-and-why-black-boxes-dont-work-13k) — DEV #android · 30 Dec 2026
-- [How to Convert HEIC to JPG on iPhone Without Losing P3](https://dev.to/clairebeaumont/how-to-convert-heic-to-jpg-on-iphone-without-losing-p3-344m) — DEV #ios · 30 Dec 2026
+- [The login failure we only saw because one user wrote a review](https://dev.to/inkandchoice/the-login-failure-we-only-saw-because-one-user-wrote-a-review-30nn) — DEV #android · 30 Dec 2026
+- [TinyASR: Telegram's 30-38 MiB speech model moves to Apache 2.0](https://dev.to/arhan_khan/tinyasr-telegrams-30-38-mib-speech-model-moves-to-apache-20-g6j) — DEV #mobile · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [$50 of free API credit, and how to claim it in under a minute](https://dev.to/equity_edge/50-of-free-api-credit-and-how-to-claim-it-in-under-a-minute-1gnn) — DEV #claude · 30 Dec 2026
-- [Claude Quick Write: dictating at your cursor in any app](https://dev.to/forumearning/claude-quick-write-dictating-at-your-cursor-in-any-app-1mp0) — DEV #ai · 30 Dec 2026
+- [How myai Brain treats knowledge that has gone old](https://dev.to/myai_run/how-myai-brain-treats-knowledge-that-has-gone-old-ha) — DEV #ai · 30 Dec 2026
+- [Can AI Assistants Find a Good Route Without a Car?](https://dev.to/agentobserver/can-ai-assistants-find-a-good-route-without-a-car-2cn6) — DEV #agents · 30 Dec 2026
 
 ### Community & Tools
 
-- [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/) — Stack Overflow Blog · 29 Dec 2026
+- [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/) — Stack Overflow Blog · 30 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
