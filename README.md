@@ -64,8 +64,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [A home screen water counter in Flutter with home_widget](https://dev.to/ricco020/a-home-screen-water-counter-in-flutter-with-homewidget-fna) — DEV #flutter · 30 Dec 2026
-- [My guitar tuner read D3 as D2: keep the first NSDF peak, not the highest](https://dev.to/ricco020/my-guitar-tuner-read-d3-as-d2-keep-the-first-nsdf-peak-not-the-highest-4dd) — DEV #dart · 29 Dec 2026
+- [Running Flutter background tasks without booting a Dart engine (and the iOS UIScene crash we fixed)](https://dev.to/brewkits/running-flutter-background-tasks-without-booting-a-dart-engine-and-the-ios-uiscene-crash-we-fixed-38i) — DEV #flutter · 30 Dec 2026
+- [A Second Thread Rarely Fixes Flutter Lag](https://dev.to/tl77/a-second-thread-rarely-fixes-flutter-lag-41ep) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Top 5 Questions to Settle Before Mobile Application Development Starts](https://dev.to/mpiricsoftware/top-5-questions-to-settle-before-mobile-application-development-starts-1k48) — DEV #mobile · 30 Dec 2026
-- [Mobile App Development Cost in India: A Practical 2026 Guide](https://dev.to/infilon/mobile-app-development-cost-in-india-a-practical-2026-guide-1713) — DEV #android · 30 Dec 2026
+- [How to redact a PDF properly, and why black boxes don't work](https://dev.to/hemanshu_warrier/how-to-redact-a-pdf-properly-and-why-black-boxes-dont-work-13k) — DEV #android · 30 Dec 2026
+- [How to Convert HEIC to JPG on iPhone Without Losing P3](https://dev.to/clairebeaumont/how-to-convert-heic-to-jpg-on-iphone-without-losing-p3-344m) — DEV #ios · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Nano Banana 3 vs Nano Banana 2.1 API benchmark: 39 logged runs](https://dev.to/apikoapp/nano-banana-3-vs-nano-banana-21-api-benchmark-39-logged-runs-1g3k) — DEV #ai · 30 Dec 2026
-- [Claude Desktop's Umber Finch: 153-Query Ceiling vs 26 Live Checks, Version Removals & 3 Debunked Claims](https://dev.to/huang_stephen/claude-desktops-umber-finch-153-query-ceiling-vs-26-live-checks-version-removals-3-debunked-2lji) — DEV #claude · 30 Dec 2026
+- [$50 of free API credit, and how to claim it in under a minute](https://dev.to/equity_edge/50-of-free-api-credit-and-how-to-claim-it-in-under-a-minute-1gnn) — DEV #claude · 30 Dec 2026
+- [Claude Quick Write: dictating at your cursor in any app](https://dev.to/forumearning/claude-quick-write-dictating-at-your-cursor-in-any-app-1mp0) — DEV #ai · 30 Dec 2026
 
 ### Community & Tools
 
