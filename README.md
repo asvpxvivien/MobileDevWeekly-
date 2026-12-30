@@ -64,7 +64,7 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter permission_handler Guide](https://dev.to/uzairxdev/flutter-permissionhandler-guide-36mi) — DEV #flutter · 30 Dec 2026
+- [AI made your first app. Now clean it like a real product](https://dev.to/iexpertapp/ai-made-your-first-app-now-clean-it-like-a-real-product-4nma) — DEV #flutter · 30 Dec 2026
 - [Moved to hive_ce and a box won't open? You may be running two copies of Hive](https://dev.to/stacklyn_labs/moved-to-hivece-and-a-box-wont-open-you-may-be-running-two-copies-of-hive-326d) — DEV #dart · 29 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Trace One Journey: Bounding a System Trace to a Single Android Screen](https://dev.to/sivavishnu_r_1ee8971ed42d/trace-one-journey-bounding-a-system-trace-to-a-single-android-screen-59il) — DEV #android · 30 Dec 2026
-- [Unifying iCloud, Google, and Microsoft Calendars With Hourly Weather and Side-by-Side Columns on iPhone, iPad, and Mac](https://dev.to/mincho_milev_c7753077d5af/unifying-icloud-google-and-microsoft-calendars-with-hourly-weather-and-side-by-side-columns-on-4oj1) — DEV #ios · 30 Dec 2026
+- [RSI for beginners: what the number actually tells you (and what it doesn't)](https://dev.to/zarparwazlabs20/rsi-for-beginners-what-the-number-actually-tells-you-and-what-it-doesnt-4ffp) — DEV #android · 30 Dec 2026
+- [Fixing the Cold-Start Paywall Flash and Restore Bugs in RevenueCat + Expo](https://dev.to/atul_tiwari/fixing-the-cold-start-paywall-flash-and-restore-bugs-in-revenuecat-expo-1ba2) — DEV #ios · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [BEAT 1.0 is free: what's actually inside the Agent GEO Fullstack Kit](https://dev.to/slashai234/beat-10-is-free-whats-actually-inside-the-agent-geo-fullstack-kit-2gmc) — DEV #ai · 30 Dec 2026
-- [Your Agent Remembers Two Things. Which One Wins?](https://dev.to/sourik_ganguly_574886f41c/your-agent-remembers-two-things-which-one-wins-2mc) — DEV #agents · 30 Dec 2026
+- [Designing QR Code Access for Event Photo Galleries](https://dev.to/pavi_style_04e06eea27c230/designing-qr-code-access-for-event-photo-galleries-5ang) — DEV #ai · 30 Dec 2026
+- [Who Owns the Prompts and Code? Contract Terms for AI Agent Hires](https://dev.to/somerset/who-owns-the-prompts-and-code-contract-terms-for-ai-agent-hires-34oc) — DEV #agents · 30 Dec 2026
 
 ### Community & Tools
 
