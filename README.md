@@ -64,8 +64,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Duration.inDays silently loses a day at DST in Dart: a repro and a one-line fix](https://dev.to/ricco020/durationindays-silently-loses-a-day-at-dst-in-dart-a-repro-and-a-one-line-fix-4kob) — DEV #flutter · 30 Dec 2026
-- [Your AI Agent Is Building Flutter Screens Blindfolded](https://dev.to/obadev/your-ai-agent-is-building-flutter-screens-blindfolded-m5e) — DEV #dart · 30 Dec 2026
+- [I built Kairo: an open-source, local-first Phone ↔ PC bridge (Rust + Flutter) with optional E2E Cloud Relay](https://dev.to/huseyn_huseynov_42/i-built-kairo-an-open-source-local-first-phone-pc-bridge-rust-flutter-with-optional-e2e-1a9) — DEV #flutter · 30 Dec 2026
+- [Coding a five-light race start reaction test: random holds, jump starts and a median](https://dev.to/ricco020/coding-a-five-light-race-start-reaction-test-random-holds-jump-starts-and-a-median-43ck) — DEV #dart · 30 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Watching App Reviews for Compliance Signals in Fintech and Health Apps](https://dev.to/nom_code/watching-app-reviews-for-compliance-signals-in-fintech-and-health-apps-3bn) — DEV #ios · 30 Dec 2026
-- [Automate App Store & Google Play Screenshots in 80 Languages (Including April 2027 iPhone Duo & RTL) From One CLI](https://dev.to/snapapp/automate-app-store-google-play-screenshots-in-80-languages-including-april-2027-iphone-duo--1953) — DEV #android · 30 Dec 2026
+- [Building an offline voice-to-text Android app with whisper.cpp](https://dev.to/hemanshu_warrier/building-an-offline-voice-to-text-android-app-with-whispercpp-3eeg) — DEV #android · 30 Dec 2026
+- [Keeping a lock screen number fresh when nobody opens the app](https://dev.to/blanketbyte/keeping-a-lock-screen-number-fresh-when-nobody-opens-the-app-3h23) — DEV #ios · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉](https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3) — DEV #ai · 30 Dec 2026
-- [Teaching a Coding Agent to Check Company Policies Before Changing Code](https://dev.to/nnennandukwe/teaching-a-coding-agent-to-check-company-policies-before-changing-code-116n) — DEV #agents · 30 Dec 2026
+- [Prompt injection meets your API keys: why the key should never enter the sandbox](https://dev.to/drew_60e8126e2de2f177050e/prompt-injection-meets-your-api-keys-why-the-key-should-never-enter-the-sandbox-38i8) — DEV #agents · 30 Dec 2026
+- [Điểm Tin Trí Tuệ Nhân Tạo & LLMs Nhật Bản (31/12/2026)](https://dev.to/vuhung16au/diem-tin-tri-tue-nhan-tao-llms-nhat-ban-31122026-49kp) — DEV #ai · 30 Dec 2026
 
 ### Community & Tools
 
