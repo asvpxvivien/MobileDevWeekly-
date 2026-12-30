@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [I built 14 small iOS apps solo — privacy-first, offline-first, no ads](https://dev.to/grahammiranda13wins/i-built-14-small-ios-apps-solo-privacy-first-offline-first-no-ads-1flh) — DEV #ios · 30 Dec 2026
-- [Godot 4 Safe-Area Checklist for Mobile HUDs (One MarginContainer, One Script)](https://dev.to/imloveleejoycode/godot-4-safe-area-checklist-for-mobile-huds-one-margincontainer-one-script-86e) — DEV #mobile · 30 Dec 2026
+- [Designing a 24-hour purchase pause as a simple iOS state machine](https://dev.to/tony_hui_c4e5c0665a0d5b74/designing-a-24-hour-purchase-pause-as-a-simple-ios-state-machine-38ig) — DEV #ios · 30 Dec 2026
+- [Why scheduled texts don't send on Android (and what I tell users to change)](https://dev.to/elias_autosms/why-scheduled-texts-dont-send-on-android-and-what-i-tell-users-to-change-2mjj) — DEV #android · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Free vs Paid TTS APIs: What Developers Need to Know](https://dev.to/voice_developer/free-vs-paid-tts-apis-what-developers-need-to-know-big) — DEV #ai · 30 Dec 2026
-- [Preventing Rogue Agent Actions: Lessons from My agent scored all 10 jobs, then submit](https://dev.to/carlos_eduardoagentgate_/preventing-rogue-agent-actions-lessons-from-my-agent-scored-all-10-jobs-then-submit-4mnf) — DEV #agents · 30 Dec 2026
+- [Lecture 18: Preference Alignment Beyond SFT — DPO, KTO and PPO](https://dev.to/suresh_kumar_de3920bedd1c/lecture-18-preference-alignment-beyond-sft-dpo-kto-and-ppo-40aa) — DEV #ai · 30 Dec 2026
+- [Your agent can sign itself up: 103 MCP tools behind one identity](https://dev.to/autonknowme/your-agent-can-sign-itself-up-103-mcp-tools-behind-one-identity-3988) — DEV #agents · 30 Dec 2026
 
 ### Community & Tools
 
