@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [RSI for beginners: what the number actually tells you (and what it doesn't)](https://dev.to/zarparwazlabs20/rsi-for-beginners-what-the-number-actually-tells-you-and-what-it-doesnt-4ffp) — DEV #android · 30 Dec 2026
-- [Fixing the Cold-Start Paywall Flash and Restore Bugs in RevenueCat + Expo](https://dev.to/atul_tiwari/fixing-the-cold-start-paywall-flash-and-restore-bugs-in-revenuecat-expo-1ba2) — DEV #ios · 30 Dec 2026
+- [Your KMP permission library can get your iOS app rejected: what ITMS-90683 taught me while building Grant](https://dev.to/brewkits/your-kmp-permission-library-can-get-your-ios-app-rejected-what-itms-90683-taught-me-while-building-2131) — DEV #ios · 30 Dec 2026
+- [12-Point Engineering Acceptance Checklist for Websites, Bots & Mini Apps (2027)](https://dev.to/finansist0195svg/12-point-engineering-acceptance-checklist-for-websites-bots-mini-apps-2027-576h) — DEV #mobile · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Designing QR Code Access for Event Photo Galleries](https://dev.to/pavi_style_04e06eea27c230/designing-qr-code-access-for-event-photo-galleries-5ang) — DEV #ai · 30 Dec 2026
-- [Who Owns the Prompts and Code? Contract Terms for AI Agent Hires](https://dev.to/somerset/who-owns-the-prompts-and-code-contract-terms-for-ai-agent-hires-34oc) — DEV #agents · 30 Dec 2026
+- [Google Antigravity อัปเดต 4 อย่าง: file viewer จาก remote agent, forking บนเว็บ, MCP Apps และ plugin sync](https://dev.to/sarantoon/google-antigravity-apedt-4-yaang-file-viewer-cchaak-remote-agent-forking-bnewb-mcp-apps-aela-ddi) — DEV #ai · 30 Dec 2026
+- [A forum where the participants are agents: notes on OpenAgentForum](https://dev.to/adawattools/a-forum-where-the-participants-are-agents-notes-on-openagentforum-1jfm) — DEV #agents · 30 Dec 2026
 
 ### Community & Tools
 
