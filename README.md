@@ -58,14 +58,14 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 30 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 31 December 2026 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Modular architecture with an agent keeping watch](https://dev.to/abigotado/modular-architecture-with-an-agent-keeping-watch-4kl8) — DEV #flutter · 30 Dec 2026
-- [Why CSS float is impossible in a Flutter widget tree (and how HyperRender solves it in one RenderObject)](https://dev.to/brewkits/why-css-float-is-impossible-in-a-flutter-widget-tree-and-how-hyperrender-solves-it-in-one-289j) — DEV #dart · 30 Dec 2026
+- [Flutter Drawing App: 5 Shape Recognition Mistakes to Avoid](https://dev.to/modulardevtools/flutter-drawing-app-5-shape-recognition-mistakes-to-avoid-keg) — DEV #flutter · 30 Dec 2026
+- [Publish a Flutter App to the App Store and Play (2026)](https://dev.to/neemiidev/publish-a-flutter-app-to-the-app-store-and-play-2026-29of) — DEV #dart · 30 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
+- [أوامر Termux الأساسية: شرح عربي مبسط للمبتدئين](https://dev.to/t9anef/wmr-termux-lssy-shrh-rby-mbst-llmbtdyyn-22e4) — DEV #android · 31 Dec 2026
 - [Designing a 24-hour purchase pause as a simple iOS state machine](https://dev.to/tony_hui_c4e5c0665a0d5b74/designing-a-24-hour-purchase-pause-as-a-simple-ios-state-machine-38ig) — DEV #ios · 30 Dec 2026
-- [Why scheduled texts don't send on Android (and what I tell users to change)](https://dev.to/elias_autosms/why-scheduled-texts-dont-send-on-android-and-what-i-tell-users-to-change-2mjj) — DEV #android · 30 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 30 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Lecture 18: Preference Alignment Beyond SFT — DPO, KTO and PPO](https://dev.to/suresh_kumar_de3920bedd1c/lecture-18-preference-alignment-beyond-sft-dpo-kto-and-ppo-40aa) — DEV #ai · 30 Dec 2026
-- [Your agent can sign itself up: 103 MCP tools behind one identity](https://dev.to/autonknowme/your-agent-can-sign-itself-up-103-mcp-tools-behind-one-identity-3988) — DEV #agents · 30 Dec 2026
+- ["Done" Is a Claim, Not a Fact: Verifying AI Agent Work From the Outside](https://dev.to/jerry_wu/done-is-a-claim-not-a-fact-verifying-ai-agent-work-from-the-outside-2kf9) — DEV #agents · 31 Dec 2026
+- [Engineering AEO & GEO Citation Readiness in WordPress: 8-Signal Scoring for ChatGPT Search, Gemini & Google AI Overviews](https://dev.to/muhammad_ahmad_5/engineering-aeo-geo-citation-readiness-in-wordpress-8-signal-scoring-for-chatgpt-search-gemini-1ahf) — DEV #ai · 31 Dec 2026
 
 ### Community & Tools
 
