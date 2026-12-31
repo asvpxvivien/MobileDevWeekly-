@@ -75,8 +75,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [How to Automate Android App Testing: A Step-by-Step Guide with UATestin](https://dev.to/uatestin/how-to-automate-android-app-testing-a-step-by-step-guide-with-uatestin-4a3j) — DEV #android · 31 Dec 2026
-- [Packaging a Lovable or Next.js Web App for the App Store Without Hitting Guideline 4.2](https://dev.to/atul_tiwari/packaging-a-lovable-or-nextjs-web-app-for-the-app-store-without-hitting-guideline-42-3j1d) — DEV #ios · 31 Dec 2026
+- [사진 EXIF GPS로 여행 지도를 채우는 앱 ‘여행가봥’ Android 출시기 (Expo + MapLibre + Supabase)](https://dev.to/gviduocfqzbl/sajin-exif-gpsro-yeohaeng-jidoreul-caeuneun-aeb-yeohaenggabwang-android-culsigi-expo-maplibre-supabase-4a1m) — DEV #android · 31 Dec 2026
+- [Shipping 7 Public iOS/macOS Apps and 20+ Next.js/Shopify Storefronts Under One Stack](https://dev.to/princejain756/shipping-7-public-iosmacos-apps-and-20-nextjsshopify-storefronts-under-one-stack-5eno) — DEV #ios · 31 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [zero trust for AI coding agents: which tools does a small team actually need?](https://dev.to/bydhruvil/zero-trust-for-ai-coding-agents-which-tools-does-a-small-team-actually-need-o4a) — DEV #claude · 31 Dec 2026
-- [The Wiki Updated at the End of Every Turn. A Turn Is Not Always a Decision](https://dev.to/affineofficial/the-wiki-updated-at-the-end-of-every-turn-a-turn-is-not-always-a-decision-3l01) — DEV #ai · 31 Dec 2026
+- [I tested three GEO tools on my own site for 55 days. Here are the raw numbers.](https://dev.to/slashai234/i-tested-three-geo-tools-on-my-own-site-for-55-days-here-are-the-raw-numbers-3c5p) — DEV #ai · 31 Dec 2026
+- [Lista de comprobación para escribir una tesis en LaTeX con Claude Code y compilarla en osFoundry](https://dev.to/bbt-es/lista-de-comprobacion-para-escribir-una-tesis-en-latex-con-claude-code-y-compilarla-en-osfoundry-6pi) — DEV #claude · 31 Dec 2026
 
 ### Community & Tools
 
