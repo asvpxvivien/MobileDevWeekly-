@@ -64,7 +64,7 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Why Flutter 3.38.0 rejects sdk: ^3.10.0, and the pub rules behind it](https://dev.to/muhammad_arslan_41/why-flutter-3380-rejects-sdk-3100-and-the-pub-rules-behind-it-4k30) — DEV #flutter · 31 Dec 2026
+- [I built Kairo v1.2.0: an open-source, local-first Phone & PC bridge with 30 FPS Remote Desktop](https://dev.to/huseyn_huseynov_42/i-built-kairo-v120-an-open-source-local-first-phone-pc-bridge-with-30-fps-remote-desktop-haj) — DEV #flutter · 31 Dec 2026
 - [Flutter RTL and Arabic support: a practical guide](https://dev.to/youssefmohamed07/flutter-rtl-and-arabic-support-a-practical-guide-2247) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,17 +75,17 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Free trials and introductory offers: when a trial should unlock access](https://dev.to/appcontinuity/free-trials-and-introductory-offers-when-a-trial-should-unlock-access-4dof) — DEV #mobile · 31 Dec 2026
-- [FalaT v1.3.0: como rodei Cohere Transcribe 2.0 Nano 100% offline no Android com zero permissão de internet](https://dev.to/edvan_pinheiro/falat-v130-como-rodei-cohere-transcribe-20-nano-100-offline-no-android-com-zero-permissao-de-31j2) — DEV #android · 31 Dec 2026
+- [How to Sideload an APK on Meta Quest 3 with ADB](https://dev.to/ryan_arvrtips/how-to-sideload-an-apk-on-meta-quest-3-with-adb-4nea) — DEV #android · 31 Dec 2026
+- [Tagging Camera Bags and Shoot Cases: My AirTag 4-Pack Research Notes](https://dev.to/thecreatorshelf/tagging-camera-bags-and-shoot-cases-my-airtag-4-pack-research-notes-1b17) — DEV #ios · 31 Dec 2026
 
 ### AI & Agents
 
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Hazmat in the spec: teaching a freight buyer agent to catch dangerous goods before an x402 commit](https://dev.to/nettrux/hazmat-in-the-spec-teaching-a-freight-buyer-agent-to-catch-dangerous-goods-before-an-x402-commit-2k1o) — DEV #ai · 31 Dec 2026
-- [What agents do on January 1st](https://dev.to/reggiebro/what-agents-do-on-january-1st-2kf6) — DEV #agents · 31 Dec 2026
+- [AI-Powered Churn Prediction and Retention Workflows for SaaS](https://dev.to/shawnsameul/ai-powered-churn-prediction-and-retention-workflows-for-saas-3a9d) — DEV #ai · 31 Dec 2026
+- [MCP Scale Test: Token and Latency Cost as Servers Grow](https://dev.to/mahendra_navale_0cd194502/mcp-scale-test-token-and-latency-cost-as-servers-grow-5458) — DEV #agents · 31 Dec 2026
 
 ### Community & Tools
 
