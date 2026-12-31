@@ -64,8 +64,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter Native Splash Screen Guide](https://dev.to/uzairxdev/flutter-native-splash-screen-guide-3ab7) — DEV #flutter · 31 Dec 2026
-- [How CountLens Counts Objects Without TensorFlow: Hough Circles, Otsu and Pure-Dart Vision](https://dev.to/umerwaqas92/how-countlens-counts-objects-without-tensorflow-hough-circles-otsu-and-pure-dart-vision-379o) — DEV #dart · 30 Dec 2026
+- [동서대학교 공지 알림 앱 ‘동서알리미’ 출시기 (Flutter + Supabase + FCM)](https://dev.to/gviduocfqzbl/dongseodaehaggyo-gongji-alrim-aeb-dongseoalrimi-culsigi-flutter-supabase-fcm-1mec) — DEV #flutter · 31 Dec 2026
+- [I built Kairo: an open-source, local-first Phone ↔ PC bridge (Rust + Flutter) with optional E2E Cloud Relay](https://dev.to/huseyn_huseynov_42/i-built-kairo-an-open-source-local-first-phone-pc-bridge-rust-flutter-with-optional-e2e-1a9) — DEV #dart · 30 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [How to Count a Couple's D-Day, Anniversaries and Reunion Days on Your Home Screen (A Solo Developer's Checklist for Couple D-Day Apps)](https://dev.to/boogios/how-to-count-a-couples-d-day-anniversaries-and-reunion-days-on-your-home-screen-a-solo-k84) — DEV #ios · 31 Dec 2026
-- [Target API Upgrades on Android: A Planning and Testing Runbook](https://dev.to/techhub_asia/target-api-upgrades-on-android-a-planning-and-testing-runbook-541e) — DEV #android · 31 Dec 2026
+- [How to Automate Android App Testing: A Step-by-Step Guide with UATestin](https://dev.to/uatestin/how-to-automate-android-app-testing-a-step-by-step-guide-with-uatestin-4a3j) — DEV #android · 31 Dec 2026
+- [Packaging a Lovable or Next.js Web App for the App Store Without Hitting Guideline 4.2](https://dev.to/atul_tiwari/packaging-a-lovable-or-nextjs-web-app-for-the-app-store-without-hitting-guideline-42-3j1d) — DEV #ios · 31 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [🖥️ \[일일 IT · 리눅스 · AI 지식\] Day 14 · \[인프라/배포\] Docker 컨테이너·이미지·Dockerfile·볼륨(Volume) 개념과 '내 PC에선 되는데' 문제 해결 (2026-12-31)](https://dev.to/esslmj/ilil-it-rinugseu-ai-jisig-day-14-inpeurabaepo-docker-keonteineoimijidockerfilebolryumvolume-gaenyeomgwa-nae-pceseon-doeneunde-4fnj) — DEV #ai · 31 Dec 2026
-- [The refusal is the spec](https://dev.to/vanigamiqcoder/the-refusal-is-the-spec-5d79) — DEV #agents · 31 Dec 2026
+- [zero trust for AI coding agents: which tools does a small team actually need?](https://dev.to/bydhruvil/zero-trust-for-ai-coding-agents-which-tools-does-a-small-team-actually-need-o4a) — DEV #claude · 31 Dec 2026
+- [The Wiki Updated at the End of Every Turn. A Turn Is Not Always a Decision](https://dev.to/affineofficial/the-wiki-updated-at-the-end-of-every-turn-a-turn-is-not-always-a-decision-3l01) — DEV #ai · 31 Dec 2026
 
 ### Community & Tools
 
