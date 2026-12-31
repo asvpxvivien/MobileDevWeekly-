@@ -64,8 +64,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Building a recurring chore scheduler: calendar days, late tasks, and undo](https://dev.to/ricco020/building-a-recurring-chore-scheduler-calendar-days-late-tasks-and-undo-48la) — DEV #flutter · 31 Dec 2026
-- [A free aquarium water test log app for iPhone](https://dev.to/treamz/a-free-aquarium-water-test-log-app-for-iphone-ga4) — DEV #dart · 31 Dec 2026
+- [Building 5 Lightweight Offline-First Flutter Companion Apps (What I Learned About Web-to-App SEO)](https://dev.to/jemish_vasoya_26ada0454a6/building-5-lightweight-offline-first-flutter-companion-apps-what-i-learned-about-web-to-app-seo-30jm) — DEV #flutter · 31 Dec 2026
+- [My Flutter web page loaded in 6 ms, or 13 seconds if you weren't looking](https://dev.to/mr_abdulrehman/my-flutter-web-page-loaded-in-6-ms-or-13-seconds-if-you-werent-looking-40g3) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Big images in UIKit: tiles, lossless crops and a byte budget](https://dev.to/stephencolor/big-images-in-uikit-tiles-lossless-crops-and-a-byte-budget-fcp) — DEV #ios · 31 Dec 2026
-- [VPNs, Android 17, and Local Wi-Fi Transfers: Kotlin Fixes](https://dev.to/erfanhita/vpns-android-17-and-local-wi-fi-transfers-kotlin-fixes-5cm1) — DEV #android · 31 Dec 2026
+- [Droid: SOTA open-source Android AI agent (92.3% MobileWorld, 71.9% KnowU-Bench) on a hidden screen](https://dev.to/alexanderdetkov/droid-sota-open-source-android-ai-agent-923-mobileworld-719-knowu-bench-on-a-hidden-screen-cp8) — DEV #android · 31 Dec 2026
+- [App Store Connect too many verification codes: fix](https://dev.to/keymaker_technologies/app-store-connect-too-many-verification-codes-fix-337g) — DEV #mobile · 31 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Why Presence Isn't Trust: Auditing Live A2A Agent Cards for Unverified JWS Signatures & Prompt Poisoning](https://dev.to/feixuefeixuefu/why-presence-isnt-trust-auditing-live-a2a-agent-cards-for-unverified-jws-signatures-prompt-17lf) — DEV #agents · 31 Dec 2026
-- [The unlikely architects of a MySQL renaissance](https://dev.to/hafidzdev/the-unlikely-architects-of-a-mysql-renaissance-2amg) — DEV #ai · 31 Dec 2026
+- [Why I Built a Zero-Dependency Rust Language to Stop AI Agents From Faking Scientific Proofs](https://dev.to/l4rp7/why-i-built-a-zero-dependency-rust-language-to-stop-ai-agents-from-faking-scientific-proofs-3n2p) — DEV #ai · 31 Dec 2026
+- [लॉन्च से पहले Claude बॉट को prompt injection के लिए कैसे टेस्ट करें, और osFoundry स्कैन कब काम आता है](https://dev.to/bbt-hi/lonnc-se-phle-claude-bontt-ko-prompt-injection-ke-lie-kaise-ttestt-kren-aur-osfoundry-skain-kb-kaam-aataa-1oo7) — DEV #claude · 31 Dec 2026
 
 ### Community & Tools
 
