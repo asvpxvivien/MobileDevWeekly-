@@ -64,8 +64,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [A free aquarium water test log app for iPhone](https://dev.to/treamz/a-free-aquarium-water-test-log-app-for-iphone-ga4) — DEV #flutter · 31 Dec 2026
-- [Modular architecture with an agent keeping watch](https://dev.to/abigotado/modular-architecture-with-an-agent-keeping-watch-4kl8) — DEV #dart · 30 Dec 2026
+- [Mobile App Development Trends for 2027](https://dev.to/mobilions/mobile-app-development-trends-for-2027-1j3f) — DEV #flutter · 31 Dec 2026
+- [Flutter Drawing App: 5 Shape Recognition Mistakes to Avoid](https://dev.to/modulardevtools/flutter-drawing-app-5-shape-recognition-mistakes-to-avoid-keg) — DEV #dart · 30 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server](https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i) — DEV #android · 31 Dec 2026
-- [Add the Storelift MCP server to Claude Code](https://dev.to/volkangunay/add-the-storelift-mcp-server-to-claude-code-18dg) — DEV #ios · 31 Dec 2026
+- [Delta Executor: cómo comprobar tu versión instalada y saber si necesitas actualizar](https://dev.to/malik_hafeez_1c75f8f2f5e2/delta-executor-como-comprobar-tu-version-instalada-y-saber-si-necesitas-actualizar-2f18) — DEV #android · 31 Dec 2026
+- [Designing for a Platform's Re-encoder: WhatsApp's Size Tiers and Bitrate Budgets](https://dev.to/compressvid/designing-for-a-platforms-re-encoder-whatsapps-size-tiers-and-bitrate-budgets-2761) — DEV #mobile · 31 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI News · 23 Dec 2026
-- [Day 11: Build an MCP server you will actually keep using](https://dev.to/harshavardhan_katkam/day-11-build-an-mcp-server-you-will-actually-keep-using-2kha) — DEV #agents · 31 Dec 2026
-- [A use case: a report that is ready before the working day starts](https://dev.to/myai_run/a-use-case-a-report-that-is-ready-before-the-working-day-starts-4all) — DEV #ai · 31 Dec 2026
+- [RAG Pipeline Utils v4.7.2: Tables From Real Files, and Page Approvals That Hold](https://dev.to/devildev/rag-pipeline-utils-v472-tables-from-real-files-and-page-approvals-that-hold-3bnp) — DEV #ai · 31 Dec 2026
+- [Welche Prompt-Änderung einen Claude-Agenten verschlechterte: 73 Zeichen oder 4.297, gemessen mit einem Diff wie in osFoundry](https://dev.to/bbt-de/welche-prompt-anderung-einen-claude-agenten-verschlechterte-73-zeichen-oder-4297-gemessen-mit-1pc2) — DEV #claude · 31 Dec 2026
 
 ### Community & Tools
 
