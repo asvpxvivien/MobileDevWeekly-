@@ -75,8 +75,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [How to Sideload an APK on Meta Quest 3 with ADB](https://dev.to/ryan_arvrtips/how-to-sideload-an-apk-on-meta-quest-3-with-adb-4nea) — DEV #android · 31 Dec 2026
-- [Tagging Camera Bags and Shoot Cases: My AirTag 4-Pack Research Notes](https://dev.to/thecreatorshelf/tagging-camera-bags-and-shoot-cases-my-airtag-4-pack-research-notes-1b17) — DEV #ios · 31 Dec 2026
+- [I built an app to control my laptop from my phone. The phone won't say which key I pressed.](https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb) — DEV #android · 31 Dec 2026
+- [Modo offline em apps de treino: sincronizar sem perder registos](https://dev.to/drdeivesfrancis/modo-offline-em-apps-de-treino-sincronizar-sem-perder-registos-1o6j) — DEV #mobile · 31 Dec 2026
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [AI-Powered Churn Prediction and Retention Workflows for SaaS](https://dev.to/shawnsameul/ai-powered-churn-prediction-and-retention-workflows-for-saas-3a9d) — DEV #ai · 31 Dec 2026
-- [MCP Scale Test: Token and Latency Cost as Servers Grow](https://dev.to/mahendra_navale_0cd194502/mcp-scale-test-token-and-latency-cost-as-servers-grow-5458) — DEV #agents · 31 Dec 2026
+- [What is a shopping proxy in Japan, and how is it different from a forwarding service?](https://dev.to/akihidem/what-is-a-shopping-proxy-in-japan-and-how-is-it-different-from-a-forwarding-service-2od3) — DEV #agents · 31 Dec 2026
+- [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) — Simon Willison · 31 Dec 2026
 
 ### Community & Tools
 
-- [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/) — Stack Overflow Blog · 30 Dec 2026
+- [Why demand for code is infinite: How AI creates more developer jobs](https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/) — Stack Overflow Blog · 31 Dec 2026
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
