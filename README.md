@@ -64,8 +64,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [I gave an AI agent a map of the Lichess app. It didn't help.](https://dev.to/alisinaee/i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-948) — DEV #flutter · 1 Jan 2027
-- [My restore button revoked paying subscribers when Google Play was offline](https://dev.to/ricco020/my-restore-button-revoked-paying-subscribers-when-google-play-was-offline-3gk8) — DEV #dart · 31 Dec 2026
+- [I publish 15 Dart packages with one tag. Here is what went wrong.](https://dev.to/alisinaee/i-publish-15-dart-packages-with-one-tag-here-is-what-went-wrong-1jdj) — DEV #flutter · 1 Jan 2027
+- [Why Flutter 3.38.0 rejects sdk: ^3.10.0, and the pub rules behind it](https://dev.to/muhammad_arslan_41/why-flutter-3380-rejects-sdk-3100-and-the-pub-rules-behind-it-4k30) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Three regexes and a 1,500-character split: how Photo Read decides what language it just read, and how it says it](https://dev.to/chobonggi3/three-regexes-and-a-1500-character-split-how-photo-read-decides-what-language-it-just-read-and-pdb) — DEV #mobile · 1 Jan 2027
-- [Two inset box-shadows per tone: reading Simple Mirror's ring light out of the CSS (read from source)](https://dev.to/chobonggi3/two-inset-box-shadows-per-tone-reading-simple-mirrors-ring-light-out-of-the-css-read-from-source-3929) — DEV #android · 1 Jan 2027
+- [CRA vs NIS2 for mobile apps: which one applies to you, and how they interact](https://dev.to/shipmark/cra-vs-nis2-for-mobile-apps-which-one-applies-to-you-and-how-they-interact-3lbm) — DEV #android · 1 Jan 2027
+- [I'm a 45-year-old math teacher. I lead an AI dev team instead of writing code.](https://dev.to/spiritgs2002/im-a-45-year-old-math-teacher-i-lead-an-ai-dev-team-instead-of-writing-code-jja) — DEV #ios · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [How I audit a website for Google, answer engines and AI search with one free agent plugin](https://dev.to/asimcreative/how-i-audit-a-website-for-google-answer-engines-and-ai-search-with-one-free-agent-plugin-1b1c) — DEV #ai · 1 Jan 2027
-- [Before giving your AI agent a search API, validate the response](https://dev.to/gia_data_automation/before-giving-your-ai-agent-a-search-api-validate-the-response-3d17) — DEV #agents · 1 Jan 2027
+- [Every operation, every mode](https://dev.to/peasey/every-operation-every-mode-1mmd) — DEV #agents · 1 Jan 2027
+- [Gemini Flash doubled overnight, exactly on schedule. Does your price table have a valid_until column? Mine doesn't.](https://dev.to/qisuancloud/gemini-flash-doubled-overnight-exactly-on-schedule-does-your-price-table-have-a-validuntil-fhn) — DEV #ai · 1 Jan 2027
 
 ### Community & Tools
 
