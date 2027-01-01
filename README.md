@@ -64,8 +64,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Why Arabic prints broken on receipt printers, and how to fix it](https://dev.to/completeglory/why-arabic-prints-broken-on-receipt-printers-and-how-to-fix-it-2786) — DEV #flutter · 1 Jan 2027
-- [I built Flutter UI Peek: preview Flutter screens in VS Code without an emulator](https://dev.to/arkar_yan/i-built-flutter-ui-peek-preview-flutter-screens-in-vs-code-without-an-emulator-il6) — DEV #dart · 1 Jan 2027
+- [Full Wi-Fi bars, no internet: tell your users why](https://dev.to/muktadir_sony_03778d44be2/full-wi-fi-bars-no-internet-tell-your-users-why-4346) — DEV #flutter · 1 Jan 2027
+- [isar_plus could not deserialize existing schema? Back up the Isar 3 file first](https://dev.to/stacklyn_labs/isarplus-could-not-deserialize-existing-schema-back-up-the-isar-3-file-first-3372) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,17 +75,17 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Hailbell vs Kommunicate: AI support chat for mobile apps and websites (2026)](https://dev.to/vidur_saini/hailbell-vs-kommunicate-ai-support-chat-for-mobile-apps-and-websites-2026-1g) — DEV #android · 1 Jan 2027
-- [YouTube's February 2027 Shorts rules: what changes for an app's channel](https://dev.to/vidur_saini/youtubes-february-2027-shorts-rules-what-changes-for-an-apps-channel-4fme) — DEV #mobile · 1 Jan 2027
+- ["XPath to Android class chain: rewrite your Appium locators with one command"](https://dev.to/mikhail_yesipchuk/xpath-to-android-class-chain-rewrite-your-appium-locators-with-one-command-kc2) — DEV #android · 1 Jan 2027
+- [Best Mobilerun and DroidRun alternatives in 2027](https://dev.to/lusorai/best-mobilerun-and-droidrun-alternatives-in-2027-3ge6) — DEV #mobile · 1 Jan 2027
 
 ### AI & Agents
 
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 31 Dec 2026
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
-- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Day 20: Interrupt, inspect, resume: keeping a human in the loop](https://dev.to/harshavardhan_katkam/day-20-interrupt-inspect-resume-keeping-a-human-in-the-loop-1blh) — DEV #agents · 1 Jan 2027
-- [Empirical Supply-Chain Audit of 18 Popular AI Agent Frameworks (Up to 62 2-Hop Dependencies)](https://dev.to/alexanderconstanza/empirical-supply-chain-audit-of-18-popular-ai-agent-frameworks-up-to-62-2-hop-dependencies-27m8) — DEV #ai · 1 Jan 2027
+- [Malicious npm trick and model risks expose AI agent supply gaps](https://dev.to/drew_60e8126e2de2f177050e/malicious-npm-trick-and-model-risks-expose-ai-agent-supply-gaps-2f9a) — DEV #ai · 1 Jan 2027
+- [Day 30: 30 parts, one agent, and six things I would do differently](https://dev.to/harshavardhan_katkam/day-30-30-parts-one-agent-and-six-things-i-would-do-differently-3i3d) — DEV #agents · 1 Jan 2027
 
 ### Community & Tools
 
