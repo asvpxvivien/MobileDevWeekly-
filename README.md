@@ -64,7 +64,7 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Shopify Plus vs Self-Hosted Multi-Vendor Marketplace: 3-Year TCO Comparison](https://dev.to/riaj53/shopify-plus-vs-self-hosted-multi-vendor-marketplace-3-year-tco-comparison-58ef) — DEV #flutter · 1 Jan 2027
+- [Flutter Connectivity Plus: Offline Mode](https://dev.to/uzairxdev/flutter-connectivity-plus-offline-mode-4nig) — DEV #flutter · 1 Jan 2027
 - [Why Flutter icons go missing after an over-the-air update](https://dev.to/kiranbjm/why-flutter-icons-go-missing-after-an-over-the-air-update-55ic) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [I shipped Rivet Rascals, a build-your-own-battle-machine puzzle game for iPhone and iPad](https://dev.to/mikkorivetdev/i-shipped-rivet-rascals-a-build-your-own-battle-machine-puzzle-game-for-iphone-and-ipad-3g3k) — DEV #ios · 31 Dec 2026
-- [Architecting a Context-Aware Scheduler: Why I Chose WorkManager Over AlarmManager for Muffle](https://dev.to/haseebthedev0/architecting-a-context-aware-scheduler-why-i-chose-workmanager-over-alarmmanager-for-muffle-42e) — DEV #android · 31 Dec 2026
+- [Beyond Device Discovery: Building Peer-to-Peer Sync for a Local-First App](https://dev.to/shimeng_wang/beyond-device-discovery-building-peer-to-peer-sync-for-a-local-first-app-3d6f) — DEV #android · 1 Jan 2027
+- [WebRTC live streams on iPhone Safari: black screen, no sound, no autoplay, and how to fix each](https://dev.to/maxwell_lin_d59a2746f8a27/webrtc-live-streams-on-iphone-safari-black-screen-no-sound-no-autoplay-and-how-to-fix-each-19o0) — DEV #ios · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [What 216 MCP tools cost in context](https://dev.to/ikkun1222/what-216-mcp-tools-cost-in-context-1d8g) — DEV #agents · 1 Jan 2027
-- [ModelOS: what if the operating system managed models instead of processes?](https://dev.to/yunwei37/modelos-what-if-the-operating-system-managed-models-instead-of-processes-3jii) — DEV #ai · 1 Jan 2027
+- [When should an AI agent ignore an exact skill name?](https://dev.to/nxrhpvmzouag/when-should-an-ai-agent-ignore-an-exact-skill-name-4ik9) — DEV #agents · 1 Jan 2027
+- [Count People, Not Scope Entries, in a Shared Model Row](https://dev.to/applab_743/count-people-not-scope-entries-in-a-shared-model-row-23kg) — DEV #ai · 1 Jan 2027
 
 ### Community & Tools
 
