@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [From idea to Google Play closed testing in 24 hours: an agentic development experiment](https://dev.to/andrevianna/from-idea-to-google-play-closed-testing-in-24-hours-an-agentic-development-experiment-1kbj) — DEV #android · 1 Jan 2027
-- [My coding agent kept improvising through iOS signing and privacy manifests. So I wrote the procedures down as skills.](https://dev.to/pingxhcn/my-coding-agent-kept-improvising-through-ios-signing-and-privacy-manifests-so-i-wrote-the-36le) — DEV #ios · 1 Jan 2027
+- [Put an installable Android build on every React Native pull request](https://dev.to/usama_aamir/put-an-installable-android-build-on-every-react-native-pull-request-3k7a) — DEV #android · 1 Jan 2027
+- [Preview chat file links in a modal on phones](https://dev.to/jeremytenjo/preview-chat-file-links-in-a-modal-on-phones-50dj) — DEV #mobile · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [The design center is the buyer, not the engineer](https://dev.to/vanigamiqcoder/the-design-center-is-the-buyer-not-the-engineer-3l79) — DEV #agents · 1 Jan 2027
-- [Qwen Code v0.33.1 can build a single-file CLI with no Node — and now backs up its memory encrypted](https://dev.to/hafidzdev/qwen-code-v0331-can-build-a-single-file-cli-with-no-node-and-now-backs-up-its-memory-encrypted-54ij) — DEV #ai · 1 Jan 2027
+- [Before your AI agent answers, ask: is this data healthy?](https://dev.to/data_faro/before-your-ai-agent-answers-ask-is-this-data-healthy-4dfh) — DEV #ai · 1 Jan 2027
+- [The Queue Is the Identity Boundary](https://dev.to/vanigamiqcoder/the-queue-is-the-identity-boundary-45ak) — DEV #agents · 1 Jan 2027
 
 ### Community & Tools
 
