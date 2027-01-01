@@ -64,8 +64,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter Connectivity Plus: Offline Mode](https://dev.to/uzairxdev/flutter-connectivity-plus-offline-mode-4nig) — DEV #flutter · 1 Jan 2027
-- [Why Flutter icons go missing after an over-the-air update](https://dev.to/kiranbjm/why-flutter-icons-go-missing-after-an-over-the-air-update-55ic) — DEV #dart · 31 Dec 2026
+- [I gave an AI agent a map of the Lichess app. It didn't help.](https://dev.to/alisinaee/i-gave-an-ai-agent-a-map-of-the-lichess-app-it-didnt-help-948) — DEV #flutter · 1 Jan 2027
+- [My restore button revoked paying subscribers when Google Play was offline](https://dev.to/ricco020/my-restore-button-revoked-paying-subscribers-when-google-play-was-offline-3gk8) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Beyond Device Discovery: Building Peer-to-Peer Sync for a Local-First App](https://dev.to/shimeng_wang/beyond-device-discovery-building-peer-to-peer-sync-for-a-local-first-app-3d6f) — DEV #android · 1 Jan 2027
-- [WebRTC live streams on iPhone Safari: black screen, no sound, no autoplay, and how to fix each](https://dev.to/maxwell_lin_d59a2746f8a27/webrtc-live-streams-on-iphone-safari-black-screen-no-sound-no-autoplay-and-how-to-fix-each-19o0) — DEV #ios · 1 Jan 2027
+- [Three regexes and a 1,500-character split: how Photo Read decides what language it just read, and how it says it](https://dev.to/chobonggi3/three-regexes-and-a-1500-character-split-how-photo-read-decides-what-language-it-just-read-and-pdb) — DEV #mobile · 1 Jan 2027
+- [Two inset box-shadows per tone: reading Simple Mirror's ring light out of the CSS (read from source)](https://dev.to/chobonggi3/two-inset-box-shadows-per-tone-reading-simple-mirrors-ring-light-out-of-the-css-read-from-source-3929) — DEV #android · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [When should an AI agent ignore an exact skill name?](https://dev.to/nxrhpvmzouag/when-should-an-ai-agent-ignore-an-exact-skill-name-4ik9) — DEV #agents · 1 Jan 2027
-- [Count People, Not Scope Entries, in a Shared Model Row](https://dev.to/applab_743/count-people-not-scope-entries-in-a-shared-model-row-23kg) — DEV #ai · 1 Jan 2027
+- [How I audit a website for Google, answer engines and AI search with one free agent plugin](https://dev.to/asimcreative/how-i-audit-a-website-for-google-answer-engines-and-ai-search-with-one-free-agent-plugin-1b1c) — DEV #ai · 1 Jan 2027
+- [Before giving your AI agent a search API, validate the response](https://dev.to/gia_data_automation/before-giving-your-ai-agent-a-search-api-validate-the-response-3d17) — DEV #agents · 1 Jan 2027
 
 ### Community & Tools
 
-- [Why demand for code is infinite: How AI creates more developer jobs](https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/) — Stack Overflow Blog · 31 Dec 2026
+- [Engineering coffee orders over GraphQL](https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/) — Stack Overflow Blog · 1 Jan 2027
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
