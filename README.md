@@ -64,8 +64,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [I publish 15 Dart packages with one tag. Here is what went wrong.](https://dev.to/alisinaee/i-publish-15-dart-packages-with-one-tag-here-is-what-went-wrong-1jdj) — DEV #flutter · 1 Jan 2027
-- [Why Flutter 3.38.0 rejects sdk: ^3.10.0, and the pub rules behind it](https://dev.to/muhammad_arslan_41/why-flutter-3380-rejects-sdk-3100-and-the-pub-rules-behind-it-4k30) — DEV #dart · 31 Dec 2026
+- [Stop Rebuilding Google Forms: How to Import and Reorder Them on Mobile](https://dev.to/ruslanower/stop-rebuilding-google-forms-how-to-import-and-reorder-them-on-mobile-41m0) — DEV #flutter · 1 Jan 2027
+- [Flutter Notifier vs AsyncNotifier in Riverpod: Clean State Without Boilerplate](https://dev.to/tutocore/flutter-notifier-vs-asyncnotifier-in-riverpod-clean-state-without-boilerplate-o54) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [CRA vs NIS2 for mobile apps: which one applies to you, and how they interact](https://dev.to/shipmark/cra-vs-nis2-for-mobile-apps-which-one-applies-to-you-and-how-they-interact-3lbm) — DEV #android · 1 Jan 2027
-- [I'm a 45-year-old math teacher. I lead an AI dev team instead of writing code.](https://dev.to/spiritgs2002/im-a-45-year-old-math-teacher-i-lead-an-ai-dev-team-instead-of-writing-code-jja) — DEV #ios · 1 Jan 2027
+- [Swift Type Safety and Type Conversion, Explained Simply](https://dev.to/codelabnotes/swift-type-safety-and-type-conversion-explained-simply-3mnd) — DEV #ios · 1 Jan 2027
+- [The ceiling was 59px too high: splitting the top sensor area and the bottom banner strip in a 2D physics sandbox (Fun Physics Lab 2.1.2)](https://dev.to/daeilsattic/the-ceiling-was-59px-too-high-splitting-the-top-sensor-area-and-the-bottom-banner-strip-in-a-2d-399a) — DEV #android · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Every operation, every mode](https://dev.to/peasey/every-operation-every-mode-1mmd) — DEV #agents · 1 Jan 2027
-- [Gemini Flash doubled overnight, exactly on schedule. Does your price table have a valid_until column? Mine doesn't.](https://dev.to/qisuancloud/gemini-flash-doubled-overnight-exactly-on-schedule-does-your-price-table-have-a-validuntil-fhn) — DEV #ai · 1 Jan 2027
+- [Bedrock, AgentCore and Strands Explained With a Barber Shop](https://dev.to/faisalkhan4k/bedrock-agentcore-and-strands-explained-with-a-barber-shop-18gh) — DEV #agents · 1 Jan 2027
+- [WhatsApp voice notes your team can read: two methods, two costs](https://dev.to/mohamedfares/whatsapp-voice-notes-your-team-can-read-two-methods-two-costs-4koi) — DEV #ai · 1 Jan 2027
 
 ### Community & Tools
 
