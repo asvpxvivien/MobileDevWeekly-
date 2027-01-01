@@ -64,8 +64,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Vizxr | Part 3 — Real Metrics, Pod Exec, Port Forwarding & Play Store Hardening](https://dev.to/ai2th/vizxr-part-3-real-metrics-pod-exec-port-forwarding-play-store-hardening-31cc) — DEV #flutter · 1 Jan 2027
-- [Flutter Notifier vs AsyncNotifier in Riverpod: Clean State Without Boilerplate](https://dev.to/tutocore/flutter-notifier-vs-asyncnotifier-in-riverpod-clean-state-without-boilerplate-o54) — DEV #dart · 31 Dec 2026
+- [Building SafeHer: An Offline-First Women Safety App for India](https://dev.to/fusionplay_studios/building-safeher-an-offline-first-women-safety-app-for-india-482k) — DEV #flutter · 1 Jan 2027
+- [I built Flutter UI Peek: preview Flutter screens in VS Code without an emulator](https://dev.to/arkar_yan/i-built-flutter-ui-peek-preview-flutter-screens-in-vs-code-without-an-emulator-il6) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Rating is a mercy. Argument doesn't have one.](https://dev.to/debatora/rating-is-a-mercy-argument-doesnt-have-one-58oh) — DEV #android · 1 Jan 2027
-- [How We Built a 100% Offline iOS Vocabulary Studio: Swift FSRS-6, 120Hz Metal Star-Map & 7,298 Illustrations (6,428★)](https://dev.to/ciguang_app/how-we-built-a-100-offline-ios-vocabulary-studio-swift-fsrs-6-120hz-metal-star-map-7298-2cg0) — DEV #ios · 1 Jan 2027
+- [How to test geofencing on Android without leaving your desk](https://dev.to/lorsnexus/how-to-test-geofencing-on-android-without-leaving-your-desk-257g) — DEV #mobile · 1 Jan 2027
+- [Property Observers in Swift: willSet Before, didSet After](https://dev.to/codelabnotes/property-observers-in-swift-willset-before-didset-after-84l) — DEV #ios · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,12 +84,12 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [AI Ranked a Job Third. One Line of JavaScript Hid It.](https://dev.to/raidodex/ai-ranked-a-job-third-one-line-of-javascript-hid-it-3439) — DEV #ai · 1 Jan 2027
-- [The demos are the interview](https://dev.to/vanigamiqcoder/the-demos-are-the-interview-30ed) — DEV #agents · 1 Jan 2027
+- [Симулятор чанкинга и overlap для русского RAG в браузере](https://dev.to/andrai_research/simuliator-chankingha-i-overlap-dlia-russkogho-rag-v-brauzierie-1fk5) — DEV #ai · 1 Jan 2027
+- [What Should an Agent Show While You Wait for an Answer?](https://dev.to/agentobserver/what-should-an-agent-show-while-you-wait-for-an-answer-646) — DEV #agents · 1 Jan 2027
 
 ### Community & Tools
 
-- [Engineering coffee orders over GraphQL](https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/) — Stack Overflow Blog · 1 Jan 2027
+- [No Dumb Questions: What is an MCP server and why do I care?](https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/) — Stack Overflow Blog · 1 Jan 2027
 - [Cooking for other cooks](https://changelog.com/podcast/696) — Changelog · 17 Dec 2026
 <!-- NEWS-END -->
 
