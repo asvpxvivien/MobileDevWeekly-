@@ -58,14 +58,14 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 31 December 2026 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 1 January 2027 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [I built Kairo v1.2.0: an open-source, local-first Phone & PC bridge with 30 FPS Remote Desktop](https://dev.to/huseyn_huseynov_42/i-built-kairo-v120-an-open-source-local-first-phone-pc-bridge-with-30-fps-remote-desktop-haj) — DEV #flutter · 31 Dec 2026
-- [Flutter RTL and Arabic support: a practical guide](https://dev.to/youssefmohamed07/flutter-rtl-and-arabic-support-a-practical-guide-2247) — DEV #dart · 31 Dec 2026
+- [Shopify Plus vs Self-Hosted Multi-Vendor Marketplace: 3-Year TCO Comparison](https://dev.to/riaj53/shopify-plus-vs-self-hosted-multi-vendor-marketplace-3-year-tco-comparison-58ef) — DEV #flutter · 1 Jan 2027
+- [Why Flutter icons go missing after an over-the-air update](https://dev.to/kiranbjm/why-flutter-icons-go-missing-after-an-over-the-air-update-55ic) — DEV #dart · 31 Dec 2026
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [I built an app to control my laptop from my phone. The phone won't say which key I pressed.](https://dev.to/flowersengg/i-built-an-app-to-control-my-laptop-from-my-phone-the-phone-wont-say-which-key-i-pressed-llb) — DEV #android · 31 Dec 2026
-- [Modo offline em apps de treino: sincronizar sem perder registos](https://dev.to/drdeivesfrancis/modo-offline-em-apps-de-treino-sincronizar-sem-perder-registos-1o6j) — DEV #mobile · 31 Dec 2026
+- [I shipped Rivet Rascals, a build-your-own-battle-machine puzzle game for iPhone and iPad](https://dev.to/mikkorivetdev/i-shipped-rivet-rascals-a-build-your-own-battle-machine-puzzle-game-for-iphone-and-ipad-3g3k) — DEV #ios · 31 Dec 2026
+- [Architecting a Context-Aware Scheduler: Why I Chose WorkManager Over AlarmManager for Muffle](https://dev.to/haseebthedev0/architecting-a-context-aware-scheduler-why-i-chose-workmanager-over-alarmmanager-for-muffle-42e) — DEV #android · 31 Dec 2026
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 31 December 2026 · [Browse the full archive →](news/R
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [What is a shopping proxy in Japan, and how is it different from a forwarding service?](https://dev.to/akihidem/what-is-a-shopping-proxy-in-japan-and-how-is-it-different-from-a-forwarding-service-2od3) — DEV #agents · 31 Dec 2026
-- [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) — Simon Willison · 31 Dec 2026
+- [What 216 MCP tools cost in context](https://dev.to/ikkun1222/what-216-mcp-tools-cost-in-context-1d8g) — DEV #agents · 1 Jan 2027
+- [ModelOS: what if the operating system managed models instead of processes?](https://dev.to/yunwei37/modelos-what-if-the-operating-system-managed-models-instead-of-processes-3jii) — DEV #ai · 1 Jan 2027
 
 ### Community & Tools
 

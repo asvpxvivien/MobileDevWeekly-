@@ -17,6 +17,10 @@ An article is never listed twice: once it appears in the archive, it is skipped 
 ## Months
 
 <!-- INDEX-START -->
+### 2027
+
+- [January 2027](2027/2027-01.md) — 14 articles
+
 ### 2026
 
 - [December 2026](2026/2026-12.md) — 5840 articles
