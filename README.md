@@ -64,7 +64,7 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Building SafeHer: An Offline-First Women Safety App for India](https://dev.to/fusionplay_studios/building-safeher-an-offline-first-women-safety-app-for-india-482k) — DEV #flutter · 1 Jan 2027
+- [Why Arabic prints broken on receipt printers, and how to fix it](https://dev.to/completeglory/why-arabic-prints-broken-on-receipt-printers-and-how-to-fix-it-2786) — DEV #flutter · 1 Jan 2027
 - [I built Flutter UI Peek: preview Flutter screens in VS Code without an emulator](https://dev.to/arkar_yan/i-built-flutter-ui-peek-preview-flutter-screens-in-vs-code-without-an-emulator-il6) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [How to test geofencing on Android without leaving your desk](https://dev.to/lorsnexus/how-to-test-geofencing-on-android-without-leaving-your-desk-257g) — DEV #mobile · 1 Jan 2027
-- [Property Observers in Swift: willSet Before, didSet After](https://dev.to/codelabnotes/property-observers-in-swift-willset-before-didset-after-84l) — DEV #ios · 1 Jan 2027
+- [Hailbell vs Kommunicate: AI support chat for mobile apps and websites (2026)](https://dev.to/vidur_saini/hailbell-vs-kommunicate-ai-support-chat-for-mobile-apps-and-websites-2026-1g) — DEV #android · 1 Jan 2027
+- [YouTube's February 2027 Shorts rules: what changes for an app's channel](https://dev.to/vidur_saini/youtubes-february-2027-shorts-rules-what-changes-for-an-apps-channel-4fme) — DEV #mobile · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) — Hugging Face Blog · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Симулятор чанкинга и overlap для русского RAG в браузере](https://dev.to/andrai_research/simuliator-chankingha-i-overlap-dlia-russkogho-rag-v-brauzierie-1fk5) — DEV #ai · 1 Jan 2027
-- [What Should an Agent Show While You Wait for an Answer?](https://dev.to/agentobserver/what-should-an-agent-show-while-you-wait-for-an-answer-646) — DEV #agents · 1 Jan 2027
+- [Day 20: Interrupt, inspect, resume: keeping a human in the loop](https://dev.to/harshavardhan_katkam/day-20-interrupt-inspect-resume-keeping-a-human-in-the-loop-1blh) — DEV #agents · 1 Jan 2027
+- [Empirical Supply-Chain Audit of 18 Popular AI Agent Frameworks (Up to 62 2-Hop Dependencies)](https://dev.to/alexanderconstanza/empirical-supply-chain-audit-of-18-popular-ai-agent-frameworks-up-to-62-2-hop-dependencies-27m8) — DEV #ai · 1 Jan 2027
 
 ### Community & Tools
 
