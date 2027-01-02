@@ -64,8 +64,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Buffer legacy REST API 1 February 2027: move now](https://dev.to/israr-kundi/buffer-legacy-rest-api-1-february-2027-move-now-2aj) — DEV #flutter · 2 Jan 2027
-- [Flutter vs Native App Development in 2026: Which to Choose](https://dev.to/neemiidev/flutter-vs-native-app-development-in-2026-which-to-choose-1moi) — DEV #dart · 1 Jan 2027
+- [How I built a step-by-step BFS board you can take over](https://dev.to/manojpantindian/how-i-built-a-step-by-step-bfs-board-you-can-take-over-j4i) — DEV #flutter · 2 Jan 2027
+- [App Icons + App Flavors + All Platforms](https://dev.to/wootcot/app-icons-app-flavors-all-platforms-3gpb) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Before You Tap Install: Android APK Safety Lessons for Pakistani Players](https://dev.to/seo_blogs_7e897f10fdc3ee3/before-you-tap-install-android-apk-safety-lessons-for-pakistani-players-1ppe) — DEV #android · 2 Jan 2027
-- [Why Naive Pitch Detection Fails on Real Acoustic Pianos (And the 5 DSP Fixes We Shipped Offline)](https://dev.to/yuejie/why-naive-pitch-detection-fails-on-real-acoustic-pianos-and-the-5-dsp-fixes-we-shipped-offline-5e6b) — DEV #ios · 2 Jan 2027
+- [WebAssemblyでサーバー送信ゼロのPDF分割・OCRと、Wear OS / Apple Watch用オフラインPDFリーダーを設計した話](https://dev.to/li2niu/webassemblydesabasong-xin-zeronopdffen-ge-ocrto-wear-os-apple-watchyong-ohurainpdfridawoshe-ji-sitahua-gbi) — DEV #android · 2 Jan 2027
+- [Count calories from a photo on iPhone: how accurate is it?](https://dev.to/treamz/count-calories-from-a-photo-on-iphone-how-accurate-is-it-4d45) — DEV #ios · 2 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [The Model Editor Collapses an Absent Access List Into an Empty One](https://dev.to/kongkong1/the-model-editor-collapses-an-absent-access-list-into-an-empty-one-2fhm) — DEV #ai · 2 Jan 2027
-- [AI Agent Governance Checklist: Separate Reading from Acting, Approve the Irreversible, Log Before You Grant](https://dev.to/advisorsai/ai-agent-governance-checklist-separate-reading-from-acting-approve-the-irreversible-log-before-5ad) — DEV #agents · 2 Jan 2027
+- [Pull clean data out of messy emails](https://dev.to/myai_run/pull-clean-data-out-of-messy-emails-3pdl) — DEV #ai · 2 Jan 2027
+- [No more trivial problems](https://simonwillison.net/2027/Jan/2/trivial/) — Simon Willison · 2 Jan 2027
 
 ### Community & Tools
 
