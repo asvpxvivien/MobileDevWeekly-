@@ -64,8 +64,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Flutter PDF Generation and Printing](https://dev.to/uzairxdev/flutter-pdf-generation-and-printing-3030) — DEV #flutter · 2 Jan 2027
-- [Flutter in_app_purchase: re-query prices every time the paywall opens](https://dev.to/ricco020/flutter-inapppurchase-re-query-prices-every-time-the-paywall-opens-30e2) — DEV #dart · 1 Jan 2027
+- [Buffer legacy REST API 1 February 2027: move now](https://dev.to/israr-kundi/buffer-legacy-rest-api-1-february-2027-move-now-2aj) — DEV #flutter · 2 Jan 2027
+- [Flutter vs Native App Development in 2026: Which to Choose](https://dev.to/neemiidev/flutter-vs-native-app-development-in-2026-which-to-choose-1moi) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Most of Your Android Modules Shouldn’t Be Android Modules](https://dev.to/sivavishnu_r_1ee8971ed42d/most-of-your-android-modules-shouldnt-be-android-modules-9f7) — DEV #android · 2 Jan 2027
-- [Shipping Faster Visuals on Apple Platforms: 3D Chat Story Videos and RealityKit App Store Screenshots](https://dev.to/mincho_milev_c7753077d5af/shipping-faster-visuals-on-apple-platforms-3d-chat-story-videos-and-realitykit-app-store-1fbo) — DEV #ios · 2 Jan 2027
+- [Why Naive Pitch Detection Fails on Real Acoustic Pianos (And the 5 DSP Fixes We Shipped Offline)](https://dev.to/yuejie/why-naive-pitch-detection-fails-on-real-acoustic-pianos-and-the-5-dsp-fixes-we-shipped-offline-5e6b) — DEV #ios · 2 Jan 2027
+- [VWAP for beginners: why price keeps returning to the average line](https://dev.to/zarparwazlabs20/vwap-for-beginners-why-price-keeps-returning-to-the-average-line-4bo7) — DEV #android · 2 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Jan 2027 AI Salary Report: 1,382 Live Disclosed USD Roles Across 13 Startups (OpenAI Up to $1.1M, Cohere $675K, Ramp $620K)](https://dev.to/cong_tn_sch/jan-2027-ai-salary-report-1382-live-disclosed-usd-roles-across-13-startups-openai-up-to-11m-3agb) — DEV #ai · 2 Jan 2027
-- [Which local LLM fits in 8, 16 or 32 GB next to Claude Code, using the arithmetic behind osFoundry's fit check](https://dev.to/bbt_c84feb0f535/which-local-llm-fits-in-8-16-or-32-gb-next-to-claude-code-using-the-arithmetic-behind-osfoundrys-1cbe) — DEV #claude · 2 Jan 2027
+- [7 Free GitHub Tools That Replace Paid AI Apps in 2027 (And What They Really Cost You)](https://dev.to/rkmoniofficial/7-free-github-tools-that-replace-paid-ai-apps-in-2027-and-what-they-really-cost-you-61f) — DEV #ai · 2 Jan 2027
+- [Cómo encontrar el plugin que falla sin dar error en Claude Code y osFoundry](https://dev.to/bbt-es/como-encontrar-el-plugin-que-falla-sin-dar-error-en-claude-code-y-osfoundry-1p8a) — DEV #claude · 2 Jan 2027
 
 ### Community & Tools
 
