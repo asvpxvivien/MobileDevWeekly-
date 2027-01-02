@@ -58,7 +58,7 @@ The goal is simple: **help mobile developers discover useful resources without s
 The freshest articles from official blogs and the developer community, refreshed automatically.
 
 <!-- NEWS-START -->
-_Last automatic update: 1 January 2027 · [Browse the full archive →](news/README.md)_
+_Last automatic update: 2 January 2027 · [Browse the full archive →](news/README.md)_
 
 ### Flutter & Dart
 
@@ -75,8 +75,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
+- [Bubble Water Ring Toss finally went live on Google Play (3.0.3) — what did I miss between iOS and Android?](https://dev.to/daeilsattic/bubble-water-ring-toss-finally-went-live-on-google-play-303-what-did-i-miss-between-ios-and-5fpa) — DEV #ios · 2 Jan 2027
 - [Put an installable Android build on every React Native pull request](https://dev.to/usama_aamir/put-an-installable-android-build-on-every-react-native-pull-request-3k7a) — DEV #android · 1 Jan 2027
-- [Preview chat file links in a modal on phones](https://dev.to/jeremytenjo/preview-chat-file-links-in-a-modal-on-phones-50dj) — DEV #mobile · 1 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 1 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Before your AI agent answers, ask: is this data healthy?](https://dev.to/data_faro/before-your-ai-agent-answers-ask-is-this-data-healthy-4dfh) — DEV #ai · 1 Jan 2027
-- [The Queue Is the Identity Boundary](https://dev.to/vanigamiqcoder/the-queue-is-the-identity-boundary-45ak) — DEV #agents · 1 Jan 2027
+- [NYT Strands: Solving the Puzzle with Hints and Answers](https://dev.to/yagyaraj_sharma_6cd410179/nyt-strands-solving-the-puzzle-with-hints-and-answers-h7h) — DEV #ai · 2 Jan 2027
+- [L'IA « magique » de 2027 et le casque qui m'a rendu ma place dans la boucle](https://dev.to/ashish_624379625242c5d263/lia-magique-de-2027-et-le-casque-qui-ma-rendu-ma-place-dans-la-boucle-1o44) — DEV #agents · 2 Jan 2027
 
 ### Community & Tools
 
