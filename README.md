@@ -64,8 +64,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [How I built a step-by-step BFS board you can take over](https://dev.to/manojpantindian/how-i-built-a-step-by-step-bfs-board-you-can-take-over-j4i) — DEV #flutter · 2 Jan 2027
-- [App Icons + App Flavors + All Platforms](https://dev.to/wootcot/app-icons-app-flavors-all-platforms-3gpb) — DEV #dart · 1 Jan 2027
+- [The chat button that did nothing: a Flutter route guard](https://dev.to/frankmilvus/the-chat-button-that-did-nothing-a-flutter-route-guard-obj) — DEV #flutter · 2 Jan 2027
+- [Printing Hindi, Thai, Arabic and Hebrew names in a Flutter PDF: what the pdf package can't shape](https://dev.to/ricco020/printing-hindi-thai-arabic-and-hebrew-names-in-a-flutter-pdf-what-the-pdf-package-cant-shape-99l) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [WebAssemblyでサーバー送信ゼロのPDF分割・OCRと、Wear OS / Apple Watch用オフラインPDFリーダーを設計した話](https://dev.to/li2niu/webassemblydesabasong-xin-zeronopdffen-ge-ocrto-wear-os-apple-watchyong-ohurainpdfridawoshe-ji-sitahua-gbi) — DEV #android · 2 Jan 2027
-- [Count calories from a photo on iPhone: how accurate is it?](https://dev.to/treamz/count-calories-from-a-photo-on-iphone-how-accurate-is-it-4d45) — DEV #ios · 2 Jan 2027
+- [How much data does Spotify use? 72 MB an hour on High, 144 MB on Very high](https://dev.to/tabishhassan5121472/how-much-data-does-spotify-use-72-mb-an-hour-on-high-144-mb-on-very-high-kfn) — DEV #mobile · 2 Jan 2027
+- [A smartwatch said "complete." Which checklist revision did it apply?](https://dev.to/thinkrace/a-smartwatch-said-complete-which-checklist-revision-did-it-apply-4b08) — DEV #android · 2 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [Pull clean data out of messy emails](https://dev.to/myai_run/pull-clean-data-out-of-messy-emails-3pdl) — DEV #ai · 2 Jan 2027
-- [No more trivial problems](https://simonwillison.net/2027/Jan/2/trivial/) — Simon Willison · 2 Jan 2027
+- [Fuchikoma 0.1.0: the first code that answers a request](https://dev.to/kevinsaison/fuchikoma-010-the-first-code-that-answers-a-request-1kj7) — DEV #ai · 2 Jan 2027
+- [Codex 和 Claude Code 昨晚執行了什麼？用 osFoundry 稽核面板回顧一個晚上](https://dev.to/bbt-zh/codex-he-claude-code-zuo-wan-zhi-xing-liao-shi-mo-yong-osfoundry-ji-he-mian-ban-hui-gu-ge-wan-shang-3mp8) — DEV #claude · 2 Jan 2027
 
 ### Community & Tools
 
