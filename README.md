@@ -75,8 +75,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
+- [Before You Tap Install: Android APK Safety Lessons for Pakistani Players](https://dev.to/seo_blogs_7e897f10fdc3ee3/before-you-tap-install-android-apk-safety-lessons-for-pakistani-players-1ppe) — DEV #android · 2 Jan 2027
 - [Why Naive Pitch Detection Fails on Real Acoustic Pianos (And the 5 DSP Fixes We Shipped Offline)](https://dev.to/yuejie/why-naive-pitch-detection-fails-on-real-acoustic-pianos-and-the-5-dsp-fixes-we-shipped-offline-5e6b) — DEV #ios · 2 Jan 2027
-- [VWAP for beginners: why price keeps returning to the average line](https://dev.to/zarparwazlabs20/vwap-for-beginners-why-price-keeps-returning-to-the-average-line-4bo7) — DEV #android · 2 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [7 Free GitHub Tools That Replace Paid AI Apps in 2027 (And What They Really Cost You)](https://dev.to/rkmoniofficial/7-free-github-tools-that-replace-paid-ai-apps-in-2027-and-what-they-really-cost-you-61f) — DEV #ai · 2 Jan 2027
-- [Cómo encontrar el plugin que falla sin dar error en Claude Code y osFoundry](https://dev.to/bbt-es/como-encontrar-el-plugin-que-falla-sin-dar-error-en-claude-code-y-osfoundry-1p8a) — DEV #claude · 2 Jan 2027
+- [The Model Editor Collapses an Absent Access List Into an Empty One](https://dev.to/kongkong1/the-model-editor-collapses-an-absent-access-list-into-an-empty-one-2fhm) — DEV #ai · 2 Jan 2027
+- [AI Agent Governance Checklist: Separate Reading from Acting, Approve the Irreversible, Log Before You Grant](https://dev.to/advisorsai/ai-agent-governance-checklist-separate-reading-from-acting-approve-the-irreversible-log-before-5ad) — DEV #agents · 2 Jan 2027
 
 ### Community & Tools
 
