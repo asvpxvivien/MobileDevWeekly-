@@ -64,8 +64,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 
 - [Update CHANGELOG for Flutter 3.50.4 release (#199020)](https://github.com/flutter/flutter/releases/tag/3.50.4) — Flutter Releases · 18 Dec 2026
 - [Introducing the Flutter RFC Process: Open Architectural Design on GitHub](https://flutter.dev/blog/introducing-the-flutter-rfc-process) — Flutter Blog · 17 Dec 2026
-- [Full Wi-Fi bars, no internet: tell your users why](https://dev.to/muktadir_sony_03778d44be2/full-wi-fi-bars-no-internet-tell-your-users-why-4346) — DEV #flutter · 1 Jan 2027
-- [isar_plus could not deserialize existing schema? Back up the Isar 3 file first](https://dev.to/stacklyn_labs/isarplus-could-not-deserialize-existing-schema-back-up-the-isar-3-file-first-3372) — DEV #dart · 1 Jan 2027
+- [Flutter PDF Generation and Printing](https://dev.to/uzairxdev/flutter-pdf-generation-and-printing-3030) — DEV #flutter · 2 Jan 2027
+- [Flutter in_app_purchase: re-query prices every time the paywall opens](https://dev.to/ricco020/flutter-inapppurchase-re-query-prices-every-time-the-paywall-opens-30e2) — DEV #dart · 1 Jan 2027
 - [VGV Wrapped 2026: A year of AI tooling, Unicoder, and GenUI](https://verygood.ventures/blog/vgv-wrapped-2026/) — Very Good Ventures · 23 Dec 2026
 - [Stop Writing the Same Review Comment: 12 Dart Rules and the Prompts That Apply Them](https://medium.com/flutter-community/stop-writing-the-same-review-comment-12-dart-rules-and-the-prompts-that-apply-them-4989cc9d6465) — Flutter Community · 16 Dec 2026
 
@@ -75,8 +75,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Age assurance frameworks and updates](https://developer.apple.com/news/age-assurance-frameworks-and-updates) — Apple Developer News · 23 Dec 2026
 - [That App Idea You’ve Been Putting Off?](https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/) — Kotlin Blog · 18 Dec 2026
 - [What's new in Swift: December 2026 Edition](https://www.swift.org/blog/whats-new-in-swift-december-2026/) — Swift.org · 18 Dec 2026
-- [Bubble Water Ring Toss finally went live on Google Play (3.0.3) — what did I miss between iOS and Android?](https://dev.to/daeilsattic/bubble-water-ring-toss-finally-went-live-on-google-play-303-what-did-i-miss-between-ios-and-5fpa) — DEV #ios · 2 Jan 2027
-- [Put an installable Android build on every React Native pull request](https://dev.to/usama_aamir/put-an-installable-android-build-on-every-react-native-pull-request-3k7a) — DEV #android · 1 Jan 2027
+- [Most of Your Android Modules Shouldn’t Be Android Modules](https://dev.to/sivavishnu_r_1ee8971ed42d/most-of-your-android-modules-shouldnt-be-android-modules-9f7) — DEV #android · 2 Jan 2027
+- [Shipping Faster Visuals on Apple Platforms: 3D Chat Story Videos and RealityKit App Store Screenshots](https://dev.to/mincho_milev_c7753077d5af/shipping-faster-visuals-on-apple-platforms-3d-chat-story-videos-and-realitykit-app-store-1fbo) — DEV #ios · 2 Jan 2027
 
 ### AI & Agents
 
@@ -84,8 +84,8 @@ _Last automatic update: 2 January 2027 · [Browse the full archive →](news/REA
 - [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog — AI & ML · 30 Dec 2026
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) — Google AI Blog · 29 Dec 2026
 - [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — Claude Code Releases · 24 Dec 2026
-- [NYT Strands: Solving the Puzzle with Hints and Answers](https://dev.to/yagyaraj_sharma_6cd410179/nyt-strands-solving-the-puzzle-with-hints-and-answers-h7h) — DEV #ai · 2 Jan 2027
-- [L'IA « magique » de 2027 et le casque qui m'a rendu ma place dans la boucle](https://dev.to/ashish_624379625242c5d263/lia-magique-de-2027-et-le-casque-qui-ma-rendu-ma-place-dans-la-boucle-1o44) — DEV #agents · 2 Jan 2027
+- [Jan 2027 AI Salary Report: 1,382 Live Disclosed USD Roles Across 13 Startups (OpenAI Up to $1.1M, Cohere $675K, Ramp $620K)](https://dev.to/cong_tn_sch/jan-2027-ai-salary-report-1382-live-disclosed-usd-roles-across-13-startups-openai-up-to-11m-3agb) — DEV #ai · 2 Jan 2027
+- [Which local LLM fits in 8, 16 or 32 GB next to Claude Code, using the arithmetic behind osFoundry's fit check](https://dev.to/bbt_c84feb0f535/which-local-llm-fits-in-8-16-or-32-gb-next-to-claude-code-using-the-arithmetic-behind-osfoundrys-1cbe) — DEV #claude · 2 Jan 2027
 
 ### Community & Tools
 
